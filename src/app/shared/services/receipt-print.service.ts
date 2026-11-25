@@ -8,16 +8,21 @@ export type ReceiptLine = {
 };
 
 export type ReceiptData = {
+  /** Sales order id - needed to send the receipt through the WhatsApp API. */
+  id?: string | number | null;
   referenceNumber?: string | null;
   soldAt: string;
   soldBy?: string | null;
   customer?: string | null;
+  customerPhone?: string | null;
   paymentMethod?: string | null;
   amountReceived?: number | null;
   discount?: number | null;
   lines: ReceiptLine[];
   returnedValue?: number | null;
 };
+
+export type DebtLine = { reference: string; soldAt: string; balance: number };
 
 @Injectable({ providedIn: 'root' })
 export class ReceiptPrintService {
@@ -29,11 +34,7 @@ export class ReceiptPrintService {
     return 'TSH ' + Math.round(v).toLocaleString('en-US');
   }
 
-  /**
-   * Opens a small 80mm-style receipt window and triggers the browser print dialog.
-   * Works for a fresh counter sale or any stored sales order.
-   */
-  print(order: ReceiptData): void {
+  private totals(order: ReceiptData) {
     const lines = order.lines ?? [];
     const gross = lines.reduce((s, l) => s + l.quantity * l.unitPrice, 0);
     const discount = Number(order.discount ?? 0);
@@ -45,6 +46,81 @@ export class ReceiptPrintService {
     const change = Math.max(0, received - netAfterReturns);
     const date = new Date(order.soldAt);
     const dateStr = isNaN(date.getTime()) ? order.soldAt : date.toLocaleString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return { lines, gross, discount, net, returned, netAfterReturns, received, debt, change, dateStr };
+  }
+
+  /**
+   * Normalizes a phone number to WhatsApp's international digits-only format.
+   * Tanzanian local numbers (0712…, 712…) get the 255 prefix. Returns null if invalid.
+   */
+  whatsappNumber(raw: string | null | undefined): string | null {
+    let d = String(raw ?? '').replace(/\D/g, '');
+    if (d.startsWith('00')) d = d.slice(2);
+    if (d.length === 10 && d.startsWith('0')) d = '255' + d.slice(1);
+    else if (d.length === 9 && /^[67]/.test(d)) d = '255' + d;
+    return d.length >= 10 && d.length <= 15 ? d : null;
+  }
+
+  /** Plain-text bilingual receipt formatted for WhatsApp (*bold*, _italic_). */
+  whatsappText(order: ReceiptData): string {
+    const t = this.totals(order);
+    const hr = '------------------------------';
+    const out = ['*GYLA COSMETICS*', '_Your Beauty, Our Duty_', '*SALES RECEIPT / RISITI*', '', `Date / Tarehe: ${t.dateStr}`];
+    if (order.referenceNumber) out.push(`Ref / Kumbukumbu: ${order.referenceNumber}`);
+    if (order.customer) out.push(`Customer / Mteja: ${order.customer}`);
+    if (order.soldBy) out.push(`Cashier / Muuzaji: ${order.soldBy}`);
+    if (order.paymentMethod) out.push(`Payment / Malipo: ${order.paymentMethod}`);
+    out.push(hr);
+    for (const l of t.lines) {
+      out.push(l.productName, `  ${l.quantity} × ${this.money(l.unitPrice)} = ${this.money(l.quantity * l.unitPrice)}`);
+      if ((l.returnedQuantity ?? 0) > 0) out.push(`  ↩ Returned / Rudishwa ×${l.returnedQuantity}`);
+    }
+    out.push(hr, `Subtotal / Jumla ndogo: ${this.money(t.gross)}`);
+    if (t.discount > 0) out.push(`Discount / Punguzo: -${this.money(t.discount)}`);
+    out.push(`*TOTAL / JUMLA: ${this.money(t.net)}*`);
+    if (t.returned > 0) out.push(`Returns / Marejesho: -${this.money(t.returned)}`, `Net / Iliyobaki: ${this.money(t.netAfterReturns)}`);
+    out.push(`Paid / Amelipa: ${this.money(t.received)}`);
+    if (t.change > 0) out.push(`Change / Chenji: ${this.money(t.change)}`);
+    if (t.debt > 0) out.push(`*DEBT / DENI: ${this.money(t.debt)}*`);
+    out.push(hr, 'Asante kwa kununua! Karibu tena.', 'Thank you for shopping with us!');
+    return out.join('\n');
+  }
+
+  /** Bilingual debt reminder listing every unpaid sale and the total owed. */
+  debtReminderText(customerName: string, unpaid: DebtLine[]): string {
+    const total = unpaid.reduce((s, l) => s + l.balance, 0);
+    const out = ['*GYLA COSMETICS*', `Habari ${customerName} / Hello ${customerName},`, '',
+      `Hii ni kumbukumbu ya deni lako: *${this.money(total)}*`,
+      `This is a reminder of your outstanding balance: *${this.money(total)}*`, '',
+      'Unpaid sales / Mauzo yasiyolipwa:'];
+    for (const l of unpaid) {
+      const d = new Date(l.soldAt);
+      const date = isNaN(d.getTime()) ? l.soldAt : d.toLocaleDateString('en-GB');
+      out.push(`• ${l.reference} (${date}): ${this.money(l.balance)}`);
+    }
+    out.push('', `*TOTAL / JUMLA: ${this.money(total)}*`, '',
+      'Tafadhali lipa mapema iwezekanavyo. Asante!', 'Please pay at your earliest convenience. Thank you!');
+    return out.join('\n');
+  }
+
+  /** Opens WhatsApp (app or WhatsApp Web) with `text` pre-filled for the given number. */
+  openWhatsapp(phone: string | null | undefined, text: string): boolean {
+    const number = this.whatsappNumber(phone);
+    if (!number) return false;
+    window.open(`https://wa.me/${number}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    return true;
+  }
+
+  sendWhatsapp(order: ReceiptData, phone: string): boolean {
+    return this.openWhatsapp(phone, this.whatsappText(order));
+  }
+
+  /**
+   * Opens a small 80mm-style receipt window and triggers the browser print dialog.
+   * Works for a fresh counter sale or any stored sales order.
+   */
+  print(order: ReceiptData): void {
+    const { lines, gross, discount, net, returned, netAfterReturns, received, debt, change, dateStr } = this.totals(order);
 
     const lineRows = lines.map(l => {
       const total = l.quantity * l.unitPrice;

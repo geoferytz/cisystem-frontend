@@ -6,6 +6,9 @@ import { forkJoin } from 'rxjs';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { PermissionService } from '../../shared/services/permission.service';
+import { ReceiptPrintService } from '../../shared/services/receipt-print.service';
+import { WhatsappApiService } from '../../shared/services/whatsapp-api.service';
+import { ConfirmDialogComponent } from '../../shared/ui/confirm-dialog/confirm-dialog.component';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { TranslationService } from '../../core/i18n/translation.service';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
@@ -27,6 +30,7 @@ type SaleOrder = {
   id: string;
   customer?: string | null;
   customerId?: string | number | null;
+  referenceNumber?: string | null;
   soldAt: string;
   soldBy?: string | null;
   discount?: number | null;
@@ -44,7 +48,7 @@ type Period = 'week' | 'month' | 'year' | 'all';
 @Component({
   selector: 'cis-customers-page',
   standalone: true,
-  imports: [CommonModule, ReactiveFormsModule, MoneyPipe, TranslatePipe, RowActionsMenuComponent, PagerComponent, ModalComponent, CIS_FORM_IMPORTS],
+  imports: [CommonModule, ReactiveFormsModule, MoneyPipe, TranslatePipe, RowActionsMenuComponent, PagerComponent, ModalComponent, ConfirmDialogComponent, CIS_FORM_IMPORTS],
   templateUrl: './customers.page.html',
   styleUrl: './customers.page.scss'
 })
@@ -75,6 +79,12 @@ export class CustomersPage {
   private readonly fb = inject(FormBuilder);
   private readonly gql = inject(GraphqlService);
   private readonly t = inject(TranslationService);
+  private readonly whatsapp = inject(ReceiptPrintService);
+  readonly waApi = inject(WhatsappApiService);
+
+  notice = signal<string | null>(null);
+  reminding = signal(false);
+  bulkConfirmOpen = signal(false);
 
   customerForm = this.fb.group({
     name: ['', [Validators.required, Validators.maxLength(200)]],
@@ -191,6 +201,7 @@ export class CustomersPage {
 
   constructor() {
     this.perm.load();
+    this.waApi.load();
     this.refresh();
   }
 
@@ -203,7 +214,7 @@ export class CustomersPage {
         { query: null }
       ),
       orders: this.gql.request<SalesOrdersQueryResult>(
-        'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
+        'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
         { branch: null }
       )
     }).subscribe({
@@ -234,6 +245,7 @@ export class CustomersPage {
   }
 
   toggleDetails(c: Customer): void {
+    this.notice.set(null);
     this.detailsCustomer.set(c);
     this.payOpen.set(false);
     this.detailsPayments.set([]);
@@ -310,7 +322,7 @@ export class CustomersPage {
   private refreshOrdersAndPayments(c: Customer): void {
     forkJoin({
       orders: this.gql.request<SalesOrdersQueryResult>(
-        'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
+        'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
         { branch: null }
       ),
       payments: this.gql.request<{ customerPayments: CustomerPayment[] }>(
@@ -325,6 +337,57 @@ export class CustomersPage {
         if (s) {
           this.selectedSale.set(this.ordersFor(c.id).find((o) => String(o.id) === String(s.id)) ?? null);
         }
+      }
+    });
+  }
+
+  canRemind(c: Customer): boolean {
+    return this.customerStats(c).debt > 0 && this.whatsapp.whatsappNumber(c.phone) != null;
+  }
+
+  remindDebt(c: Customer): void {
+    if (this.waApi.enabled()) {
+      this.reminding.set(true);
+      this.error.set(null);
+      this.notice.set(null);
+      this.waApi.sendDebtReminder(c.id).subscribe({
+        next: (r) => {
+          this.reminding.set(false);
+          const m = r.sendDebtReminder;
+          const text = `${c.name}: ${this.waApi.statusText(m)}`;
+          if (m.status === 'FAILED' || m.status === 'SKIPPED') this.error.set(text); else this.notice.set(text);
+        },
+        error: (e: unknown) => {
+          this.reminding.set(false);
+          this.error.set(e instanceof Error ? e.message : 'Could not send the WhatsApp reminder');
+        }
+      });
+      return;
+    }
+    const unpaid = this.ordersFor(c.id)
+      .map((o) => ({ reference: o.referenceNumber || `#${o.id}`, soldAt: o.soldAt, balance: this.orderDebt(o) }))
+      .filter((l) => l.balance > 0)
+      .sort((a, b) => String(a.soldAt).localeCompare(String(b.soldAt)));
+    if (!unpaid.length || !this.whatsapp.openWhatsapp(c.phone, this.whatsapp.debtReminderText(c.name, unpaid))) {
+      this.error.set('This customer has no valid WhatsApp number or no unpaid sales.');
+    }
+  }
+
+  remindAllDebtors(): void {
+    this.bulkConfirmOpen.set(false);
+    if (this.reminding()) return;
+    this.reminding.set(true);
+    this.error.set(null);
+    this.notice.set(null);
+    this.waApi.sendDebtReminders().subscribe({
+      next: (r) => {
+        this.reminding.set(false);
+        const { sent, failed, skipped } = r.sendDebtReminders;
+        this.notice.set(`WhatsApp: zimetumwa ${sent} / sent ${sent} · zimeshindwa ${failed} / failed ${failed} · zimerukwa ${skipped} / skipped ${skipped}`);
+      },
+      error: (e: unknown) => {
+        this.reminding.set(false);
+        this.error.set(e instanceof Error ? e.message : 'Could not send WhatsApp reminders');
       }
     });
   }

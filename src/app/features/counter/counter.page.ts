@@ -63,7 +63,7 @@ export class CounterPage {
   readonly success = signal<string | null>(null);
   readonly expenseSuccess = signal<string | null>(null);
   readonly customerDebt = signal<number | null>(null);
-  readonly lastSale = signal<{ id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; returnedQuantity?: number }[] } | null>(null);
+  readonly lastSale = signal<{ id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; customerPhone?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; returnedQuantity?: number }[] } | null>(null);
   readonly receiptOpen = signal(false);
   readonly receiptOrder = signal<import('../../shared/services/receipt-print.service').ReceiptData | null>(null);
   private lastDebtCustomerId: number | null = null;
@@ -448,14 +448,15 @@ export class CounterPage {
       }
     }).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.busy.set(false))).subscribe({
       next: data => {
-        this.lastSale.set(data.checkoutCounterCart);
+        const sale = { ...data.checkoutCounterCart, customerPhone: this.customers().find(c => Number(c.id) === Number(customerId))?.phone ?? null };
+        this.lastSale.set(sale);
         this.success.set(`Sale #${data.checkoutCounterCart.id} completed. Stock has been updated.`);
         this.checkoutOpen.set(false);
         this.workspaceOpen.set(false);
         this.resetCart();
         this.loadPending();
         this.loadProducts();
-        this.receiptOrder.set(data.checkoutCounterCart);
+        this.receiptOrder.set(sale);
         this.receiptOpen.set(true);
       },
       error: error => this.actionError.set(this.message(error, 'Checkout failed. Your held cart is safe; retrying will not duplicate this sale.'))

@@ -21,6 +21,8 @@ type InventoryItem = {
   expiryDate: string;
   location: string;
   qtyOnHand: number;
+  /** Set when stock was manually adjusted; null again after the product's next sale here. */
+  adjustedAt?: string | null;
 };
 
 type InventoryQueryResult = {
@@ -184,6 +186,13 @@ export class InventoryPage {
       });
   }
 
+  adjustedTitle(i: InventoryItem): string {
+    if (!i.adjustedAt) return '';
+    const d = new Date(i.adjustedAt);
+    const when = isNaN(d.getTime()) ? i.adjustedAt : d.toLocaleString('en-GB', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+    return `Adjusted ${when} — not sold since / Imerekebishwa ${when} — haijauzwa tangu hapo`;
+  }
+
   dismissToast(): void {
     this.toastMessage.set(null);
   }
@@ -216,6 +225,7 @@ export class InventoryPage {
         expiryDate 
         location 
         qtyOnHand
+        adjustedAt
       }
     }`;
 

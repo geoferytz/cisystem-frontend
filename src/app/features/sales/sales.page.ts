@@ -604,10 +604,11 @@ export class SalesPage {
   }
 
   readonly receiptOpen = signal(false);
-  readonly receiptOrder = signal<SalesOrder | null>(null);
+  readonly receiptOrder = signal<(SalesOrder & { customerPhone?: string | null }) | null>(null);
 
   printReceipt(o: SalesOrder): void {
-    this.receiptOrder.set(o);
+    const phone = o.customerId != null ? this.customers().find(c => Number(c.id) === Number(o.customerId))?.phone : null;
+    this.receiptOrder.set({ ...o, customerPhone: phone ?? null });
     this.receiptOpen.set(true);
   }
 
