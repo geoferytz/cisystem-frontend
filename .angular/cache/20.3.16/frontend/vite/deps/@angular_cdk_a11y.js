@@ -41,10 +41,10 @@ import {
   ɵɵdefineInjectable,
   ɵɵdefineInjector
 } from "./chunk-2VJ4LR2Z.js";
-import "./chunk-JRFR6BLO.js";
 import {
   isObservable
 } from "./chunk-HWYXSU2G.js";
+import "./chunk-JRFR6BLO.js";
 import {
   BehaviorSubject,
   Observable,

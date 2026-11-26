@@ -6,6 +6,8 @@ import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
 import { ReportPrintService } from '../../shared/services/report-print.service';
+import { ExcelExportService } from '../../shared/services/excel-export.service';
+import { ToastService } from '../../shared/services/toast.service';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { PagerComponent } from '../../shared/ui/pager/pager.component';
@@ -141,6 +143,9 @@ export class ReportsPage {
   private readonly fb = inject(FormBuilder);
   private readonly branchCtx = inject(BranchContext);
   private readonly reportPrint = inject(ReportPrintService);
+  private readonly excel = inject(ExcelExportService);
+  private readonly toast = inject(ToastService);
+  exporting = signal(false);
 
   // ---- Breakdown (payment methods, sellers, debts) ----
   orders = signal<ReportOrder[]>([]);
@@ -560,6 +565,176 @@ export class ReportsPage {
         rows: this.allMovements().map(m => [m.createdAt?.slice(0, 16).replace('T', ' '), m.type, m.quantity, m.productName, m.batchNumber, m.createdBy ?? '-', m.note ?? ''])
       }]
     });
+  }
+
+  // ---- Excel export ----
+
+  private runExport(p: Promise<void>): void {
+    this.exporting.set(true);
+    p.then(() => this.toast.success('Excel file downloaded'))
+      .catch(() => this.toast.error('Export failed / Imeshindwa'))
+      .finally(() => this.exporting.set(false));
+  }
+
+  exportValuation(): void {
+    this.runExport(this.excel.download({
+      title: 'Inventory Valuation',
+      meta: [{ label: 'Branch', value: this.branchLabel() }, { label: 'As of', value: new Date().toLocaleDateString('en-GB') }],
+      summary: [{ label: 'Total stock value (cost)', value: this.reportPrint.moneyStr(this.valuation()?.totalStockValue ?? 0) }],
+      tables: []
+    }));
+  }
+
+  exportDailySales(): void {
+    const r = this.dailySales();
+    if (!r) return;
+    this.runExport(this.excel.download({
+      title: 'Daily Sales Report',
+      meta: [{ label: 'Date', value: r.date }, { label: 'Branch', value: this.branchLabel() }],
+      summary: [
+        { label: 'Total sales', value: this.reportPrint.moneyStr(r.totalSalesAmount) },
+        { label: 'Cost', value: this.reportPrint.moneyStr(r.totalCostAmount) },
+        { label: 'Profit', value: this.reportPrint.moneyStr(r.totalProfitAmount) },
+        { label: 'Returns', value: this.reportPrint.moneyStr(r.totalReturnsAmount ?? 0) }
+      ],
+      tables: [{
+        columns: [
+          { header: 'SKU' }, { header: 'Product' }, { header: 'Qty', align: 'r' },
+          { header: 'Sales', align: 'r', money: true }, { header: 'Cost', align: 'r', money: true }, { header: 'Profit', align: 'r', money: true }
+        ],
+        rows: (r.items ?? []).map(i => [i.sku, i.productName, i.quantitySold, i.salesAmount, i.costAmount, i.profitAmount])
+      }]
+    }));
+  }
+
+  exportPeriodSales(): void {
+    const { from, to } = this.periodForm.getRawValue();
+    const t = this.periodTotals();
+    this.runExport(this.excel.download({
+      title: 'Sales Report — Period',
+      meta: [{ label: 'Period', value: `${from} → ${to}` }, { label: 'Branch', value: this.branchLabel() }],
+      summary: [
+        { label: 'Total sales', value: this.reportPrint.moneyStr(t.sales) },
+        { label: 'Cost', value: this.reportPrint.moneyStr(t.cost) },
+        { label: 'Profit', value: this.reportPrint.moneyStr(t.profit) },
+        { label: 'Returns', value: this.reportPrint.moneyStr(t.returns) }
+      ],
+      tables: [
+        {
+          title: 'Per day',
+          columns: [
+            { header: 'Date' }, { header: 'Sales', align: 'r', money: true }, { header: 'Cost', align: 'r', money: true },
+            { header: 'Profit', align: 'r', money: true }, { header: 'Returns', align: 'r', money: true }
+          ],
+          rows: this.periodDays().map(d => [d.date, d.totalSalesAmount, d.totalCostAmount, d.totalProfitAmount, d.totalReturnsAmount ?? 0])
+        },
+        {
+          title: 'Per product',
+          columns: [
+            { header: 'SKU' }, { header: 'Product' }, { header: 'Qty', align: 'r' },
+            { header: 'Sales', align: 'r', money: true }, { header: 'Profit', align: 'r', money: true }
+          ],
+          rows: this.periodProducts().map(i => [i.sku, i.productName, i.quantitySold, i.salesAmount, i.profitAmount])
+        }
+      ]
+    }));
+  }
+
+  exportBreakdown(): void {
+    const { from, to } = this.periodForm.getRawValue();
+    this.runExport(this.excel.download({
+      title: 'Sales Breakdown Report',
+      meta: [{ label: 'Period', value: `${from} → ${to}` }, { label: 'Branch', value: this.branchLabel() }],
+      tables: [
+        {
+          title: 'By payment method',
+          columns: [
+            { header: 'Method' }, { header: 'Orders', align: 'r' },
+            { header: 'Sales', align: 'r', money: true }, { header: 'Received', align: 'r', money: true }
+          ],
+          rows: this.paymentBreakdown().map(r => [r.method, r.orders, r.sales, r.received])
+        },
+        {
+          title: 'By seller',
+          columns: [
+            { header: 'Seller' }, { header: 'Orders', align: 'r' },
+            { header: 'Sales', align: 'r', money: true }, { header: 'Returns', align: 'r', money: true }
+          ],
+          rows: this.sellerBreakdown().map(r => [r.seller, r.orders, r.sales, r.returns])
+        }
+      ]
+    }));
+  }
+
+  exportDebtors(): void {
+    this.runExport(this.excel.download({
+      title: 'Debtors Report',
+      meta: [{ label: 'Branch', value: this.branchLabel() }],
+      summary: [
+        { label: 'Customers owing', value: String(this.debtors().length) },
+        { label: 'Total debt', value: this.reportPrint.moneyStr(this.totalDebt()) }
+      ],
+      tables: [{
+        columns: [
+          { header: 'Customer' }, { header: 'Phone' }, { header: 'Orders', align: 'r' }, { header: 'Debt', align: 'r', money: true }
+        ],
+        rows: this.debtors().map(d => [d.name, d.phone || '—', d.orders, d.debt])
+      }]
+    }));
+  }
+
+  exportStock(): void {
+    const { from, to } = this.periodForm.getRawValue();
+    this.runExport(this.excel.download({
+      title: 'Stock Report',
+      meta: [{ label: 'Branch', value: this.branchLabel() }, { label: 'Sales period (movers)', value: `${from} → ${to}` }],
+      summary: [{ label: 'Units in stock', value: String(this.totalUnits()) }],
+      tables: [
+        {
+          title: 'Stock balance per product',
+          columns: [
+            { header: 'Product' }, { header: 'SKU' }, { header: 'Qty', align: 'r' },
+            { header: 'Batches', align: 'r' }, { header: 'Nearest expiry' }
+          ],
+          rows: this.stockBalance().map(p => [p.name, p.sku, p.qty, p.batches, p.nearestExpiry || '—'])
+        },
+        {
+          title: 'Fast movers (sold in period)',
+          columns: [{ header: 'Product' }, { header: 'Qty sold', align: 'r' }],
+          rows: this.fastMovers().map(m => [m.name, m.qty])
+        },
+        {
+          title: 'Slow / dead stock (stocked, zero sales in period)',
+          columns: [{ header: 'Product' }, { header: 'SKU' }, { header: 'Qty in stock', align: 'r' }],
+          rows: this.slowMovers().map(p => [p.name, p.sku, p.qty])
+        },
+        {
+          title: 'Expiry breakdown',
+          columns: [{ header: 'Bucket' }, { header: 'Products', align: 'r' }, { header: 'Units', align: 'r' }],
+          rows: this.expiryBuckets().map(b => [b.label, b.products.size, b.qty])
+        }
+      ]
+    }));
+  }
+
+  exportAudit(): void {
+    const raw = this.auditForm.getRawValue();
+    this.runExport(this.excel.download({
+      title: 'Stock Movement Audit',
+      meta: [
+        { label: 'Branch', value: this.branchLabel() },
+        { label: 'Type', value: raw.type || 'All' },
+        { label: 'From', value: raw.from || '—' },
+        { label: 'To', value: raw.to || '—' }
+      ],
+      tables: [{
+        columns: [
+          { header: 'Date' }, { header: 'Type', align: 'c' }, { header: 'Qty', align: 'r' },
+          { header: 'Product' }, { header: 'Batch' }, { header: 'By' }, { header: 'Note' }
+        ],
+        rows: this.allMovements().map(m => [m.createdAt?.slice(0, 16).replace('T', ' '), m.type, m.quantity, m.productName, m.batchNumber, m.createdBy ?? '-', m.note ?? ''])
+      }]
+    }));
   }
 
   loadDailySales(): void {

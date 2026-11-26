@@ -24,11 +24,33 @@ type Expense = {
   id: string;
   date: string;
   amount: number;
+  paymentMethod?: string | null;
   category: { id: string; name: string; active: boolean };
 };
 
 type ExpensesQueryResult = {
   expenses: Expense[];
+};
+
+type PaymentOrder = {
+  soldAt: string;
+  paymentMethod?: string | null;
+  amountReceived?: number | null;
+  discount?: number | null;
+  lines: { quantity: number; unitPrice: number }[];
+};
+
+type PaymentOrdersQueryResult = {
+  salesOrders: PaymentOrder[];
+};
+
+type PaymentMethodRow = {
+  method: string;
+  label: string;
+  sales: number;
+  received: number;
+  expenses: number;
+  expected: number;
 };
 
 type ProfitMode = 'DAY' | 'MONTH' | 'YEAR';
@@ -66,6 +88,16 @@ export class ProfitManagementPage {
   });
 
   rows = signal<ProfitRow[]>([]);
+  paymentRows = signal<PaymentMethodRow[]>([]);
+  paymentTotals = computed(() => this.paymentRows().reduce(
+    (t, r) => ({
+      sales: t.sales + r.sales,
+      received: t.received + r.received,
+      expenses: t.expenses + r.expenses,
+      expected: t.expected + r.expected
+    }),
+    { sales: 0, received: 0, expenses: 0, expected: 0 }
+  ));
   pageSize = signal(10);
   pageIndex = signal(0);
   displayedRows = computed(() => {
@@ -143,6 +175,75 @@ export class ProfitManagementPage {
     return { from: rows[0].from, to: rows[rows.length - 1].to, mode, rows };
   }
 
+  private static readonly METHOD_LABELS: Record<string, string> = {
+    CASH: 'Cash',
+    'M-PESA': 'M-Pesa',
+    AIRTEL_MONEY: 'Airtel Money',
+    TIGO_PESA: 'Tigo-Pesa',
+    CARD: 'Card',
+    BANK: 'Bank',
+    OTHER: 'Other'
+  };
+
+  private static readonly METHOD_ORDER = ['CASH', 'M-PESA', 'AIRTEL_MONEY', 'TIGO_PESA', 'CARD', 'BANK', 'OTHER'];
+
+  /** Legacy/alternate spellings saved before the method lists were unified. */
+  private static readonly METHOD_ALIASES: Record<string, string> = {
+    MPESA: 'M-PESA',
+    AIRTEL: 'AIRTEL_MONEY',
+    AIRTELMONEY: 'AIRTEL_MONEY',
+    TIGO: 'TIGO_PESA',
+    TIGOPESA: 'TIGO_PESA'
+  };
+
+  private methodLabel(method: string): string {
+    return ProfitManagementPage.METHOD_LABELS[method] ?? method;
+  }
+
+  private normalizeMethod(m: string | null | undefined): string {
+    const raw = (m || 'OTHER').toUpperCase();
+    return ProfitManagementPage.METHOD_ALIASES[raw.replace(/[-_\s]/g, '')] ?? raw;
+  }
+
+  /** Sales received and expenses paid per payment channel within the range; expected = received - expenses. */
+  private buildPaymentRows(orders: PaymentOrder[], expenses: Expense[], from: string, to: string): PaymentMethodRow[] {
+    const map = new Map<string, PaymentMethodRow>();
+    const row = (m: string) => {
+      let r = map.get(m);
+      if (!r) {
+        r = { method: m, label: this.methodLabel(m), sales: 0, received: 0, expenses: 0, expected: 0 };
+        map.set(m, r);
+      }
+      return r;
+    };
+
+    for (const o of orders) {
+      const d = (o.soldAt ?? '').slice(0, 10);
+      if (d < from || d > to) continue;
+      const gross = (o.lines ?? []).reduce((s, l) => s + Number(l.quantity ?? 0) * Number(l.unitPrice ?? 0), 0);
+      const net = Math.max(0, gross - Number(o.discount ?? 0));
+      const received = o.amountReceived == null ? net : Math.min(Number(o.amountReceived), net);
+      const r = row(this.normalizeMethod(o.paymentMethod));
+      r.sales += net;
+      r.received += received;
+    }
+
+    for (const e of expenses) {
+      const d = (e.date ?? '').slice(0, 10);
+      if (d < from || d > to) continue;
+      row(this.normalizeMethod(e.paymentMethod)).expenses += Number(e.amount ?? 0);
+    }
+
+    const order = ProfitManagementPage.METHOD_ORDER;
+    return [...map.values()]
+      .map(r => ({ ...r, expected: r.received - r.expenses }))
+      .sort((a, b) => {
+        const ia = order.indexOf(a.method), ib = order.indexOf(b.method);
+        if (ia === -1 && ib === -1) return a.method.localeCompare(b.method);
+        return (ia === -1 ? order.length : ia) - (ib === -1 ? order.length : ib);
+      });
+  }
+
   load(): void {
     this.loading.set(true);
     this.error.set(null);
@@ -169,15 +270,27 @@ export class ProfitManagementPage {
         id
         date
         amount
+        paymentMethod
         category { id name active }
+      }
+    }`;
+
+    const qOrders = `query SalesOrders($branch: String) {
+      salesOrders(branch: $branch) {
+        soldAt
+        paymentMethod
+        amountReceived
+        discount
+        lines { quantity unitPrice }
       }
     }`;
 
     forkJoin({
       report: this.gql.request<SalesDailyReportsQueryResult>(qReport, { from: range.from, to: range.to, branch: this.branchCtx.effective() }),
-      expenses: this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: range.from, to: range.to, branch: this.branchCtx.effective() } })
+      expenses: this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: range.from, to: range.to, branch: this.branchCtx.effective() } }),
+      orders: this.gql.request<PaymentOrdersQueryResult>(qOrders, { branch: this.branchCtx.effective() })
     }).subscribe({
-      next: ({ report, expenses }) => {
+      next: ({ report, expenses, orders }) => {
         const salesByDate = new Map<string, DailySalesRow>();
         for (const r of report?.salesDailyReports ?? []) {
           salesByDate.set(String(r.date), r);
@@ -196,6 +309,7 @@ export class ProfitManagementPage {
         });
 
         this.rows.set(mapped);
+        this.paymentRows.set(this.buildPaymentRows(orders?.salesOrders ?? [], expList, range.from, range.to));
         this.loading.set(false);
       },
       error: (e: unknown) => {

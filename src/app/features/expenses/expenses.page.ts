@@ -79,9 +79,31 @@ export class ExpensesPage {
 
   readonly paymentMethods = [
     { key: 'CASH', label: 'Cash' },
-    { key: 'MPESA', label: 'M-Pesa' },
-    { key: 'BANK', label: 'Bank' }
+    { key: 'M-PESA', label: 'M-Pesa' },
+    { key: 'AIRTEL_MONEY', label: 'Airtel Money' },
+    { key: 'TIGO_PESA', label: 'Tigo-Pesa' },
+    { key: 'CARD', label: 'Card' },
+    { key: 'BANK', label: 'Bank' },
+    { key: 'OTHER', label: 'Other' }
   ];
+
+  private static readonly METHOD_ALIASES: Record<string, string> = {
+    MPESA: 'M-PESA',
+    AIRTEL: 'AIRTEL_MONEY',
+    AIRTELMONEY: 'AIRTEL_MONEY',
+    TIGO: 'TIGO_PESA',
+    TIGOPESA: 'TIGO_PESA'
+  };
+
+  private normalizeMethod(m: string | null | undefined): string {
+    const raw = (m || 'CASH').toUpperCase();
+    return ExpensesPage.METHOD_ALIASES[raw.replace(/[-_\s]/g, '')] ?? raw;
+  }
+
+  methodLabel(m: string | null | undefined): string {
+    const norm = this.normalizeMethod(m);
+    return this.paymentMethods.find(p => p.key === norm)?.label ?? norm;
+  }
 
   private readonly fb = inject(FormBuilder);
   private readonly branchCtx = inject(BranchContext);
@@ -188,9 +210,17 @@ export class ExpensesPage {
     return this.groupedByDay().slice(start, start + size);
   });
 
-  toggleDetails(date: string): void {
-    const d = String(date);
-    this.detailsDate.set(this.detailsDate() === d ? null : d);
+  detailsGroup = computed(() => {
+    const d = this.detailsDate();
+    return this.groupedByDay().find((x) => x.date === d) ?? null;
+  });
+
+  openDetails(date: string): void {
+    this.detailsDate.set(String(date));
+  }
+
+  closeDetails(): void {
+    this.detailsDate.set(null);
   }
 
   dailyTotal(date: string): number {
@@ -368,6 +398,7 @@ export class ExpensesPage {
 
   openEdit(e: Expense): void {
     this.error.set(null);
+    this.closeDetails();
     this.editingId.set(String(e.id));
 
     this.headerForm.reset({ date: e.date });
@@ -375,7 +406,7 @@ export class ExpensesPage {
       categoryId: String(e.category?.id ?? ''),
       description: String(e.description ?? ''),
       amount: Number(e.amount ?? 0),
-      paymentMethod: String(e.paymentMethod ?? 'CASH').toUpperCase()
+      paymentMethod: this.normalizeMethod(e.paymentMethod)
     };
     this.lines.set([l]);
     this.lineForm.reset(l);
@@ -388,6 +419,7 @@ export class ExpensesPage {
   }
 
   openDeleteConfirm(e: Expense): void {
+    this.closeDetails();
     this.pendingDeleteExpenseId.set(String(e.id));
     this.confirmDeleteOpen.set(true);
   }
