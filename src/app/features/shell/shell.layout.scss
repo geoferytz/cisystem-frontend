@@ -17,8 +17,75 @@
 
 @media (min-width: 768px) {
   .cis-sidebar {
-    border-radius: 0 28px 28px 0;
     box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);
+  }
+
+  .cis-sidebar.cis-mini nav > a.cis-nav-active,
+  .cis-sidebar.cis-mini nav > div > a.cis-nav-active,
+  .cis-sidebar.cis-mini nav > div > button.cis-nav-active {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      right: -14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 4px;
+      height: 26px;
+      border-radius: 9999px;
+      background: #ffffff;
+    }
+  }
+
+  .cis-sidebar.cis-mini {
+    nav > a.cis-nav-active,
+    nav > div > a.cis-nav-active,
+    nav > div > button.cis-nav-active {
+      background-color: transparent;
+      color: #ffffff;
+      font-weight: 600;
+      box-shadow: none;
+
+      > span:first-child {
+        background-color: rgba(255, 255, 255, 0.18);
+        box-shadow: none;
+      }
+    }
+
+    .cis-brand {
+      padding-top: 12px;
+      padding-bottom: 12px;
+
+      > span {
+        display: none;
+      }
+
+      img {
+        max-width: 40px;
+      }
+    }
+
+    .mt-auto {
+      display: none;
+    }
+
+    nav > a,
+    nav > div > a,
+    nav > div > button {
+      grid-template-columns: 44px;
+      justify-content: center;
+      padding-left: 0;
+      padding-right: 0;
+    }
+
+    nav > a > span:not(:first-child),
+    nav > div > a > span:not(:first-child),
+    nav > div > button > span:not(:first-child),
+    nav > div > a > svg:last-child,
+    nav > div > button > svg:last-child {
+      display: none;
+    }
   }
 }
 

@@ -1,7 +1,11 @@
 <div class="min-h-screen bg-slate-50 dark:bg-slate-900">
   <div
     class="grid min-h-screen grid-cols-1"
-    [ngClass]="{ 'md:grid-cols-[260px_1fr]': !isHome() && sidebarOpen() }"
+    [ngClass]="{
+      'md:grid-cols-[72px_1fr]': !isHome() && isMini(),
+      'md:grid-cols-[260px_1fr]': !isHome() && sidebarOpen() && !isMini(),
+      'md:transition-[grid-template-columns] md:duration-200 md:ease-out': true
+    }"
     >
     @if (isMobile() && sidebarOpen()) {
       <div
@@ -20,10 +24,15 @@
         [cdkTrapFocus]="isMobile() && sidebarOpen()"
         [cdkTrapFocusAutoCapture]="isMobile() && sidebarOpen()"
         [class.cis-sidebar-open]="isMobile() && sidebarOpen()"
-        class="cis-sidebar z-50 flex flex-col bg-primary-500 dark:bg-primary-900 text-white p-4 md:p-5 md:static md:translate-x-0"
+        class="cis-sidebar z-50 flex flex-col bg-primary-500 dark:bg-primary-900 text-white p-4 md:p-5 md:relative md:translate-x-0"
+        (mouseenter)="onSidebarEnter()"
+        (mouseleave)="onSidebarLeave()"
       [ngClass]="{
         'fixed inset-y-0 left-0 w-[260px] transform transition-transform duration-200 ease-out': true,
         'md:hidden': !sidebarOpen(),
+        'md:transition-all md:duration-200 md:ease-out': true,
+        'md:w-[72px] md:px-[14px] cis-mini': isMini(),
+        'md:w-[260px]': !isMini(),
         '-translate-x-full': !sidebarOpen(),
         'translate-x-0': sidebarOpen()
       }"
@@ -31,9 +40,9 @@
         <button type="button" class="mb-2 ml-auto flex h-11 w-11 items-center justify-center rounded-xl hover:bg-white/15 md:hidden" (click)="closeSidebar()" aria-label="Close navigation" cdkFocusInitial>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-5 w-5" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" /></svg>
         </button>
-        <div class="flex flex-col items-center justify-center gap-1.5 py-5">
+        <div class="cis-brand flex flex-col items-center justify-center gap-1.5 py-5">
           <a routerLink="/home" class="block">
-            <img src="/NABO.png" alt="NABOO" class="h-9 w-auto object-contain" />
+            <img [src]="isMini() ? '/icona.png' : '/NABO.png'" alt="NABOO" class="h-9 w-auto object-contain" />
           </a>
           <span class="text-[11px] font-medium text-white/70">Sales &amp; Management System</span>
         </div>
@@ -511,6 +520,7 @@
       [user]="user()"
       [isAuthed]="isAuthed()"
       [showSidebarToggle]="!isHome() || isMobile()"
+      [showHomeBrand]="isHome()"
       [sidebarOpen]="sidebarOpen()"
       [notificationsCount]="notificationsCount()"
       [canViewAlerts]="canView('EXPIRY_ALERTS')"

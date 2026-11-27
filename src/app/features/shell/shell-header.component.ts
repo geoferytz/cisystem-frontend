@@ -28,6 +28,7 @@ export class ShellHeaderComponent {
   @Input({ required: true }) isAuthed = false;
 
   @Input({ required: true }) showSidebarToggle = false;
+  @Input() showHomeBrand = false;
   @Input({ required: true }) sidebarOpen = true;
 
   @Input({ required: true }) notificationsCount = 0;

@@ -1,6 +1,7 @@
 :host { display: block; min-width: 0; color: var(--cis-text); }
 .counter-page { display: grid; gap: 24px; }
-h1 { font-size: 30px; font-weight: 800; letter-spacing: -.04em; color: var(--cis-text); }
+h1 { font-size: 20px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--cis-primary); }
+:host-context(.dark) h1 { color: var(--cis-primary-strong); }
 h2 { font-size: 18px; font-weight: 700; }
 h3 { font-weight: 600; }
 small, .counter-hint, .counter-heading p, .counter-section-heading p { font-size: 12px; color: var(--cis-muted); line-height: 1.6; }

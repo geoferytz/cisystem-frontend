@@ -70,6 +70,8 @@ export class ShellLayout {
 
   sidebarOpen = signal(true);
   isMobile = signal(false);
+  sidebarHover = signal(false);
+  isMini = computed(() => !this.isMobile() && this.sidebarOpen() && !this.sidebarHover());
 
   productsExpanded = signal(false);
   isProductsSection = computed(() => {
@@ -135,6 +137,7 @@ export class ShellLayout {
       const updateViewport = () => {
         this.isMobile.set(viewport.matches);
         this.sidebarOpen.set(!viewport.matches);
+        this.sidebarHover.set(false);
         this.closeSections();
       };
       updateViewport();
@@ -147,6 +150,7 @@ export class ShellLayout {
         this.currentUrl.set(e.urlAfterRedirects);
         this.closeMenus();
         this.closeSections();
+        this.sidebarHover.set(false);
         if (this.isMobile()) this.closeSidebar();
         if (this.isAuthed()) this.loadPendingReceiving();
       }
@@ -349,6 +353,16 @@ export class ShellLayout {
 
   closeSidebar(): void {
     this.sidebarOpen.set(false);
+    this.sidebarHover.set(false);
+    this.closeSections();
+  }
+
+  onSidebarEnter(): void {
+    if (!this.isMobile()) this.sidebarHover.set(true);
+  }
+
+  onSidebarLeave(): void {
+    this.sidebarHover.set(false);
     this.closeSections();
   }
 
