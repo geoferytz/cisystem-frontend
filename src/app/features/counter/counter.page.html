@@ -2,7 +2,7 @@
   <header class="counter-heading">
     <div>
       <div class="counter-eyebrow">POINT OF SALE</div>
-      <h1>Counter</h1>
+      <h2 class="text-xl">Counter</h2>
       <p>A clear workspace for every sale, every customer, every day.</p>
     </div>
     <span class="counter-connection" [class.is-offline]="!pwa.online()"><span></span>{{ pwa.online() ? 'Connected' : 'Offline' }}</span>
