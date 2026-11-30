@@ -127,6 +127,16 @@
               class="absolute right-0 z-50 mt-2 w-80 rounded-2xl bg-white dark:bg-slate-800 p-3 shadow-lg ring-1 ring-slate-200 dark:ring-slate-700"
               >
               <div class="text-sm font-semibold text-slate-900 dark:text-slate-100">{{ 'header.notifications' | translate }}</div>
+              @if (calendar.alerts().length) {
+                <div class="mt-2 max-h-52 overflow-auto">
+                  @for (item of calendar.alerts(); track item.id) {
+                    <a routerLink="/calendar" [queryParams]="{month: day(item.start).slice(0,7), item: item.id}"
+                      (click)="onCloseMenus()" class="block rounded-lg px-3 py-2 text-sm hover:bg-slate-100 dark:hover:bg-slate-700">
+                      <small>{{ 'nav.calendar' | translate }} &middot; {{ day(item.start) }}</small><br>{{ item.title }}
+                    </a>
+                  }
+                </div>
+              }
               @if (canViewAlerts) {
                 <div class="mt-1 text-xs text-slate-600 dark:text-slate-400">
                   {{ 'header.notificationsHelp' | translate }}

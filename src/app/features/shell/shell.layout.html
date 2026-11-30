@@ -293,20 +293,32 @@
               </div>
             }
           </div>
-          @if (canView('CUSTOMERS')) {
-            <a
-              routerLink="/customers"
-              routerLinkActive="cis-nav-active"
-              [routerLinkActiveOptions]="{ exact: true }"
-              class="grid grid-cols-[44px_1fr] items-center rounded-xl px-3 py-2 text-sm text-white/90 hover:bg-white/15">
+          <div class="relative">
+            <button type="button" [attr.aria-label]="'nav.customers' | translate"
+              [attr.aria-expanded]="customersExpanded()" [class.cis-nav-active]="isCustomersSection() || customersExpanded()"
+              (click)="customersExpanded.set(!customersExpanded())"
+              class="grid w-full grid-cols-[44px_1fr_auto] items-center rounded-xl px-3 py-2 text-left text-sm text-white/90 hover:bg-white/15">
               <span class="grid h-8 w-8 place-items-center rounded-lg bg-white/5 ring-1 ring-white/10">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z" />
                 </svg>
               </span>
               <span>{{ 'nav.customers' | translate }}</span>
-            </a>
-          }
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                class="h-4 w-4 transition-transform" [class.rotate-90]="customersExpanded()"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+            @if (customersExpanded()) {
+              <div class="fixed inset-0 z-[60] hidden md:block" (click)="customersExpanded.set(false)"></div>
+              <div class="cis-sidebar-flyout absolute left-full top-0 z-[61] ml-2 grid w-56 gap-0.5 rounded-xl bg-white p-2 text-sm text-slate-700 shadow-xl ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-300 dark:ring-slate-700">
+                @if (canView('CUSTOMERS')) {
+                  <a routerLink="/customers" routerLinkActive="font-semibold text-primary-600" ariaCurrentWhenActive="page"
+                    (click)="customersExpanded.set(false)" class="rounded-lg px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700">{{ 'nav.customers' | translate }}</a>
+                }
+                <a routerLink="/calendar" routerLinkActive="font-semibold text-primary-600" ariaCurrentWhenActive="page"
+                  (click)="customersExpanded.set(false)" class="rounded-lg px-3 py-2 hover:bg-slate-50 dark:hover:bg-slate-700">{{ 'nav.calendar' | translate }}</a>
+              </div>
+            }
+          </div>
           @if (canView('RETURNS') || canView('SALES')) {
             <a
               routerLink="/returns"
@@ -522,7 +534,7 @@
       [showSidebarToggle]="!isHome() || isMobile()"
       [showHomeBrand]="isHome()"
       [sidebarOpen]="sidebarOpen()"
-      [notificationsCount]="notificationsCount()"
+      [notificationsCount]="notificationsCount() + calendar.alerts().length"
       [canViewAlerts]="canView('EXPIRY_ALERTS')"
       [notificationsOpen]="notificationsOpen()"
       [userMenuOpen]="userMenuOpen()"

@@ -3,6 +3,7 @@ import { Component, computed, EventEmitter, Input, Output, signal, inject } from
 import { RouterLink } from '@angular/router';
 import { ThemeService } from '../../core/theme/theme.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
+import { CalendarService, calendarDate } from '../../shared/services/calendar.service';
 import { TranslationService } from '../../core/i18n/translation.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 
@@ -23,6 +24,8 @@ export class ShellHeaderComponent {
   private themeService = inject(ThemeService);
   private translationService = inject(TranslationService);
   readonly branchCtx = inject(BranchContext);
+  readonly calendar = inject(CalendarService);
+  readonly day = calendarDate;
 
   @Input({ required: true }) user: ShellHeaderUser = null;
   @Input({ required: true }) isAuthed = false;

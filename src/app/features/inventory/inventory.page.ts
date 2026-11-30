@@ -6,8 +6,11 @@ import { GraphqlService } from '../../core/graphql/graphql.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
 import { inject } from '@angular/core';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
+import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { PendingRepurchasesComponent } from '../purchasing/pending-repurchases.component';
+import { ProductEditDialogComponent, EditableProduct } from '../products/product-edit-dialog/product-edit-dialog.component';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
+import { PermissionService } from '../../shared/services/permission.service';
 import { CIS_FORM_IMPORTS, FormField } from '../../shared/ui/form/form-field.component';
 
 type InventoryItem = {
@@ -15,6 +18,7 @@ type InventoryItem = {
   productId: string;
   sku: string;
   productName: string;
+  sellingPrice: number | null;
   unitOfMeasure?: string | null;
   batchId: string;
   batchNumber: string;
@@ -47,7 +51,7 @@ type LowStockBatchAlertsQueryResult = {
 @Component({
   selector: 'cis-inventory-page',
   standalone: true,
-  imports: [ReactiveFormsModule, RouterLink, TranslatePipe, PendingRepurchasesComponent, RowActionsMenuComponent, CIS_FORM_IMPORTS],
+  imports: [ReactiveFormsModule, RouterLink, TranslatePipe, MoneyPipe, PendingRepurchasesComponent, ProductEditDialogComponent, RowActionsMenuComponent, CIS_FORM_IMPORTS],
   templateUrl: './inventory.page.html',
   styleUrl: './inventory.page.scss'
 })
@@ -85,6 +89,8 @@ export class InventoryPage {
 
   private readonly fb = inject(FormBuilder);
   private readonly branchCtx = inject(BranchContext);
+  readonly perm = inject(PermissionService);
+  editingProduct = signal<EditableProduct | null>(null);
 
   filterForm = this.fb.group({
     query: [''],
@@ -116,6 +122,42 @@ export class InventoryPage {
   adjustError = signal<string | null>(null);
 
   constructor(private readonly gql: GraphqlService) {
+    this.perm.load();
+    this.load();
+  }
+
+  canEditProduct(): boolean {
+    return this.perm.canEdit('INVENTORY') || this.perm.canEdit('PRODUCTS');
+  }
+
+  openEdit(i: InventoryItem): void {
+    if (this.loading() || !this.canEditProduct()) return;
+    this.loading.set(true);
+    this.error.set(null);
+    const q = `query ProductForEdit($id: ID!) {
+      product(id: $id) {
+        id sku barcode name brand category variant unitOfMeasure buyingPrice sellingPrice
+        batches { id batchNumber createdAt }
+      }
+    }`;
+    this.gql.request<{ product: EditableProduct | null }>(q, { id: i.productId }).subscribe({
+      next: (res) => {
+        this.loading.set(false);
+        if (res.product) {
+          this.editingProduct.set(res.product);
+        } else {
+          this.error.set('Product not found');
+        }
+      },
+      error: (e: unknown) => {
+        this.error.set(e instanceof Error ? e.message : 'Failed to load product');
+        this.loading.set(false);
+      }
+    });
+  }
+
+  onEditSaved(): void {
+    this.editingProduct.set(null);
     this.load();
   }
 
@@ -159,7 +201,7 @@ export class InventoryPage {
 
     const mutation = `mutation AdjustInventory($input: AdjustInventoryInput!) {
       adjustInventory(input: $input) {
-        id productId sku productName unitOfMeasure batchId batchNumber expiryDate location qtyOnHand
+        id productId sku productName sellingPrice unitOfMeasure batchId batchNumber expiryDate location qtyOnHand
       }
     }`;
 
@@ -219,6 +261,7 @@ export class InventoryPage {
         productId 
         sku 
         productName 
+        sellingPrice
         unitOfMeasure
         batchId 
         batchNumber 
@@ -340,4 +383,3 @@ export class InventoryPage {
     return this.startOfDay(d);
   }
 }
-

@@ -1,16 +1,15 @@
 import { Component, computed, inject, signal } from '@angular/core';
 
-import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
 import { ProductFormComponent, ProductFormValue } from './product-form/product-form.component';
+import { ProductEditDialogComponent } from './product-edit-dialog/product-edit-dialog.component';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
 import { PermissionService } from '../../shared/services/permission.service';
 import { PendingReceivingService } from '../../shared/services/pending-receiving.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { TranslationService } from '../../core/i18n/translation.service';
-import { CIS_FORM_IMPORTS, FormField } from '../../shared/ui/form/form-field.component';
 
 type Product = {
   id: string;
@@ -55,24 +54,15 @@ type CreateBatchMutationResult = {
   };
 };
 
-type UpdateProductMutationResult = {
-  updateProduct: Product;
-};
 
 type SetProductStatusMutationResult = {
   setProductStatus: Product;
 };
 
-type UpdateBatchNumberMutationResult = {
-  updateBatchNumber: {
-    id: string;
-  };
-};
-
 @Component({
   selector: 'cis-products-page',
   standalone: true,
-  imports: [ReactiveFormsModule, ProductFormComponent, MoneyPipe, TranslatePipe, RowActionsMenuComponent, CIS_FORM_IMPORTS],
+  imports: [ProductFormComponent, ProductEditDialogComponent, MoneyPipe, TranslatePipe, RowActionsMenuComponent],
   templateUrl: './products.page.html',
   styleUrl: './products.page.scss'
 })
@@ -105,9 +95,7 @@ export class ProductsPage {
   searchQuery = signal('');
   statusFilter = signal<'active' | 'inactive' | 'all'>('active');
 
-  editingId = signal<string | null>(null);
-  editingBatchId = signal<string | null>(null);
-  editingBatchOriginalNumber = signal<string>('');
+  editingProduct = signal<Product | null>(null);
 
   deleteDialogOpen = signal(false);
   pendingDelete = signal<Product | null>(null);
@@ -130,42 +118,8 @@ export class ProductsPage {
       !q || [p.name, p.sku, p.barcode, p.brand, p.category].some(v => v?.toLowerCase().includes(q)));
   });
 
-  private readonly fb = inject(FormBuilder);
   readonly branchCtx = inject(BranchContext);
   private readonly pendingReceiving = inject(PendingReceivingService);
-
-  editForm = this.fb.group({
-    sku: ['', [Validators.required]],
-    barcode: [''],
-    batchNumber: [''],
-    name: ['', [Validators.required]],
-    brand: [''],
-    category: [''],
-    variant: [''],
-    unitOfMeasure: [''],
-    buyingPrice: [null as number | null],
-    sellingPrice: [null as number | null]
-  });
-
-  /** Inline table-edit fields — bare+compact controls inside the editForm group. */
-  editField(key: keyof typeof this.editForm.controls, opts: Partial<FormField> = {}): FormField {
-    return { key, label: key, bare: true, compact: true, ...opts };
-  }
-  batchEditField(p: Product): FormField {
-    return this.editField('batchNumber', {
-      readonly: this.latestBatchNumber(p) === '-',
-      placeholder: this.latestBatchNumber(p) === '-' ? 'No batch' : ''
-    });
-  }
-  categoryEditField(): FormField {
-    return this.editField('category', {
-      type: 'select',
-      options: () => [
-        { value: '', label: 'common.selectCategory' },
-        ...this.categories().map(c => ({ value: c.name, label: c.name }))
-      ]
-    });
-  }
 
   constructor(private readonly gql: GraphqlService) {
     this.perm.load();
@@ -274,104 +228,14 @@ export class ProductsPage {
   }
 
   startEdit(p: Product): void {
-    this.editingId.set(p.id);
-
-    const latest = this.latestBatch(p);
-    this.editingBatchId.set(latest?.id ?? null);
-    this.editingBatchOriginalNumber.set(latest?.batchNumber ?? '');
-
-    this.editForm.reset({
-      sku: p.sku,
-      barcode: p.barcode ?? '',
-      batchNumber: latest?.batchNumber ?? '',
-      name: p.name,
-      brand: p.brand ?? '',
-      category: p.category ?? '',
-      variant: p.variant ?? '',
-      unitOfMeasure: p.unitOfMeasure,
-      buyingPrice: p.buyingPrice ?? null,
-      sellingPrice: p.sellingPrice ?? null
-    });
-  }
-
-  cancelEdit(): void {
-    this.editingId.set(null);
-    this.editingBatchId.set(null);
-    this.editingBatchOriginalNumber.set('');
-  }
-
-  saveEdit(): void {
-    const id = this.editingId();
-    if (!id) return;
-    if (this.editForm.invalid) return;
-
-    this.loading.set(true);
+    if (this.loading() || !this.perm.canEdit('PRODUCTS')) return;
     this.error.set(null);
+    this.editingProduct.set(p);
+  }
 
-    const raw = this.editForm.getRawValue();
-    const input = {
-      id,
-      sku: raw.sku,
-      barcode: raw.barcode,
-      name: raw.name,
-      brand: raw.brand,
-      category: raw.category,
-      variant: raw.variant,
-      unitOfMeasure: raw.unitOfMeasure,
-      buyingPrice: raw.buyingPrice,
-      sellingPrice: raw.sellingPrice
-    };
-
-    const mutation = `mutation UpdateProduct($input: UpdateProductInput!) {
-      updateProduct(input: $input) {
-        id sku barcode name brand category variant unitOfMeasure buyingPrice sellingPrice active
-      }
-    }`;
-
-    this.gql.request<UpdateProductMutationResult>(mutation, { input }).subscribe({
-      next: () => {
-        const batchId = this.editingBatchId();
-        const original = this.editingBatchOriginalNumber();
-        const newBatchNumber = String(raw.batchNumber ?? '').trim();
-
-        const shouldUpdateBatch = !!batchId && newBatchNumber.length > 0 && newBatchNumber !== original;
-        if (!shouldUpdateBatch) {
-          this.editingId.set(null);
-          this.editingBatchId.set(null);
-          this.editingBatchOriginalNumber.set('');
-          this.load();
-          return;
-        }
-
-        const batchMutation = `mutation UpdateBatchNumber($input: UpdateBatchNumberInput!) {
-          updateBatchNumber(input: $input) { id }
-        }`;
-
-        this.gql
-          .request<UpdateBatchNumberMutationResult>(batchMutation, {
-            input: {
-              batchId,
-              batchNumber: newBatchNumber
-            }
-          })
-          .subscribe({
-            next: () => {
-              this.editingId.set(null);
-              this.editingBatchId.set(null);
-              this.editingBatchOriginalNumber.set('');
-              this.load();
-            },
-            error: (e: unknown) => {
-              this.error.set(e instanceof Error ? e.message : 'Failed to update batch');
-              this.loading.set(false);
-            }
-          });
-      },
-      error: (e: unknown) => {
-        this.error.set(e instanceof Error ? e.message : 'Failed to update');
-        this.loading.set(false);
-      }
-    });
+  onEditSaved(): void {
+    this.editingProduct.set(null);
+    this.load();
   }
 
   delete(p: Product): void {
@@ -404,8 +268,8 @@ export class ProductsPage {
       })
       .subscribe({
         next: () => {
-          if (this.editingId() === p.id) {
-            this.editingId.set(null);
+          if (this.editingProduct()?.id === p.id) {
+            this.editingProduct.set(null);
           }
           this.deleteDialogOpen.set(false);
           this.pendingDelete.set(null);
@@ -656,4 +520,3 @@ export class ProductsPage {
     });
   }
 }
-

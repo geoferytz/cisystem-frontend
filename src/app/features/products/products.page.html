@@ -109,67 +109,31 @@
           @for (p of displayedProducts(); track p) {
             <tr class="border-t border-slate-100 dark:border-slate-700">
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.sku }}
-                } @else {
-                  <cis-form-field [field]="editField('sku')" [control]="editForm.controls.sku" />
-                }
+                {{ p.sku }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.barcode || '-' }}
-                } @else {
-                  <cis-form-field [field]="editField('barcode')" [control]="editForm.controls.barcode" />
-                }
+                {{ p.barcode || '-' }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ latestBatchNumber(p) }}
-                } @else {
-                  <cis-form-field [field]="batchEditField(p)" [control]="editForm.controls.batchNumber" />
-                }
+                {{ latestBatchNumber(p) }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.name }}
-                } @else {
-                  <cis-form-field [field]="editField('name')" [control]="editForm.controls.name" />
-                }
+                {{ p.name }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.brand || '-' }}
-                } @else {
-                  <cis-form-field [field]="editField('brand')" [control]="editForm.controls.brand" />
-                }
+                {{ p.brand || '-' }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.category || '-' }}
-                } @else {
-                  <cis-form-field [field]="categoryEditField()" [control]="editForm.controls.category" />
-                }
+                {{ p.category || '-' }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.buyingPrice | money }}
-                } @else {
-                  <cis-form-field [field]="editField('buyingPrice', { type: 'currency' })" [control]="editForm.controls.buyingPrice" />
-                }
+                {{ p.buyingPrice | money }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.sellingPrice | money }}
-                } @else {
-                  <cis-form-field [field]="editField('sellingPrice', { type: 'currency' })" [control]="editForm.controls.sellingPrice" />
-                }
+                {{ p.sellingPrice | money }}
               </td>
               <td class="px-3 py-2 text-slate-900 dark:text-slate-300">
-                @if (editingId() !== p.id) {
-                  {{ p.unitOfMeasure ?? '-' }}
-                } @else {
-                  <cis-form-field [field]="editField('unitOfMeasure')" [control]="editForm.controls.unitOfMeasure" />
-                }
+                {{ p.unitOfMeasure ?? '-' }}
               </td>
               <td class="px-3 py-2">
                 <span class="text-slate-800 dark:text-slate-200" [class.text-[#B81104]]="!p.active">
@@ -177,7 +141,6 @@
                 </span>
               </td>
               <td class="px-3 py-2">
-                @if (editingId() !== p.id) {
                   <cis-row-actions>
                     @if (perm.canEdit('PRODUCTS')) {
                       <button
@@ -210,24 +173,6 @@
                       </button>
                     }
                   </cis-row-actions>
-                } @else {
-                  <div class="flex gap-2">
-                    <button
-                      class="rounded-lg bg-emerald-700 px-2 py-1 text-xs font-semibold text-white disabled:cursor-not-allowed disabled:opacity-70"
-                      (click)="saveEdit()"
-                      [disabled]="loading() || editForm.invalid"
-                      >
-                      {{ 'common.save' | translate }}
-                    </button>
-                    <button
-                      class="rounded-lg bg-slate-700 dark:bg-slate-600 px-2 py-1 text-xs font-semibold text-white disabled:cursor-not-allowed disabled:opacity-70"
-                      (click)="cancelEdit()"
-                      [disabled]="loading()"
-                      >
-                      {{ 'common.close' | translate }}
-                    </button>
-                  </div>
-                }
               </td>
             </tr>
           }
@@ -236,6 +181,10 @@
     </div>
   </section>
 </div>
+
+@if (editingProduct(); as p) {
+  <cis-product-edit-dialog [product]="p" (saved)="onEditSaved()" (cancelled)="editingProduct.set(null)" />
+}
 
 @if (createDialogOpen()) {
   <div class="cis-modal-overlay fixed inset-0 z-40">

@@ -1,0 +1,74 @@
+<section class="planner">
+  <header class="bar">
+    <div><h2 class="text-xl">{{ 'nav.calendar' | translate }}</h2><p>Personal reminders and branch events &middot; East Africa Time</p></div>
+    <button class="primary" [disabled]="!api.branch.loaded() || api.branch.viewOnly()" (click)="add()">+ Add item</button>
+  </header>
+  <cis-sticky-notes />
+  @if (open()) {
+    <form class="panel" (ngSubmit)="save()">
+      <h3>Schedule in {{ api.branch.writeBranch() }}</h3>
+      <div class="fields">
+        <label>Type<select name="kind" [(ngModel)]="form.kind"><option value="REMINDER">Private reminder</option>
+          @if (admin()) { <option value="EVENT">Branch event</option> }</select></label>
+        <label>Title<input name="title" maxlength="160" required [(ngModel)]="form.title"></label>
+        @if (form.kind === 'EVENT') {
+          <label><span><input type="checkbox" name="allDay" [(ngModel)]="form.allDay"> All day</span></label>
+        }
+        @if (form.kind === 'EVENT' && form.allDay) {
+          <label>Date<input type="date" name="date" required [(ngModel)]="form.date"></label>
+        } @else {
+          <label>{{ form.kind === 'EVENT' ? 'Starts' : 'Due' }} (EAT)<input type="datetime-local" name="start" required [(ngModel)]="form.start"></label>
+          @if (form.kind === 'EVENT') { <label>Ends (EAT)<input type="datetime-local" name="end" required [(ngModel)]="form.end"></label> }
+        }
+        <label>Notify<select name="lead" [(ngModel)]="form.lead"><option [ngValue]="0">At the scheduled time</option>
+          <option [ngValue]="15">15 minutes before</option><option [ngValue]="1440">1 day before</option></select></label>
+        @if (form.kind === 'EVENT') {
+          <label>Also notify branch staff (optional)<select multiple name="staff" [(ngModel)]="form.recipients">
+            @for (p of people(); track p.id) { <option [value]="p.id">{{ p.name }}</option> }
+          </select></label>
+        }
+      </div>
+      <div class="buttons"><button class="primary" [disabled]="busy()">Save</button><button type="button" [disabled]="busy()" (click)="open.set(false)">Close</button></div>
+    </form>
+  }
+  <div class="buttons">
+    <button [attr.aria-pressed]="!month()" (click)="view('')">Today &amp; Upcoming</button>
+    <button [attr.aria-pressed]="!!month()" (click)="view(month() || today().slice(0,7))">Month</button>
+    @if (month()) { <input aria-label="Calendar month" type="month" [ngModel]="month()" (ngModelChange)="view($event)"> }
+  </div>
+  @if (month()) {
+    <div class="month panel">
+      @for (w of ['Mon','Tue','Wed','Thu','Fri','Sat','Sun']; track w) { <small>{{w}}</small> }
+      @for (d of days(); track $index) {
+        @if (d) { <button [attr.aria-label]="d + ', ' + count(d) + ' items'" [attr.aria-pressed]="day() === d" (click)="view(month(), day() === d ? '' : d)">
+          {{ +d.slice(-2) }} @if (count(d)) { <b>{{count(d)}}</b> }
+        </button> } @else { <span></span> }
+      }
+    </div>
+  }
+  @if (error()) { <p class="text-red-600" role="alert">{{ error() }}</p> }
+  <section class="panel" aria-live="polite">
+    <div class="bar"><h3>{{ focus() ? 'Selected item' : day() || (month() ? 'This month' : 'Overdue and next month') }}</h3>
+      @if (focus() || day()) { <button (click)="view(month())">Show all</button> }
+    </div>
+    @if (loading()) { <p>Loading calendar…</p> } @else {
+      @for (i of list(); track i.id) {
+        <article><small>{{ i.kind === 'EVENT' ? 'Branch event' : 'Private reminder' }} &middot; {{ i.branch }}
+          @if (i.done) { &middot; Done } @else if (overdue(i)) { <strong class="text-red-600"> &middot; Overdue</strong> }
+        </small><h4>{{i.title}}</h4>
+        <p>{{ i.allDay ? date(i.start) + ' (all day)' : clock.format(timestamp(i.start)) }}
+          @if (i.end && !i.allDay) { &ndash; {{ clock.format(timestamp(i.end)) }} }</p>
+        <div class="buttons">
+          @if (i.mine && !api.branch.viewOnly()) {
+            @if (i.kind === 'REMINDER' && !i.done) {
+              <button [disabled]="busy()" (click)="act(i,'DONE')">Mark done</button>
+              @if (overdue(i) || dueIds().has(i.id)) { <button [disabled]="busy()" (click)="act(i,'SNOOZE')">Snooze 15 min</button> }
+            }
+            <button [disabled]="busy()" (click)="act(i,'CANCEL')">Cancel item</button>
+          }
+          @if (dueIds().has(i.id)) { <button [disabled]="busy()" (click)="act(i,'DISMISS')">Dismiss my alert</button> }
+        </div></article>
+      } @empty { @if (!error()) { <p>No items for this selection.</p> } }
+    }
+  </section>
+</section>

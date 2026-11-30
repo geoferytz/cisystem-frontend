@@ -28,6 +28,7 @@ export const routes: Routes = [
     canActivate: [authGuard],
     children: [
       { path: 'home', component: HomePage },
+      { path: 'calendar', loadComponent: () => import('./features/calendar/calendar.page').then(m => m.CalendarPage) },
       {
         path: 'counter',
         loadComponent: () => import('./features/counter/counter.page').then(m => m.CounterPage),

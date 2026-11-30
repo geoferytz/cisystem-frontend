@@ -11,6 +11,7 @@ import { ToastsComponent } from '../../shared/ui/toasts/toasts.component';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { PendingReceivingService } from '../../shared/services/pending-receiving.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
+import { CalendarService } from '../../shared/services/calendar.service';
 import { ResponsiveTablesDirective } from '../../shared/ui/table/table-shell.component';
 
 type MeQueryResult = {
@@ -57,6 +58,7 @@ type UsersQueryResult = {
   standalone: true,
   imports: [CommonModule, A11yModule, RouterLink, RouterLinkActive, RouterOutlet, ShellHeaderComponent, ToastsComponent, TranslatePipe],
   hostDirectives: [ResponsiveTablesDirective],
+  providers: [CalendarService],
   templateUrl: './shell.layout.html',
   styleUrl: './shell.layout.scss'
 })
@@ -80,6 +82,8 @@ export class ShellLayout {
   });
 
   salesExpanded = signal(false);
+  customersExpanded = signal(false);
+  isCustomersSection = computed(() => /^\/(?:customers|calendar)(?:[/?#;]|$)/.test(this.currentUrl()));
   isSalesSection = computed(() => {
     const url = this.currentUrl();
     return url.startsWith('/sales') || url.startsWith('/my-sales');
@@ -101,6 +105,7 @@ export class ShellLayout {
   userMenuOpen = signal(false);
   notificationsOpen = signal(false);
   notificationsCount = signal(0);
+  readonly calendar = inject(CalendarService);
   private readonly pendingReceiving = inject(PendingReceivingService);
   private readonly branchCtx = inject(BranchContext);
   pendingReceivingCount = this.pendingReceiving.count;
@@ -367,6 +372,7 @@ export class ShellLayout {
   }
 
   private closeSections(): void {
+    this.customersExpanded.set(false);
     this.productsExpanded.set(false);
     this.salesExpanded.set(false);
     this.financeExpanded.set(false);

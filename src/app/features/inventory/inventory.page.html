@@ -111,6 +111,7 @@
           <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.batch' | translate }}</th>
           <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.expiry' | translate }}</th>
           <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.location' | translate }}</th>
+          <th class="px-3 py-2 text-right text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.sellingPrice' | translate }}</th>
           <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.status' | translate }}</th>
           <th class="px-3 py-2 text-right text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.qty' | translate }}</th>
           <th class="px-3 py-2 text-right text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.actions' | translate }}</th>
@@ -124,6 +125,7 @@
             <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ i.batchNumber }}</td>
             <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ i.expiryDate }}</td>
             <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ i.location }}</td>
+            <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums text-slate-900 dark:text-slate-300">{{ i.sellingPrice | money }}</td>
             <td class="px-3 py-2">
               <span class="inline-flex items-center rounded-full px-2 py-1 text-xs font-semibold ring-1" [class]="statusClasses(i)">
                 {{ statusLabel(i) }}
@@ -156,6 +158,16 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" d="M4 21v-7M4 10V3m8 18v-9m0-4V3m8 18v-5m0-4V3M1 14h6M9 8h6m2 8h6" /></svg>
                 Adjust
               </button>
+              @if (canEditProduct()) {
+                <button
+                  class="cis-row-action"
+                  (click)="openEdit(i)"
+                  [disabled]="loading()"
+                  >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
+                  {{ 'common.edit' | translate }}
+                </button>
+              }
             </cis-row-actions>
           </td>
         </tr>
@@ -164,6 +176,10 @@
   </table>
 </div>
 </div>
+
+@if (editingProduct(); as p) {
+  <cis-product-edit-dialog [product]="p" (saved)="onEditSaved()" (cancelled)="editingProduct.set(null)" />
+}
 
 @if (toastMessage()) {
   <div
