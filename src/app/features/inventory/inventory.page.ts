@@ -127,7 +127,11 @@ export class InventoryPage {
   }
 
   canEditProduct(): boolean {
-    return this.perm.canEdit('INVENTORY') || this.perm.canEdit('PRODUCTS');
+    return !this.branchCtx.viewOnly() && this.perm.can('INVENTORY', 'EDIT_PRODUCT');
+  }
+
+  canAdjust(): boolean {
+    return !this.branchCtx.viewOnly() && this.perm.can('INVENTORY', 'ADJUST');
   }
 
   openEdit(i: InventoryItem): void {
@@ -162,6 +166,7 @@ export class InventoryPage {
   }
 
   openAdjust(i: InventoryItem): void {
+    if (!this.canAdjust()) return;
     this.pendingAdjust.set(i);
     this.adjustError.set(null);
     this.adjustForm.reset({ delta: null, location: i.location, note: '' });

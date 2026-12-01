@@ -22,10 +22,10 @@
           <span class="rp-badge">{{ order.activation ? 'New product — pending receipt' : 'Pending receipt' }}</span>
           <strong>{{ orderTotal(order.lines) | money }}</strong>
           <div class="rp-actions">
-            @if (perm.canDelete('PURCHASING')) {
+            @if (canDeleteOrder()) {
               <button type="button" class="danger" [disabled]="busy()" (click)="deleteTarget.set(order)">Delete</button>
             }
-            @if (perm.canCreate('PURCHASING')) {
+            @if (canReceive()) {
               <button type="button" class="primary" [disabled]="busy()" (click)="openReceipt(order)">Receive</button>
             }
           </div>

@@ -99,6 +99,14 @@ export class SessionService {
     });
   }
 
+  /** Ends this session server-side (best effort), then clears local auth state. */
+  logout(): void {
+    if (this.auth.accessToken()) {
+      this.gql.request('mutation Logout { logout }').subscribe({ error: () => {} });
+    }
+    this.auth.clear();
+  }
+
   expire(): void {
     if (!this.auth.accessToken()) return;
     this.auth.clear();

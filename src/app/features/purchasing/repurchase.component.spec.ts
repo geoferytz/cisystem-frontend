@@ -21,7 +21,7 @@ describe('RepurchaseComponent', () => {
     });
     await TestBed.configureTestingModule({ imports: [RepurchaseComponent], providers: [
       { provide: GraphqlService, useValue: { request } },
-      { provide: PermissionService, useValue: { canCreate: () => true, canEdit: () => true } }
+      { provide: PermissionService, useValue: new Proxy({}, { get: () => () => true }) }
     ] }).compileComponents();
   });
   const setup = () => {

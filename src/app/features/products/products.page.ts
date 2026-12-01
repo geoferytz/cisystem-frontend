@@ -494,7 +494,9 @@ export class ProductsPage {
       input: {
         id: crypto.randomUUID(),
         activation: true,
-        branch: this.branchCtx.writeBranch(),
+        // The chosen stock location becomes the order branch — received stock lands there,
+        // and only users locked to that branch see it in pending receiving / inventory.
+        branch: (value.location ?? '').trim() || this.branchCtx.writeBranch(),
         lines: [{
           productId,
           quantity: value.initialQuantity ?? 0,

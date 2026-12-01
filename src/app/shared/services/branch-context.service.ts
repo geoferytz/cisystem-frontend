@@ -90,8 +90,13 @@ export class BranchContext {
   select(code: string | null): void {
     this.selected.set(code);
     try {
-      if (code == null) localStorage.removeItem(STORAGE_KEY);
-      else localStorage.setItem(STORAGE_KEY, code);
+      const key = this.storageKey();
+      if (code == null) localStorage.removeItem(key);
+      else {
+        localStorage.setItem(key, code);
+        // Keep the legacy shared key clean so it can't leak into another account's tab.
+        if (key !== STORAGE_KEY) localStorage.removeItem(STORAGE_KEY);
+      }
     } catch {
       /* ignore */
     }
@@ -102,9 +107,15 @@ export class BranchContext {
     return { branch: this.effective() };
   }
 
+  private storageKey(): string {
+    const sid = this.auth.sessionId();
+    return sid ? `${STORAGE_KEY}.${sid}` : STORAGE_KEY;
+  }
+
   private restore(): string | null {
     try {
-      const v = localStorage.getItem(STORAGE_KEY);
+      const scoped = localStorage.getItem(this.storageKey());
+      const v = scoped ?? localStorage.getItem(STORAGE_KEY);
       return v && v.trim() ? v.trim() : null;
     } catch {
       return null;

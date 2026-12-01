@@ -150,14 +150,16 @@
           </td>
           <td class="px-3 py-2 text-right">
             <cis-row-actions>
-              <button
-                class="cis-row-action"
-                (click)="openAdjust(i)"
-                [disabled]="loading()"
-                >
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" d="M4 21v-7M4 10V3m8 18v-9m0-4V3m8 18v-5m0-4V3M1 14h6M9 8h6m2 8h6" /></svg>
-                Adjust
-              </button>
+              @if (canAdjust()) {
+                <button
+                  class="cis-row-action"
+                  (click)="openAdjust(i)"
+                  [disabled]="loading()"
+                  >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" d="M4 21v-7M4 10V3m8 18v-9m0-4V3m8 18v-5m0-4V3M1 14h6M9 8h6m2 8h6" /></svg>
+                  Adjust
+                </button>
+              }
               @if (canEditProduct()) {
                 <button
                   class="cis-row-action"

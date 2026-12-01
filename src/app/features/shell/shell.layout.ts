@@ -417,7 +417,7 @@ export class ShellLayout {
   }
 
   logout(): void {
-    this.auth.clear();
+    this.session.logout();
     location.href = '/login';
   }
 }

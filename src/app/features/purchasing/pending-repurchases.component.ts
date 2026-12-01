@@ -45,7 +45,16 @@ export class PendingRepurchasesComponent {
   deleteTarget = signal<RepurchaseOrder | null>(null);
 
   constructor() {
+    this.perm.load();
     this.refresh();
+  }
+
+  canReceive(): boolean {
+    return this.perm.canCreate('PURCHASING') || this.perm.can('INVENTORY', 'RECEIVE');
+  }
+
+  canDeleteOrder(): boolean {
+    return this.perm.canDelete('PURCHASING') || this.perm.can('INVENTORY', 'DELETE_PENDING');
   }
 
   refresh(): void {
@@ -79,7 +88,7 @@ export class PendingRepurchasesComponent {
 
   deleteOrder(): void {
     const order = this.deleteTarget();
-    if (!order || this.busy() || !this.perm.canDelete('PURCHASING')) return;
+    if (!order || this.busy() || !this.canDeleteOrder()) return;
     this.busy.set(true); this.error.set(null);
     this.gql.request<{ deletePendingRepurchase: boolean }>(`mutation DeletePendingRepurchase($id: ID!) {
       deletePendingRepurchase(id: $id)
@@ -95,7 +104,7 @@ export class PendingRepurchasesComponent {
 
   receiveOrder(): void {
     const order = this.receiptOrder();
-    if (!order || this.busy() || !this.perm.canCreate('PURCHASING')) return;
+    if (!order || this.busy() || !this.canReceive()) return;
     const now = new Date();
     const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
     if (this.receiptLines.some(l => (l.batchNumber ?? '').trim().length > 80 || !/^\d{4}-\d{2}-\d{2}$/.test(l.expiryDate) || l.expiryDate < today || !(l.qty > 0))) {

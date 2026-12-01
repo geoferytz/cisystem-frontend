@@ -3,6 +3,7 @@ import { Component, computed, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 
 import { AuthService } from '../../core/auth/auth.service';
+import { SessionService } from '../../core/auth/session.service';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { TranslationService } from '../../core/i18n/translation.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
@@ -187,6 +188,7 @@ export class HomePage {
   constructor(
     private readonly gql: GraphqlService,
     private readonly auth: AuthService,
+    private readonly session: SessionService,
     private readonly router: Router,
     private readonly translation: TranslationService
   ) {
@@ -220,7 +222,7 @@ export class HomePage {
   }
 
   logout(): void {
-    this.auth.clear();
+    this.session.logout();
     this.router.navigateByUrl('/login');
   }
 }
