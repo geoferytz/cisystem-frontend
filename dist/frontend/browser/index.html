@@ -11,6 +11,15 @@
   <link rel="icon" type="image/png" href="/icona.png">
   <link rel="apple-touch-icon" href="/icona.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('cisystem-theme');
+        var dark = stored === 'dark' || (stored !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    })();
+  </script>
   <!-- <style>
     .boot-splash {
       position: fixed;
@@ -124,5 +133,5 @@
     </div> -->
   </app-root>
   <noscript>Please enable JavaScript to use Naboo Sales &amp; Management System.</noscript>
-<link rel="modulepreload" href="chunk-5AXHCPHD.js"><link rel="modulepreload" href="chunk-XK5YNHEK.js"><link rel="modulepreload" href="chunk-HS67ZGEQ.js"><link rel="modulepreload" href="chunk-ICHVZANA.js"><link rel="modulepreload" href="chunk-KLCXGQ4U.js"><link rel="modulepreload" href="chunk-EMR7QHS5.js"><link rel="modulepreload" href="chunk-62NR47CY.js"><link rel="modulepreload" href="chunk-BRJYGX7K.js"><link rel="modulepreload" href="chunk-RKLBES4I.js"><link rel="modulepreload" href="chunk-WSWDK6S5.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-BQRQQCOG.js" type="module"></script></body>
+<link rel="modulepreload" href="chunk-RGYMKE6T.js"><link rel="modulepreload" href="chunk-UZPMHYLX.js"><link rel="modulepreload" href="chunk-3Q2FRPEH.js"><link rel="modulepreload" href="chunk-BZDCLJ2A.js"><link rel="modulepreload" href="chunk-FYEUNJVO.js"><link rel="modulepreload" href="chunk-T6OUNGXT.js"><link rel="modulepreload" href="chunk-DJBDGL7F.js"><link rel="modulepreload" href="chunk-QOSF2VBX.js"><link rel="modulepreload" href="chunk-LE3EL2YY.js"><link rel="modulepreload" href="chunk-4K7PKX36.js"><script src="polyfills-5CFQRCPP.js" type="module"></script><script src="main-AJ3FCUR6.js" type="module"></script></body>
 </html>

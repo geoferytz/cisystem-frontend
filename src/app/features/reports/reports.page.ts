@@ -405,7 +405,7 @@ export class ReportsPage {
     }`;
     this.gql.request<PeriodSalesQueryResult>(q, { from, to, branch: this.branchCtx.effective() }).subscribe({
       next: (res) => {
-        this.periodDays.set(res.salesDailyReports ?? []);
+        this.periodDays.set([...(res.salesDailyReports ?? [])].sort((a, b) => a.date.localeCompare(b.date)));
         this.periodLoading.set(false);
       },
       error: () => this.periodLoading.set(false)

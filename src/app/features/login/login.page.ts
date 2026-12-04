@@ -8,6 +8,7 @@ import { AuthService } from '../../core/auth/auth.service';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { TranslationService } from '../../core/i18n/translation.service';
+import { ThemeService } from '../../core/theme/theme.service';
 
 type LoginMutationResult = {
   login: {
@@ -36,12 +37,18 @@ export class LoginPage {
 
   private readonly fb = inject(FormBuilder);
   private readonly translationService = inject(TranslationService);
+  private readonly themeService = inject(ThemeService);
   private readonly destroyRef = inject(DestroyRef);
 
   private readonly emailInput = viewChild<ElementRef<HTMLInputElement>>('emailInput');
   private readonly passwordInput = viewChild<ElementRef<HTMLInputElement>>('passwordInput');
 
   currentLang = computed(() => this.translationService.currentLang());
+  isDark = this.themeService.isDark;
+
+  toggleTheme(): void {
+    this.themeService.toggleTheme();
+  }
 
   form = this.fb.group({
     email: ['', [Validators.required, Validators.email]],

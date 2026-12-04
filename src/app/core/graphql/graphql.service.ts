@@ -48,7 +48,7 @@ export class GraphqlService {
     }
     const m = /\bmutation\b[\s\S]*?\{\s*([A-Za-z_]\w*)/.exec(query);
     const name = m ? m[1].toLowerCase() : '';
-    return name && !name.includes('login') && !name.includes('authenticate') && !name.includes('token') ? m![1] : null;
+    return name && !name.includes('login') && !name.includes('logout') && !name.includes('authenticate') && !name.includes('token') ? m![1] : null;
   }
 
   private mutationMessage(name: string): string {

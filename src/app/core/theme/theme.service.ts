@@ -1,29 +1,43 @@
 import { Injectable, signal, computed } from '@angular/core';
-import { inject } from '@angular/core';
 
 @Injectable({
   providedIn: 'root'
 })
 export class ThemeService {
   private readonly STORAGE_KEY = 'cisystem-theme';
-  
-  private _isDark = signal<boolean>(this.loadThemeFromStorage());
-  
+  private readonly mediaQuery =
+    typeof window !== 'undefined' ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+
+  private _isDark = signal<boolean>(this.resolveInitial());
+
   readonly isDark = this._isDark.asReadonly();
   readonly themeClass = computed(() => this._isDark() ? 'dark' : 'light');
 
   constructor() {
     this.applyTheme();
+
+    // Follow the device/browser theme until the user picks one manually.
+    this.mediaQuery?.addEventListener('change', (e) => {
+      if (!this.storedChoice()) {
+        this.setThemeInternal(e.matches, false);
+      }
+    });
   }
 
-  private loadThemeFromStorage(): boolean {
-    if (typeof window === 'undefined') return false;
+  private storedChoice(): 'dark' | 'light' | null {
+    if (typeof window === 'undefined') return null;
     try {
       const stored = localStorage.getItem(this.STORAGE_KEY);
-      return stored === 'dark';
+      return stored === 'dark' || stored === 'light' ? stored : null;
     } catch {
-      return false;
+      return null;
     }
+  }
+
+  private resolveInitial(): boolean {
+    const stored = this.storedChoice();
+    if (stored) return stored === 'dark';
+    return this.mediaQuery?.matches ?? false;
   }
 
   private saveThemeToStorage(isDark: boolean): void {
@@ -38,23 +52,30 @@ export class ThemeService {
   private applyTheme(): void {
     if (typeof document === 'undefined') return;
     const html = document.documentElement;
-    
+
     if (this._isDark()) {
       html.classList.add('dark');
     } else {
       html.classList.remove('dark');
     }
+
+    document.querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', this._isDark() ? '#17123a' : '#7367d8');
+  }
+
+  private setThemeInternal(isDark: boolean, persist: boolean): void {
+    this._isDark.set(isDark);
+    if (persist) {
+      this.saveThemeToStorage(isDark);
+    }
+    this.applyTheme();
   }
 
   toggleTheme(): void {
-    this._isDark.update(v => !v);
-    this.saveThemeToStorage(this._isDark());
-    this.applyTheme();
+    this.setThemeInternal(!this._isDark(), true);
   }
 
   setTheme(isDark: boolean): void {
-    this._isDark.set(isDark);
-    this.saveThemeToStorage(isDark);
-    this.applyTheme();
+    this.setThemeInternal(isDark, true);
   }
 }

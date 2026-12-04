@@ -381,6 +381,7 @@ const translations: Record<AppLanguage, Record<TranslationKey, string>> = {
     'login.errInactive': 'Your account is inactive. Contact your administrator.',
     'login.errNetwork': 'Cannot reach the server. Check your internet connection and try again.',
     'login.errGeneric': 'Sign in failed. Please try again.',
+    'login.brandDesc': 'One platform for sales, inventory, purchasing, customers and reporting — across every branch.',
 
     'customers.title': 'Customers',
     'customers.subtitle': 'Customer records, purchases and debts',
@@ -863,6 +864,7 @@ const translations: Record<AppLanguage, Record<TranslationKey, string>> = {
     'login.errInactive': 'Akaunti yako imesitishwa. Wasiliana na msimamizi.',
     'login.errNetwork': 'Imeshindwa kufikia seva. Angalia mtandao wako kisha ujaribu tena.',
     'login.errGeneric': 'Kuingia kumeshindwa. Tafadhali jaribu tena.',
+    'login.brandDesc': 'Jukwaa moja la mauzo, hesabu, ununuzi, wateja na ripoti — katika kila branch.',
 
     'customers.title': 'Wateja',
     'customers.subtitle': 'Taarifa za wateja, manunuzi na madeni',

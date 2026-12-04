@@ -14,15 +14,11 @@
     </button>
   }
 
-  @if (showHomeBrand) {
-    <a routerLink="/home" class="flex items-baseline gap-2">
-      <span class="text-sm font-bold text-primary-800 dark:text-primary-200">Gyla Cosmetics</span>
-      <span class="hidden sm:inline text-xs font-light text-slate-400 dark:text-slate-500">|</span>
-      <span class="hidden sm:inline text-xs italic font-semibold text-slate-500 dark:text-slate-400">Your Beauty, Our Duty</span>
-    </a>
-  } @else {
-    <a routerLink="/home" class="text-sm font-bold text-primary-800 dark:text-primary-200 md:hidden">NABOO</a>
-  }
+  <a routerLink="/home" class="flex items-baseline gap-2">
+    <span class="text-sm font-bold text-primary-800 dark:text-primary-200">Gyla Cosmetics</span>
+    <span class="hidden sm:inline text-xs font-light text-slate-400 dark:text-slate-500">|</span>
+    <span class="hidden sm:inline text-xs italic font-semibold text-slate-500 dark:text-slate-400">Your Beauty, Our Duty</span>
+  </a>
 
   <div class="ml-auto flex items-center justify-end gap-1 sm:gap-3">
     <div class="relative" (click)="$event.stopPropagation()">
