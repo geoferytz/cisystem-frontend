@@ -405,11 +405,17 @@ export class ReportsPage {
     }`;
     this.gql.request<PeriodSalesQueryResult>(q, { from, to, branch: this.branchCtx.effective() }).subscribe({
       next: (res) => {
-        this.periodDays.set([...(res.salesDailyReports ?? [])].sort((a, b) => a.date.localeCompare(b.date)));
+        this.periodDays.set([...(res.salesDailyReports ?? [])].sort((a, b) => b.date.localeCompare(a.date)));
         this.periodLoading.set(false);
       },
       error: () => this.periodLoading.set(false)
     });
+  }
+
+  /** Format an ISO date (YYYY-MM-DD) as DD-MM-YYYY for display. */
+  fmtDate(iso: string | null | undefined): string {
+    const [y, m, d] = String(iso ?? '').split('-');
+    return y && m && d ? `${d}-${m}-${y}` : String(iso ?? '');
   }
 
   // ---- Printing ----
@@ -464,7 +470,7 @@ export class ReportsPage {
           title: 'Per day',
           headers: ['Date', 'Sales', 'Cost', 'Profit', 'Returns'],
           align: ['l', 'r', 'r', 'r', 'r'],
-          rows: this.periodDays().map(d => [d.date, this.reportPrint.moneyStr(d.totalSalesAmount), this.reportPrint.moneyStr(d.totalCostAmount), this.reportPrint.moneyStr(d.totalProfitAmount), this.reportPrint.moneyStr(d.totalReturnsAmount ?? 0)])
+          rows: this.periodDays().map(d => [this.fmtDate(d.date), this.reportPrint.moneyStr(d.totalSalesAmount), this.reportPrint.moneyStr(d.totalCostAmount), this.reportPrint.moneyStr(d.totalProfitAmount), this.reportPrint.moneyStr(d.totalReturnsAmount ?? 0)])
         },
         {
           title: 'Per product',
@@ -626,7 +632,7 @@ export class ReportsPage {
             { header: 'Date' }, { header: 'Sales', align: 'r', money: true }, { header: 'Cost', align: 'r', money: true },
             { header: 'Profit', align: 'r', money: true }, { header: 'Returns', align: 'r', money: true }
           ],
-          rows: this.periodDays().map(d => [d.date, d.totalSalesAmount, d.totalCostAmount, d.totalProfitAmount, d.totalReturnsAmount ?? 0])
+          rows: this.periodDays().map(d => [this.fmtDate(d.date), d.totalSalesAmount, d.totalCostAmount, d.totalProfitAmount, d.totalReturnsAmount ?? 0])
         },
         {
           title: 'Per product',

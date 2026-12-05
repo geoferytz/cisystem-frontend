@@ -172,7 +172,7 @@
           <tbody>
             @for (d of periodDays(); track d) {
               <tr class="border-t border-slate-100 dark:border-slate-700">
-                <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ d.date }}</td>
+                <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ fmtDate(d.date) }}</td>
                 <td class="px-3 py-2 text-right font-semibold text-slate-900 dark:text-slate-300">{{ d.totalSalesAmount | money }}</td>
                 <td class="px-3 py-2 text-right text-slate-900 dark:text-slate-300">{{ d.totalCostAmount | money }}</td>
                 <td class="px-3 py-2 text-right font-semibold text-emerald-600 dark:text-emerald-400">{{ d.totalProfitAmount | money }}</td>
@@ -204,7 +204,7 @@
           </button>
         }
       </div>
-      <div class="mt-1 text-xs text-slate-500 dark:text-slate-400">Kipindi: {{ periodForm.value.from }} → {{ periodForm.value.to }}</div>
+      <div class="mt-1 text-xs text-slate-500 dark:text-slate-400">Kipindi: {{ fmtDate(periodForm.value.from) }} → {{ fmtDate(periodForm.value.to) }}</div>
       <div class="mt-3 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400">{{ 'reports.byPayment' | translate }}</div>
       <div class="mt-1 overflow-auto rounded-xl ring-1 ring-slate-100 dark:ring-slate-700">
         <table class="w-full border-collapse text-sm">
