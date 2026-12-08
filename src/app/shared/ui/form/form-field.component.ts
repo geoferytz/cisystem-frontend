@@ -74,9 +74,9 @@ export class CisFieldTplDirective {
 }
 
 const CONTROL =
-  'rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8] disabled:opacity-60';
+  'rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf] disabled:opacity-60';
 const COMPACT_CONTROL =
-  'w-full rounded-lg border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-2 py-1 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8] disabled:opacity-60';
+  'w-full rounded-lg border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-2 py-1 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf] disabled:opacity-60';
 const LABEL = 'grid gap-2 text-xs text-slate-700 dark:text-slate-300';
 const INVALID = 'border-[#B81104] dark:border-red-500';
 

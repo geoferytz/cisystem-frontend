@@ -92,7 +92,7 @@
           <div class="counter-empty" role="status">Loading your product catalog…</div>
         }
         @if (lines().length) {
-          <button type="button" class="sticky top-24 z-10 mb-3 w-full rounded-xl bg-primary-500 px-4 py-3 text-sm font-semibold text-white shadow-lg min-[1101px]:hidden" (click)="viewCart(cartPanel)">View cart ({{ itemCount() }}) · {{ total() | money }}</button>
+          <button type="button" class="counter-viewcart sticky top-24 z-10 mb-3 w-full rounded-xl bg-primary-500 px-4 py-3 text-sm font-semibold text-white shadow-lg min-[1101px]:hidden" (click)="viewCart(cartPanel)">View cart ({{ itemCount() }}) · {{ total() | money }}</button>
         }
         @if (!catalogLoading()) {
           <div class="counter-product-grid">
@@ -118,7 +118,7 @@
                 </small>
               }
               @if (product.suggestedSellingPrice !== null) {
-                <span class="counter-product-price" style="font-size: 0.8rem; color: #7367d8;">
+                <span class="counter-product-price" style="font-size: 0.8rem; color: #5d4bbf;">
                   {{ 'common.suggested' | translate }} {{ product.suggestedSellingPrice | money }}
                 </span>
               }

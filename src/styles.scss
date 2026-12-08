@@ -11,7 +11,7 @@
     --cis-primary-hover: theme('colors.primary.600');
     --cis-primary-strong: theme('colors.primary.800');
     --cis-primary-soft: theme('colors.primary.100');
-    --cis-primary-rgb: 115, 103, 216;
+    --cis-primary-rgb: 93, 75, 191;
     --cis-accent: theme('colors.primary.300');
     --cis-page: theme('colors.slate.50');
     --cis-surface: #ffffff;
@@ -129,7 +129,7 @@ app-shell-header > header {
    Add .cis-stat-grid to a grid of white cards; tones rotate automatically,
    or pin one with data-tone="violet|green|orange|teal|pink|blue|red". */
 .cis-stat-grid > .bg-white {
-  --stat: 115, 103, 216;
+  --stat: 93, 75, 191;
   --stat-ink: 79, 67, 168;
   --stat-from: #f4f2ff;
   --stat-to: #e2defc;
@@ -141,7 +141,7 @@ app-shell-header > header {
 .cis-stat-grid > .bg-white:nth-child(6n + 5) { --stat: 236, 72, 153; --stat-ink: 190, 24, 93; --stat-from: #fff0f6; --stat-to: #ffd9e8; }
 .cis-stat-grid > .bg-white:nth-child(6n + 6) { --stat: 59, 130, 246; --stat-ink: 29, 78, 216; --stat-from: #edf4ff; --stat-to: #d8e6ff; }
 
-.cis-stat-grid > .bg-white[data-tone='violet'] { --stat: 115, 103, 216; --stat-ink: 79, 67, 168; --stat-from: #f4f2ff; --stat-to: #e2defc; }
+.cis-stat-grid > .bg-white[data-tone='violet'] { --stat: 93, 75, 191; --stat-ink: 79, 67, 168; --stat-from: #f4f2ff; --stat-to: #e2defc; }
 .cis-stat-grid > .bg-white[data-tone='green'] { --stat: 34, 181, 115; --stat-ink: 21, 128, 61; --stat-from: #ecfbf3; --stat-to: #d2f4e1; }
 .cis-stat-grid > .bg-white[data-tone='orange'] { --stat: 245, 158, 11; --stat-ink: 180, 83, 9; --stat-from: #fff6e8; --stat-to: #ffe6c4; }
 .cis-stat-grid > .bg-white[data-tone='teal'] { --stat: 20, 184, 196; --stat-ink: 14, 116, 144; --stat-from: #e8fafb; --stat-to: #ccf1f4; }

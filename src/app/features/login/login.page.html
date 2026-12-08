@@ -1,4 +1,9 @@
+<!-- LOGIN PAGE LAYOUT
+     Two-column split: brand/marketing panel (left) + sign-in form (right).
+     On screens <=860px it collapses to one column with the form on top (see login.page.scss).
+     All visual behavior lives in login.page.scss; all logic in login.page.ts. -->
 <div class="cis-login-shell">
+  <!-- Decorative animated background shapes (pure CSS, aria-hidden). Safe to remove if they cause GPU issues. -->
   <div class="cis-bg-shapes" aria-hidden="true">
     <span class="cis-shape cis-shape-circle"></span>
     <span class="cis-shape cis-shape-circle-2"></span>
@@ -8,6 +13,9 @@
     <span class="cis-shape cis-shape-dot"></span>
   </div>
 
+  <!-- Top-right controls: dark/light theme toggle + EN/SW language toggle.
+       ThemeService persists the choice in localStorage ('cisystem-theme');
+       if unset, the app follows the OS/browser prefers-color-scheme. -->
   <div class="cis-top-actions">
     <button
       type="button"
@@ -31,7 +39,10 @@
     </div>
   </div>
 
+  <!-- Main split container: grid with [brand] | [divider] | [form]. -->
   <div class="cis-login-split">
+    <!-- LEFT: brand panel — logo, title, system description, module chips, contact info.
+         Module labels reuse nav.* translation keys so they match the sidebar. -->
     <section class="cis-brand-side">
       <div class="cis-brand-inner">
         <img src="/NABO.png" alt="NABOO" class="cis-brand-logo" />
@@ -39,6 +50,8 @@
         <h2 class="cis-brand-title">Sales &amp; Management System</h2>
         <p class="cis-brand-desc">{{ 'login.brandDesc' | translate }}</p>
 
+        <!-- Module showcase chips: static marketing content, one per major module.
+             Icons are inline SVG (stroke=currentColor inherits the gold tint). -->
         <div class="cis-modules" role="list">
           <span class="cis-module" role="listitem">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6" /><circle cx="10" cy="21" r="1" /><circle cx="18" cy="21" r="1" /></svg>
@@ -74,6 +87,7 @@
           </span>
         </div>
 
+        <!-- Contact block: email + phone. Update href/text here if details change. -->
         <div class="cis-contact">
           <span class="cis-contact-label">{{ 'login.contactUs' | translate }}</span>
           <a class="cis-contact-link" href="mailto:info@naboocosmetics.com">
@@ -93,10 +107,17 @@
       </div>
     </section>
 
+    <!-- Vertical gradient divider between brand and form panels (hidden on mobile). -->
     <div class="cis-divider" aria-hidden="true"></div>
 
+    <!-- RIGHT: sign-in form panel (glass card). -->
     <section class="cis-form-side">
       <div class="cis-form-content">
+        <!-- Mobile-only compact logo (<=767px): hidden on tablet/desktop by CSS.
+             Shown because the brand panel is hidden on phones. -->
+        <img src="/icona.png" alt="NABOO" class="cis-form-mobile-logo" />
+        <!-- Heading: greeting + welcome subtitle. lockedEmail() shows the account
+             email when the user was redirected here by an expired/revoked session. -->
         <div class="cis-form-heading">
           <h1>{{ 'login.hi' | translate }}</h1>
           <p>{{ 'login.welcome' | translate }}</p>
@@ -105,8 +126,12 @@
           }
         </div>
 
+        <!-- Reactive form bound to LoginPage.form. novalidate disables native browser
+             validation so Angular validators + custom error messages are used instead. -->
         <form class="cis-login-form" [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
 
+          <!-- EMAIL FIELD — hidden when lockedEmail() is set (session-expired flow
+               prefills + disables it instead, forcing password re-entry for that account). -->
           @if (!lockedEmail()) {
             <div class="cis-field">
               <div class="cis-input-icon">
@@ -134,6 +159,8 @@
             </div>
           }
 
+            <!-- PASSWORD FIELD — type toggles text/password via showPassword();
+                 checkCapsLock warns if Caps Lock is on; toggle button = eye icon. -->
             <div class="cis-field">
               <div class="cis-password-field">
                 <svg class="cis-field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
@@ -182,6 +209,7 @@
                 }
               </div>
 
+              <!-- Remember-me checkbox + "Forgot password" toggle (shows a hint, no reset flow). -->
               <div class="cis-form-actions">
                 <label>
                   <input type="checkbox" formControlName="remember" />
@@ -194,12 +222,15 @@
                 <div class="cis-session-notice" role="status">{{ 'login.forgotHint' | translate }}</div>
               }
 
+              <!-- "Use a different account" — only shown in the locked-email (session expired) state. -->
               @if (lockedEmail()) {
                 <button type="button" class="cis-switch-account" (click)="useDifferentAccount()">
                   {{ 'login.differentAccount' | translate }}
                 </button>
               }
 
+              <!-- Info/error banners: session notice (expired/locked), forgot hint, server error.
+                   error() holds a translation key rendered via | translate. -->
               @if (sessionExpired()) {
                 <div class="cis-session-notice" role="status">
                   {{ (lockedEmail() ? 'login.sessionLocked' : 'login.sessionExpired') | translate }}
@@ -209,6 +240,7 @@
                 <div class="cis-error" role="alert">{{ error()! | translate }}</div>
               }
 
+              <!-- Submit button: disabled + aria-busy while loading(); label switches to "Please wait". -->
               <button class="cis-submit" type="submit" [disabled]="loading()" [attr.aria-busy]="loading()">
                 {{ loading() ? ('login.wait' | translate) : ('login.submit' | translate) }}
               </button>

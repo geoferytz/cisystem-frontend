@@ -1,7 +1,15 @@
+// ============================================================
+// LOGIN PAGE STYLES
+// Layout: full-screen gradient shell -> split grid [brand|form].
+// Dark mode: everything below :host-context(.dark) overrides colors.
+// Mobile: media query at bottom collapses to single column.
+// ============================================================
+
 :host {
   display: block;
 }
 
+/* ---- Page shell + animated gradient background ---- */
 .cis-login-shell {
   position: relative;
   min-height: 100vh;
@@ -10,7 +18,7 @@
   place-items: center;
   overflow: hidden;
   padding: 32px;
-  background: linear-gradient(135deg, #463bb0 0%, #5f52c7 45%, #7d63c9 100%);
+  background: linear-gradient(135deg, #332965 0%, #4d3da4 45%, #8476d0 100%);
 }
 
 .cis-login-shell::before {
@@ -32,6 +40,7 @@
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* ---- Decorative floating shapes (background only, no interaction) ---- */
 .cis-bg-shapes {
   position: absolute;
   inset: 0;
@@ -136,6 +145,7 @@
   }
 }
 
+/* ---- Top-right controls: theme toggle + EN/SW language toggle ---- */
 .cis-top-actions {
   position: fixed;
   top: max(20px, env(safe-area-inset-top));
@@ -170,7 +180,7 @@
 
 .cis-lang-toggle button.active {
   background: #ffffff;
-  color: #5f52c7;
+  color: #4d3da4;
 }
 
 .cis-theme-toggle {
@@ -196,6 +206,7 @@
   height: 19px;
 }
 
+/* ---- Split layout + divider ---- */
 .cis-login-split {
   position: relative;
   z-index: 1;
@@ -212,6 +223,7 @@
   background: linear-gradient(180deg, transparent, rgba(255, 255, 255, .4) 20%, rgba(255, 255, 255, .4) 80%, transparent);
 }
 
+/* ---- Form panel (glass card): heading, fields, actions, banners, submit ---- */
 .cis-form-side {
   display: flex;
   align-items: center;
@@ -393,13 +405,13 @@
 }
 
 .cis-form-actions input[type='checkbox'] {
-  accent-color: #e7e5fb;
+  accent-color: #e3dff6;
 }
 
 .cis-form-actions button {
   border: 0;
   background: transparent;
-  color: #e7e5fb;
+  color: #e3dff6;
   font-weight: 700;
 }
 
@@ -410,7 +422,7 @@
 .cis-switch-account {
   border: 0;
   background: transparent;
-  color: #e7e5fb;
+  color: #e3dff6;
   font-size: 12px;
   font-weight: 700;
   text-align: center;
@@ -446,7 +458,7 @@
   height: 50px;
   border: 0;
   border-radius: 999px;
-  background: linear-gradient(135deg, #9d8fff 0%, #6f5bd8 100%);
+  background: linear-gradient(135deg, #8476d0 0%, #5d4bbf 100%);
   color: #ffffff;
   font-size: 14px;
   font-weight: 900;
@@ -487,6 +499,7 @@
   text-align: center;
 }
 
+/* ---- Brand panel (left): logo, title, description, module chips, contact ---- */
 .cis-brand-side {
   display: flex;
   align-items: center;
@@ -592,7 +605,7 @@
 }
 
 .cis-contact-label {
-  color: #e7e5fb;
+  color: #e3dff6;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .16em;
@@ -623,6 +636,7 @@
 
 
 
+/* ---- Dark mode overrides: applied when <html> has .dark (ThemeService toggles it) ---- */
 :host-context(.dark) {
   .cis-login-shell {
     background: linear-gradient(135deg, #17123a 0%, #2a2160 45%, #3d2a7a 100%);
@@ -651,6 +665,7 @@
   }
 }
 
+/* ---- Mobile layout (<=860px): single column, form first, brand below ---- */
 @media (max-width: 860px) {
   .cis-login-shell {
     padding: 18px;
@@ -690,5 +705,71 @@
   .cis-form-content {
     padding: 26px 20px 20px;
     max-width: 100%;
+  }
+}
+
+/* ---- Phone-only layout (<=767px): form alone, brand panel hidden ---- */
+.cis-form-mobile-logo {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .cis-brand-side,
+  .cis-divider,
+  .cis-top-actions {
+    display: none;
+  }
+
+  .cis-login-split {
+    width: 100%;
+  }
+
+  .cis-form-side {
+    padding: 0;
+  }
+
+  /* Form becomes the hero: larger radius, brighter border, pop-in entrance. */
+  .cis-form-content {
+    margin-inline: auto;
+    padding: 30px 24px 24px;
+    border-color: rgba(255, 255, 255, .3);
+    border-radius: 26px;
+    background: rgba(255, 255, 255, .09);
+    box-shadow: 0 30px 70px rgba(24, 12, 48, .45);
+    animation: cis-pop .6s cubic-bezier(.22, 1.2, .36, 1) both;
+  }
+
+  @keyframes cis-pop {
+    0% { opacity: 0; transform: scale(.92) translateY(18px); }
+    100% { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  .cis-form-mobile-logo {
+    display: block;
+    width: 74px;
+    height: auto;
+    margin: 0 auto 16px;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, .3));
+  }
+
+  .cis-form-heading {
+    text-align: center;
+    margin-bottom: 26px;
+  }
+
+  .cis-form-heading h1 {
+    font-size: 32px;
+  }
+
+  /* Taller, rounder controls for touch comfort. */
+  .cis-login-form input[type='email'],
+  .cis-password-field input {
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .cis-submit {
+    height: 52px;
+    border-radius: 14px;
   }
 }

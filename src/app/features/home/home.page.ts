@@ -67,6 +67,11 @@ export class HomePage {
 
   isAdmin = computed(() => (this.me()?.roles ?? []).includes('ADMIN'));
 
+  // Date line in the mobile hero, formatted in the current UI language.
+  today = computed(() =>
+    new Date().toLocaleDateString(this.translation.currentLang() === 'sw' ? 'sw-TZ' : 'en-GB', { weekday: 'long', day: 'numeric', month: 'long' })
+  );
+
   canView = (module: string): boolean => {
     if (this.isAdmin()) return true;
     const mod = String(module).toUpperCase();

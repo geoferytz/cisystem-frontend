@@ -1,1 +1,10 @@
 
+
+.cis-report-tabs {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.cis-report-tabs::-webkit-scrollbar {
+  display: none;
+}

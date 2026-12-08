@@ -3,6 +3,14 @@
   <div class="cis-home-error dark:text-red-400">{{ error() }}</div>
 }
 
+<!-- Mobile-only hero (hidden on desktop via home.page.scss): greeting, date and tagline. -->
+<section class="cis-home-hero" aria-label="Welcome">
+  <span class="cis-home-hero-date">{{ today() }}</span>
+  <h1>{{ 'login.hi' | translate }}@if (me()?.name) {, <span>{{ me()!.name }}</span>}</h1>
+  <p>{{ 'home.heroTagline' | translate }}</p>
+</section>
+<div class="cis-home-section-label">{{ 'home.modules' | translate }}</div>
+
 <div class="cis-home-grid">
   @for (c of cards(); track c) {
     @if (!c.hidden) {

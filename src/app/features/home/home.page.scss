@@ -77,8 +77,8 @@
 }
 
 .cis-home-tile {
-  --tile: 115, 103, 216;
-  --tile-deep: 78, 67, 168;
+  --tile: 93, 75, 191;
+  --tile-deep: 64, 51, 132;
   position: relative;
   display: flex;
   min-height: 150px;
@@ -199,5 +199,172 @@
 @media (max-width: 560px) {
   .cis-home-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Mobile-only pieces: hidden on tablet/desktop ---- */
+.cis-home-hero,
+.cis-home-section-label {
+  display: none;
+}
+
+/* ---- Phone layout (<=767px): hero card + app-launcher icon grid ---- */
+@media (max-width: 767px) {
+  .cis-home-hero {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    margin-top: 8px;
+    padding: 22px 20px 24px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, #403384 0%, #5d4bbf 55%, #8476d0 100%);
+    color: #ffffff;
+    box-shadow: 0 18px 36px rgba(var(--cis-primary-rgb), 0.3);
+    animation: cis-home-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Decorative circles in the hero corner. */
+  .cis-home-hero::before,
+  .cis-home-hero::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.12);
+    pointer-events: none;
+  }
+
+  .cis-home-hero::before {
+    top: -46px;
+    right: -34px;
+    width: 150px;
+    height: 150px;
+  }
+
+  .cis-home-hero::after {
+    right: 54px;
+    bottom: -52px;
+    width: 110px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  .cis-home-hero-date {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.8;
+  }
+
+  .cis-home-hero h1 {
+    margin: 8px 0 0;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+    line-height: 1.15;
+  }
+
+  .cis-home-hero h1 span {
+    color: #f5dabf;
+  }
+
+  .cis-home-hero p {
+    position: relative;
+    z-index: 1;
+    margin: 8px 0 0;
+    max-width: 240px;
+    font-size: 13px;
+    line-height: 1.5;
+    opacity: 0.85;
+  }
+
+  .cis-home-section-label {
+    display: block;
+    margin: 22px 4px 0;
+    color: var(--cis-muted);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .cis-home-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  /* Tile becomes an app icon: coloured icon on top, short title below. */
+  .cis-home-tile {
+    min-height: 0;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 16px 6px 14px;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(var(--tile), 0.1);
+    animation: cis-home-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .cis-home-tile:nth-child(n + 4) { animation-delay: 0.06s; }
+  .cis-home-tile:nth-child(n + 7) { animation-delay: 0.12s; }
+  .cis-home-tile:nth-child(n + 10) { animation-delay: 0.18s; }
+
+  .cis-home-tile:hover {
+    transform: none;
+  }
+
+  .cis-home-tile:active {
+    transform: scale(0.95);
+  }
+
+  .cis-home-tile-watermark,
+  .cis-home-tile-copy p {
+    display: none;
+  }
+
+  .cis-home-tile-content {
+    width: 100%;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .cis-home-tile-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 16px;
+  }
+
+  .cis-home-tile-copy {
+    width: 100%;
+  }
+
+  .cis-home-tile-copy div {
+    display: -webkit-box;
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.25;
+    text-align: center;
+    white-space: normal;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+}
+
+@media (max-width: 340px) {
+  .cis-home-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@keyframes cis-home-rise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cis-home-hero,
+  .cis-home-tile {
+    animation: none;
   }
 }

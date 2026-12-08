@@ -60,7 +60,7 @@ export class ThemeService {
     }
 
     document.querySelector('meta[name="theme-color"]')
-      ?.setAttribute('content', this._isDark() ? '#17123a' : '#7367d8');
+      ?.setAttribute('content', this._isDark() ? '#17123a' : '#5d4bbf');
   }
 
   private setThemeInternal(isDark: boolean, persist: boolean): void {

@@ -45,7 +45,7 @@
         <span>Barcode</span>
         <div class="flex gap-2">
           <input
-            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8]"
+            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf]"
             formControlName="barcode"
             />
           <button
@@ -106,7 +106,7 @@
         <span>Measure</span>
         <div class="flex gap-2">
           <select
-            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8]"
+            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf]"
             [value]="addingMeasure() ? '__add' : form.controls.unitOfMeasure.value"
             (change)="onMeasureSelect(($any($event.target)).value)"
             >
@@ -120,7 +120,7 @@
       @if (addingMeasure()) {
         <div class="flex gap-2">
           <input
-            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8]"
+            class="min-w-0 flex-1 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf]"
             [(ngModel)]="newMeasure"
             [ngModelOptions]="{ standalone: true }"
             placeholder="e.g. tray, sack"

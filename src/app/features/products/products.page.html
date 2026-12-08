@@ -30,7 +30,7 @@
 
     <div class="mt-3 grid gap-2 sm:grid-cols-[1fr_auto_auto]">
       <input
-        class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8]"
+        class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf]"
         [value]="searchQuery()"
         (input)="onSearch(($any($event.target)).value)"
         placeholder="{{ 'common.searchProductSkuBarcode' | translate }}"
@@ -277,7 +277,7 @@
           <button class="rounded-xl bg-slate-100 dark:bg-slate-700 px-3 py-2 text-sm font-semibold text-slate-800 dark:text-slate-200" (click)="registerOpen.set(false)">✕</button>
         </div>
         <input
-          class="mt-3 w-full rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#7367d8]"
+          class="mt-3 w-full rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-700 px-3 py-2 text-sm text-slate-900 dark:text-slate-100 outline-none focus:border-[#5d4bbf]"
           [value]="registerSearch()"
           (input)="registerSearch.set($any($event.target).value)"
           placeholder="{{ 'common.search' | translate }}"
@@ -300,7 +300,7 @@
                   <input
                     type="number"
                     min="1"
-                    class="w-20 rounded-lg border border-slate-200 bg-white px-2 py-1 text-sm text-slate-900 outline-none focus:border-[#7367d8] dark:border-slate-600 dark:bg-slate-700 dark:text-slate-100"
+                    class="w-20 rounded-lg border border-slate-200 bg-white px-2 py-1 text-sm text-slate-900 outline-none focus:border-[#5d4bbf] dark:border-slate-600 dark:bg-slate-700 dark:text-slate-100"
                     [value]="registerQty()[p.id] ?? 1"
                     (input)="setRegisterQty(p.id, $any($event.target).value)"
                     />

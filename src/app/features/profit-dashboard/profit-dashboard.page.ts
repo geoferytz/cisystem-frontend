@@ -93,7 +93,7 @@ export class ProfitDashboardPage {
       {
         label: 'Net Profit',
         data: this.profit7DaysData(),
-        borderColor: '#7367d8',
+        borderColor: '#5d4bbf',
         backgroundColor: 'rgba(13,148,136,0.15)',
         tension: 0.25,
         fill: true
@@ -142,7 +142,7 @@ export class ProfitDashboardPage {
     datasets: [
       {
         data: this.expenseBreakdownValues(),
-        backgroundColor: ['#7367d8', '#8f86e3', '#f2b45f', '#b0a9ee', '#ee8b83', '#8acb88', '#4e43a8']
+        backgroundColor: ['#5d4bbf', '#8476d0', '#f2b45f', '#ada3e0', '#ee8b83', '#8acb88', '#403384']
       }
     ]
   }));

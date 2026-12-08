@@ -15,7 +15,7 @@
   color: #ffffff;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .cis-sidebar {
     box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);
   }
@@ -97,9 +97,9 @@
   display: none;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 1023px) {
   .cis-system {
-    padding: 0 12px calc(88px + env(safe-area-inset-bottom));
+    padding: 0 12px calc(108px + env(safe-area-inset-bottom));
   }
 
   app-shell-header {
@@ -111,13 +111,12 @@
     background: var(--cis-page);
   }
 
+  /* Bottom sheet (phones + tablets): fixed bottom, rounded top, scrollable.
+     Position/size come from Tailwind classes in the template; this only handles overflow. */
   .cis-sidebar {
-    width: min(300px, 88vw);
-    height: 100dvh;
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding-top: max(16px, env(safe-area-inset-top));
-    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    -webkit-overflow-scrolling: touch;
   }
 
   .cis-sidebar-flyout {
@@ -127,19 +126,33 @@
     box-shadow: none;
   }
 
+  /* Floating bottom bar: rounded card detached from the screen edges.
+     The card itself is drawn by ::before so it can be masked (notch) while
+     the tabs and the raised centre button stay unclipped. */
   .cis-bottom-nav {
     position: fixed;
-    inset: auto 0 0;
+    left: 50%;
+    bottom: calc(10px + env(safe-area-inset-bottom));
     z-index: 30;
     display: flex;
-    padding: 6px max(8px, env(safe-area-inset-right)) calc(6px + env(safe-area-inset-bottom)) max(8px, env(safe-area-inset-left));
-    border-top: 1px solid var(--cis-border);
+    width: min(560px, calc(100% - 24px));
+    padding: 6px 8px;
+    transform: translateX(-50%);
+    filter: drop-shadow(0 6px 16px rgba(var(--cis-primary-rgb), 0.22));
+  }
+
+  .cis-bottom-nav::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 22px;
     background: var(--cis-surface);
-    box-shadow: 0 -4px 18px rgba(var(--cis-primary-rgb), 0.08);
   }
 
   .cis-bottom-nav > a,
   .cis-bottom-nav > button {
+    position: relative;
     display: flex;
     flex: 1;
     min-width: 0;
@@ -157,13 +170,80 @@
   }
 
   .cis-bottom-nav svg {
-    width: 21px;
-    height: 21px;
+    width: 22px;
+    height: 22px;
   }
 
   .cis-bottom-nav .cis-bottom-active {
-    background: var(--cis-primary-soft);
-    color: var(--cis-primary-strong);
+    color: #5d4bbf;
+    font-weight: 800;
+  }
+
+  /* Centre layout (only when the Products tab is available): fixed 5-column
+     grid keeps Products in the middle even if another tab is hidden by permissions. */
+  .cis-bottom-nav.cis-has-fab {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .cis-has-fab > .cis-tab-home { grid-column: 1; }
+  .cis-has-fab > .cis-tab-counter { grid-column: 2; }
+  .cis-has-fab > .cis-bottom-fab { grid-column: 3; }
+  .cis-has-fab > .cis-tab-inventory { grid-column: 4; }
+  .cis-has-fab > .cis-tab-menu { grid-column: 5; }
+
+  /* Semicircular notch cut out of the card behind the raised button. */
+  .cis-has-fab::before {
+    -webkit-mask: radial-gradient(circle at 50% 0, transparent 37px, #000 38px);
+    mask: radial-gradient(circle at 50% 0, transparent 37px, #000 38px);
+  }
+
+  /* Raised circular Products button sitting in the notch; label stays in the bar. */
+  .cis-bottom-nav > .cis-bottom-fab {
+    justify-content: flex-end;
+    padding-bottom: 7px;
+  }
+
+  .cis-fab-circle {
+    position: absolute;
+    top: -36px;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #5d4bbf;
+    color: #ffffff;
+    transform: translateX(-50%);
+    transition: background 160ms ease, color 160ms ease, transform 160ms ease;
+  }
+
+  .cis-fab-circle svg {
+    width: 28px;
+    height: 28px;
+  }
+
+  .cis-bottom-fab:active .cis-fab-circle {
+    transform: translateX(-50%) scale(0.94);
+  }
+
+  /* Small count bubble on tab icons (e.g. pending receiving on Inventory). */
+  .cis-bottom-badge {
+    position: absolute;
+    top: 2px;
+    right: calc(50% - 22px);
+    min-width: 17px;
+    height: 17px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: #dc2626;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 17px;
+    text-align: center;
+    box-shadow: 0 0 0 2px var(--cis-surface);
   }
 }
 

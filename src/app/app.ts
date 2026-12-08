@@ -7,6 +7,19 @@ import { RouterOutlet } from '@angular/router';
   selector: 'app-root',
   imports: [RouterOutlet],
   template: `
+    <!-- Splash screen: mobile-only (CSS hides it on tablet/desktop), shown once
+         per app load, then fades out. Desktop boots straight into the app. -->
+    @if (splashVisible()) {
+      <div class="cis-splash" [class.cis-splash-out]="splashHiding()" aria-hidden="true">
+        <div class="cis-splash-glow" ></div>
+        <div class="cis-splash-card">
+          <img src="/icona.png" alt="NABOO" class="cis-splash-logo" />
+        </div>
+        <div class="cis-splash-title">NABOO</div>
+        <div class="cis-splash-tag">Sales &amp; Management System</div>
+        <div class="cis-splash-bar"><span></span></div>
+      </div>
+    }
     @if (!pwa.online() || pwa.updateAvailable() || pwa.installError()) {
       <aside class="cis-pwa-status" aria-label="App status">
         @if (!pwa.online()) {
@@ -34,7 +47,13 @@ export class App {
   protected readonly pwa = inject(PwaService);
   protected readonly title = signal('frontend');
 
+  // Splash timing: visible ~1.9s total, with a 350ms fade-out before removal.
+  splashVisible = signal(true);
+  splashHiding = signal(false);
+
   constructor() {
     inject(SessionService).start();
+    setTimeout(() => this.splashHiding.set(true), 1550);
+    setTimeout(() => this.splashVisible.set(false), 1950);
   }
 }

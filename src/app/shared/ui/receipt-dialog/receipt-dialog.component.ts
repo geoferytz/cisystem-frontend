@@ -82,7 +82,7 @@ import { ModalComponent } from '../modal/modal.component';
             inputmode="tel"
             autocomplete="off"
             placeholder="0712 345 678"
-            class="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#7367d8] dark:border-slate-600 dark:bg-slate-700 dark:text-slate-100"
+            class="min-w-0 flex-1 rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm text-slate-900 outline-none focus:border-[#5d4bbf] dark:border-slate-600 dark:bg-slate-700 dark:text-slate-100"
             [(ngModel)]="phone"
             (keydown.enter)="sendWhatsapp()"
             />

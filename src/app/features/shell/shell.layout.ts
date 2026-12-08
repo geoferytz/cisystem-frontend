@@ -81,6 +81,12 @@ export class ShellLayout {
     return url.startsWith('/product-dashboard') || url.startsWith('/products') || url.startsWith('/categories') || url.startsWith('/expiry-alerts');
   });
 
+  // Highlights the Inventory bottom tab for any inventory-related route.
+  isInventorySection = computed(() => {
+    const url = this.currentUrl();
+    return url.startsWith('/inventory') || url.startsWith('/stock-movements') || url.startsWith('/transfers');
+  });
+
   salesExpanded = signal(false);
   customersExpanded = signal(false);
   isCustomersSection = computed(() => /^\/(?:customers|calendar)(?:[/?#;]|$)/.test(this.currentUrl()));
@@ -138,7 +144,8 @@ export class ShellLayout {
     private readonly destroyRef: DestroyRef
   ) {
     if (typeof window !== 'undefined') {
-      const viewport = window.matchMedia('(max-width: 767px)');
+      // Phones + tablets use the bottom-tab layout; the sidebar becomes a bottom sheet.
+      const viewport = window.matchMedia('(max-width: 1023px)');
       const updateViewport = () => {
         this.isMobile.set(viewport.matches);
         this.sidebarOpen.set(!viewport.matches);
