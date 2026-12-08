@@ -243,6 +243,10 @@
               <!-- Submit button: disabled + aria-busy while loading(); label switches to "Please wait". -->
               <button class="cis-submit" type="submit" [disabled]="loading()" [attr.aria-busy]="loading()">
                 {{ loading() ? ('login.wait' | translate) : ('login.submit' | translate) }}
+                <!-- Arrow-in-circle accent, mobile-only (hidden >=768px by CSS). -->
+                <span class="cis-submit-arrow" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                </span>
               </button>
             </form>
 

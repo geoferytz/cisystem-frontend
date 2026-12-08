@@ -179,6 +179,11 @@
     font-weight: 800;
   }
 
+  /* Soft translucent purple glow behind the active tab's icon. */
+  .cis-bottom-nav .cis-bottom-active svg {
+    filter: drop-shadow(0 3px 6px rgba(93, 75, 191, .45));
+  }
+
   /* Centre layout (only when the Products tab is available): fixed 5-column
      grid keeps Products in the middle even if another tab is hidden by permissions. */
   .cis-bottom-nav.cis-has-fab {
@@ -225,7 +230,57 @@
   }
 
   .cis-bottom-fab:active .cis-fab-circle {
-    transform: translateX(-50%) scale(0.94);
+    animation: cis-fab-pop 340ms cubic-bezier(.22, 1.4, .36, 1);
+  }
+
+  /* Tap feedback: expanding ripple + springy icon pop. */
+  .cis-bottom-nav > a,
+  .cis-bottom-nav > button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .cis-bottom-nav > a::after,
+  .cis-bottom-nav > button::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: rgba(93, 75, 191, .18);
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .cis-bottom-nav > a:active::after,
+  .cis-bottom-nav > button:active::after {
+    animation: cis-ripple 420ms ease-out;
+  }
+
+  .cis-bottom-nav > a:active svg,
+  .cis-bottom-nav > button:active svg {
+    animation: cis-tab-pop 340ms cubic-bezier(.22, 1.4, .36, 1);
+  }
+
+  @keyframes cis-ripple {
+    0% { opacity: 1; transform: translate(-50%, -50%) scale(0); }
+    100% { opacity: 0; transform: translate(-50%, -50%) scale(1.5); }
+  }
+
+  @keyframes cis-tab-pop {
+    0% { transform: scale(1); }
+    35% { transform: scale(.76); }
+    70% { transform: scale(1.14); }
+    100% { transform: scale(1); }
+  }
+
+  @keyframes cis-fab-pop {
+    0% { transform: translateX(-50%) scale(1); }
+    35% { transform: translateX(-50%) scale(.82); }
+    70% { transform: translateX(-50%) scale(1.08); }
+    100% { transform: translateX(-50%) scale(1); }
   }
 
   /* Small count bubble on tab icons (e.g. pending receiving on Inventory). */
@@ -250,6 +305,12 @@
 @media (prefers-reduced-motion: reduce) {
   .cis-sidebar {
     transition: none;
+  }
+
+  .cis-bottom-nav a,
+  .cis-bottom-nav button,
+  .cis-bottom-nav ::after {
+    animation: none !important;
   }
 }
 
