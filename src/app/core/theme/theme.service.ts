@@ -1,4 +1,6 @@
 import { Injectable, signal, computed } from '@angular/core';
+import { Capacitor } from '@capacitor/core';
+import { StatusBar, Style } from '@capacitor/status-bar';
 
 @Injectable({
   providedIn: 'root'
@@ -61,6 +63,10 @@ export class ThemeService {
 
     document.querySelector('meta[name="theme-color"]')
       ?.setAttribute('content', this._isDark() ? '#17123a' : '#5d4bbf');
+
+    if (Capacitor.isNativePlatform()) {
+      StatusBar.setStyle({ style: this._isDark() ? Style.Dark : Style.Light }).catch(() => {});
+    }
   }
 
   private setThemeInternal(isDark: boolean, persist: boolean): void {

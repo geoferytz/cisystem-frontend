@@ -4,6 +4,7 @@ import { HttpErrorResponse } from '@angular/common/http';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
+import { Capacitor } from '@capacitor/core';
 import { AuthService } from '../../core/auth/auth.service';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
@@ -102,8 +103,11 @@ export class LoginPage {
       if (this.error()) this.error.set(null);
     });
 
-    // Focus the first empty/invalid field once the view renders.
-    afterNextRender(() => this.focusFirstField());
+    // Focus the first empty/invalid field on web; skip on native mobile so the
+    // soft keyboard doesn't open over the splash screen on launch.
+    if (!Capacitor.isNativePlatform()) {
+      afterNextRender(() => this.focusFirstField());
+    }
   }
 
   /** Show a field error once the user has left the field or tried to submit. */

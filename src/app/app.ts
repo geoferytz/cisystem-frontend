@@ -2,6 +2,8 @@ import { Component, inject, signal } from '@angular/core';
 import { PwaService } from './core/pwa.service';
 import { SessionService } from './core/auth/session.service';
 import { RouterOutlet } from '@angular/router';
+import { App as CapacitorApp } from '@capacitor/app';
+import { Capacitor } from '@capacitor/core';
 
 @Component({
   selector: 'app-root',
@@ -53,6 +55,13 @@ export class App {
 
   constructor() {
     inject(SessionService).start();
+    if (Capacitor.isNativePlatform()) {
+      // Route Android Back through browser history so canDeactivate guards still run;
+      // at the root, minimize instead of finishing the activity.
+      CapacitorApp.addListener('backButton', ({ canGoBack }) =>
+        canGoBack ? window.history.back() : CapacitorApp.minimizeApp()
+      );
+    }
     setTimeout(() => this.splashHiding.set(true), 1550);
     setTimeout(() => this.splashVisible.set(false), 1950);
   }

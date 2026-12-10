@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Naboo</string>
+    <string name="title_activity_main">Naboo</string>
+    <string name="package_name">tz.co.naboo.app</string>
+    <string name="custom_url_scheme">tz.co.naboo.app</string>
+</resources>
