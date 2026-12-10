@@ -722,7 +722,7 @@
   }
 
   .cis-login-shell {
-    padding: 26px 20px;
+    padding: max(26px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(26px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
     background: linear-gradient(160deg, #f7faff 0%, #eef4ff 55%, #e9f0fd 100%);
   }
 
