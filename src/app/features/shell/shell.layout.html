@@ -148,6 +148,19 @@
                       <span>{{ 'nav.categories' | translate }}</span>
                     </a>
                   }
+                  @if (canView('DISCOUNTS')) {
+                    <a
+                      routerLink="/discounts"
+                      routerLinkActive="bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold"
+                      [routerLinkActiveOptions]="{ exact: true }"
+                      (click)="toggleProducts()"
+                      class="flex items-center gap-3 rounded-lg px-3 py-2 text-sm text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4 text-rose-600 dark:text-rose-400">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 14l6-6m-5.5-.5h.01M14.5 13.5h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      </svg>
+                      <span>{{ 'nav.discounts' | translate }}</span>
+                    </a>
+                  }
                   @if (canView('EXPIRY_ALERTS')) {
                     <a
                       routerLink="/expiry-alerts"

@@ -5,6 +5,7 @@ import { RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { GraphqlService } from '../../core/graphql/graphql.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { CIS_FORM_IMPORTS, FormField } from '../../shared/ui/form/form-field.component';
@@ -45,6 +46,7 @@ export class MySalesReportPage {
 
   private readonly fb = inject(FormBuilder);
   private readonly gql = inject(GraphqlService);
+  private readonly branchCtx = inject(BranchContext);
   private readonly destroyRef = inject(DestroyRef);
 
   form = this.fb.group({
@@ -72,8 +74,8 @@ export class MySalesReportPage {
   refresh(): void {
     this.loading.set(true);
     this.error.set(null);
-    const q = `query { mySales { id createdAt createdBy customer referenceNumber lines { id productName quantity unitPrice } } }`;
-    this.gql.request<MySalesQueryResult>(q).subscribe({
+    const q = `query MySales($branch: String) { mySales(branch: $branch) { id createdAt createdBy customer referenceNumber branch lines { id productName quantity unitPrice } } }`;
+    this.gql.request<MySalesQueryResult>(q, { branch: this.branchCtx.effective() }).subscribe({
       next: (res) => {
         this.sales.set(res.mySales);
         this.loading.set(false);

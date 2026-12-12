@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["src/app/features/reports/reports.page.scss"],
+  "sourcesContent": ["\n\n.cis-report-tabs {\n  scrollbar-width: none;\n  -ms-overflow-style: none;\n}\n\n.cis-report-tabs::-webkit-scrollbar {\n  display: none;\n}\n"],
+  "mappings": ";AAEA,CAAA;AACE,mBAAA;AACA,sBAAA;;AAGF,CALA,eAKA;AACE,WAAA;;",
+  "names": []
+}

@@ -244,8 +244,7 @@ export class ProductDashboardPage {
     lowStock: LowStockAlertsResult,
     valuation: InventoryValuationResult
   ): void {
-    const activeProducts = products.products.filter((p) => p.active);
-    this.totalProducts.set(activeProducts.length);
+    const allActive = products.products.filter((p) => p.active);
 
     const inventoryItems = inventory.inventory;
     const totalQty = inventoryItems.reduce((sum, item) => sum + Number(item.qtyOnHand ?? 0), 0);
@@ -259,6 +258,14 @@ export class ProductDashboardPage {
       const current = productQtyMap.get(item.productId) ?? 0;
       productQtyMap.set(item.productId, current + Number(item.qtyOnHand ?? 0));
     }
+
+    // In branch mode the inventory rows are already branch-filtered: the branch's
+    // product universe is whatever has a stock record there. Products never stocked
+    // at the branch must not count as out-of-stock, nor inflate the totals.
+    const branchScoped = this.branchCtx.effective() != null;
+    const stockedIds = new Set(inventoryItems.map((i) => String(i.productId)));
+    const activeProducts = branchScoped ? allActive.filter((p) => stockedIds.has(String(p.id))) : allActive;
+    this.totalProducts.set(activeProducts.length);
 
     // Out of stock: active products with zero total qty
     const outOfStock: AlertItem[] = [];

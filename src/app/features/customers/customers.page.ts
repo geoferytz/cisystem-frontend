@@ -6,6 +6,7 @@ import { forkJoin } from 'rxjs';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { PermissionService } from '../../shared/services/permission.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { ReceiptPrintService } from '../../shared/services/receipt-print.service';
 import { WhatsappApiService } from '../../shared/services/whatsapp-api.service';
 import { ConfirmDialogComponent } from '../../shared/ui/confirm-dialog/confirm-dialog.component';
@@ -54,6 +55,7 @@ type Period = 'week' | 'month' | 'year' | 'all';
 })
 export class CustomersPage {
   readonly perm = inject(PermissionService);
+  private readonly branchCtx = inject(BranchContext);
 
   loading = signal(false);
   error = signal<string | null>(null);
@@ -166,9 +168,16 @@ export class CustomersPage {
     };
   }
 
+  /** In branch mode: only customers who have bought at this branch (orders are already branch-filtered). */
+  branchCustomers = computed(() => {
+    if (this.branchCtx.effective() == null) return this.customers();
+    const ids = new Set(this.orders().map((o) => String(o.customerId ?? '')));
+    return this.customers().filter((c) => ids.has(String(c.id)));
+  });
+
   filteredCustomers = computed(() => {
     const q = this.query().trim().toLowerCase();
-    let list = this.customers();
+    let list = this.branchCustomers();
     if (q) {
       list = list.filter((c) =>
         (c.name || '').toLowerCase().includes(q) ||
@@ -188,12 +197,12 @@ export class CustomersPage {
     return this.filteredCustomers().slice(start, start + size);
   });
 
-  statTotalCustomers = computed(() => this.customers().length);
-  statDebtors = computed(() => this.customers().filter((c) => this.customerStats(c).debt > 0).length);
-  statTotalDebt = computed(() => this.customers().reduce((s, c) => s + this.customerStats(c).debt, 0));
-  statFrequentBuyers = computed(() => this.customers().filter((c) => this.customerStats(c).lifetimeOrders >= 2).length);
+  statTotalCustomers = computed(() => this.branchCustomers().length);
+  statDebtors = computed(() => this.branchCustomers().filter((c) => this.customerStats(c).debt > 0).length);
+  statTotalDebt = computed(() => this.branchCustomers().reduce((s, c) => s + this.customerStats(c).debt, 0));
+  statFrequentBuyers = computed(() => this.branchCustomers().filter((c) => this.customerStats(c).lifetimeOrders >= 2).length);
   statPaidCustomers = computed(() =>
-    this.customers().filter((c) => this.customerStats(c).lifetimeOrders > 0 && this.customerStats(c).debt <= 0).length
+    this.branchCustomers().filter((c) => this.customerStats(c).lifetimeOrders > 0 && this.customerStats(c).debt <= 0).length
   );
   statPeriodPurchases = computed(() =>
     this.orders().filter((o) => this.inPeriod(o.soldAt, this.period())).reduce((s, o) => s + this.orderNet(o), 0)
@@ -215,7 +224,7 @@ export class CustomersPage {
       ),
       orders: this.gql.request<SalesOrdersQueryResult>(
         'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
-        { branch: null }
+        { branch: this.branchCtx.effective() }
       )
     }).subscribe({
       next: (res) => {
@@ -323,7 +332,7 @@ export class CustomersPage {
     forkJoin({
       orders: this.gql.request<SalesOrdersQueryResult>(
         'query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount amountReceived paymentMethod lines { quantity unitPrice } } }',
-        { branch: null }
+        { branch: this.branchCtx.effective() }
       ),
       payments: this.gql.request<{ customerPayments: CustomerPayment[] }>(
         'query CustomerPayments($customerId: ID!) { customerPayments(customerId: $customerId) { id salesOrderId amount paidAt } }',

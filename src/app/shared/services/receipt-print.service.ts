@@ -4,6 +4,7 @@ export type ReceiptLine = {
   productName: string;
   quantity: number;
   unitPrice: number;
+  originalPrice?: number | null;
   returnedQuantity?: number;
 };
 

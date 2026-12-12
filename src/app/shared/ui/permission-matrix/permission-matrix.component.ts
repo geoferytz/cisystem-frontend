@@ -33,7 +33,8 @@ const MODULES: Array<{ key: string; label: string }> = [
   { key: 'PROFIT_MANAGEMENT', label: 'Profit Management' },
   { key: 'USERS_ROLES', label: 'Users & Roles' },
   { key: 'BRANCHES', label: 'Branches' },
-  { key: 'TRANSFERS', label: 'Transfers' }
+  { key: 'TRANSFERS', label: 'Transfers' },
+  { key: 'DISCOUNTS', label: 'Discounts' }
 ];
 
 /**

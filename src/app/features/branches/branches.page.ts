@@ -3,6 +3,7 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { PermissionService } from '../../shared/services/permission.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
 import { PagerComponent } from '../../shared/ui/pager/pager.component';
@@ -37,6 +38,7 @@ type BranchMutationResult = {
 })
 export class BranchesPage {
   readonly perm = inject(PermissionService);
+  private readonly branchCtx = inject(BranchContext);
 
   loading = signal(false);
   error = signal<string | null>(null);
@@ -154,6 +156,7 @@ export class BranchesPage {
       next: () => {
         this.closeModal();
         this.load();
+        this.branchCtx.load();
       },
       error: (e: unknown) => {
         this.error.set(e instanceof Error ? e.message : 'Failed to save');
@@ -173,7 +176,10 @@ export class BranchesPage {
     const mutation = `mutation DeleteBranch($input: DeleteBranchInput!) { deleteBranch(input: $input) }`;
 
     this.gql.request<BranchMutationResult>(mutation, { input: { id: b.id } }).subscribe({
-      next: () => this.load(),
+      next: () => {
+        this.load();
+        this.branchCtx.load();
+      },
       error: (e: unknown) => {
         this.error.set(e instanceof Error ? e.message : 'Failed to delete');
         this.loading.set(false);

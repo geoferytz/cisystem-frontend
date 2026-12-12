@@ -2,6 +2,7 @@ import { CommonModule } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { forkJoin } from 'rxjs';
 import { BaseChartDirective } from 'ng2-charts';
 import type { ChartConfiguration, ChartData } from 'chart.js';
@@ -64,6 +65,7 @@ export class ProfitDashboardPage {
   error = signal<string | null>(null);
 
   private readonly gql = inject(GraphqlService);
+  private readonly branchCtx = inject(BranchContext);
   private readonly fb = inject(FormBuilder);
 
   selectedDateForm = this.fb.group({
@@ -178,8 +180,8 @@ export class ProfitDashboardPage {
       return;
     }
 
-    const qDaily = `query DailySales($date: String!) {
-      dailySalesReport(date: $date) {
+    const qDaily = `query DailySales($date: String!, $branch: String) {
+      dailySalesReport(date: $date, branch: $branch) {
         date
         totalSalesAmount
         totalProfitAmount
@@ -198,11 +200,12 @@ export class ProfitDashboardPage {
     const from7 = this.addDaysIso(date, -6);
     const to7 = this.addDaysIso(date, 0);
 
-    const dailyReq = this.gql.request<DailySalesReportQueryResult>(qDaily, { date });
-    const expensesReq = this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: from7, to: to7 } });
+    const branch = this.branchCtx.effective();
+    const dailyReq = this.gql.request<DailySalesReportQueryResult>(qDaily, { date, branch });
+    const expensesReq = this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: from7, to: to7, branch } });
 
     const last7Dates = Array.from({ length: 7 }).map((_, i) => this.addDaysIso(date, i - 6));
-    const last7DailyReqs = last7Dates.map((d) => this.gql.request<DailySalesReportQueryResult>(qDaily, { date: d }));
+    const last7DailyReqs = last7Dates.map((d) => this.gql.request<DailySalesReportQueryResult>(qDaily, { date: d, branch }));
 
     forkJoin({
       daily: dailyReq,

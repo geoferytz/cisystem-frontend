@@ -42,6 +42,10 @@ export const routes: Routes = [
       { path: 'products', component: ProductsPage },
       { path: 'categories', component: CategoriesPage },
       {
+        path: 'discounts',
+        loadComponent: () => import('./features/discounts/discounts.page').then(m => m.DiscountsPage)
+      },
+      {
         path: 'inventory',
         loadComponent: () => import('./features/inventory/inventory.page').then(m => m.InventoryPage)
       },

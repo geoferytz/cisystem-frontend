@@ -26,11 +26,12 @@ export type CounterProduct = {
   id: string; sku: string; barcode: string | null; name: string; brand: string | null;
   category: string | null; unitOfMeasure: string | null; sellingPrice: number | null; availableQuantity: number;
   batchNumber: string | null; expiryDate: string | null; daysToExpiry: number | null; suggestedSellingPrice: number | null;
+  discountedPrice: number | null; discountName: string | null;
 };
-export type CartLine = { productId: string; sku: string; productName: string; quantity: number; unitPrice: number; location: string; expiryDate?: string | null };
+export type CartLine = { productId: string; sku: string; productName: string; quantity: number; unitPrice: number; originalPrice?: number | null; location: string; expiryDate?: string | null };
 export type HeldCart = { id: string; version: number; customer: string | null; referenceNumber: string | null; createdAt: string; updatedAt: string; createdBy: string | null; total: number; lines: CartLine[] };
 type ExpenseCategory = { id: string; name: string };
-const CART_FIELDS = 'id version customer referenceNumber createdAt updatedAt createdBy total lines { productId sku productName quantity unitPrice location }';
+const CART_FIELDS = 'id version customer referenceNumber createdAt updatedAt createdBy total lines { productId sku productName quantity unitPrice originalPrice location }';
 
 @Component({
   selector: 'cis-counter-page',
@@ -63,7 +64,7 @@ export class CounterPage {
   readonly success = signal<string | null>(null);
   readonly expenseSuccess = signal<string | null>(null);
   readonly customerDebt = signal<number | null>(null);
-  readonly lastSale = signal<{ id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; customerPhone?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; returnedQuantity?: number }[] } | null>(null);
+  readonly lastSale = signal<{ id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; customerPhone?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; originalPrice?: number | null; returnedQuantity?: number }[] } | null>(null);
   readonly receiptOpen = signal(false);
   readonly receiptOrder = signal<import('../../shared/services/receipt-print.service').ReceiptData | null>(null);
   private lastDebtCustomerId: number | null = null;
@@ -93,7 +94,8 @@ export class CounterPage {
     this.findSaleBusy.set(true);
     this.findSaleError.set(null);
     this.gql.request<{ salesOrders: Array<{ id: string; referenceNumber: string | null }> }>(
-      'query FindSaleForReturn { salesOrders { id referenceNumber } }'
+      'query FindSaleForReturn($branch: String) { salesOrders(branch: $branch) { id referenceNumber } }',
+      { branch: this.location.value.trim() || this.branchCtx.writeBranch() }
     ).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.findSaleBusy.set(false))).subscribe({
       next: res => {
         const needle = q.toLowerCase().replace(/^#/, '');
@@ -225,7 +227,7 @@ export class CounterPage {
     this.catalogLoading.set(true);
     this.catalogError.set(null);
     this.gql.request<{ counterProducts: CounterProduct[] }>(`query CounterProducts($location: String) {
-      counterProducts(location: $location) { id sku barcode name brand category unitOfMeasure sellingPrice availableQuantity batchNumber expiryDate daysToExpiry suggestedSellingPrice }
+      counterProducts(location: $location) { id sku barcode name brand category unitOfMeasure sellingPrice availableQuantity batchNumber expiryDate daysToExpiry suggestedSellingPrice discountedPrice discountName }
     }`, { location: this.location.value.trim() || this.branchCtx.writeBranch() }).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.catalogLoading.set(false))).subscribe({
       next: data => this.products.set(data.counterProducts),
       error: error => this.catalogError.set(this.message(error, 'Could not load products. Please retry.'))
@@ -236,7 +238,8 @@ export class CounterPage {
     if (!this.canViewSales()) return;
     this.pendingLoading.set(true);
     this.pendingError.set(null);
-    this.gql.request<{ pendingCounterCarts: HeldCart[] }>(`query PendingCounterCarts { pendingCounterCarts { ${CART_FIELDS} } }`)
+    const branch = this.location.value.trim() || this.branchCtx.writeBranch();
+    this.gql.request<{ pendingCounterCarts: HeldCart[] }>(`query PendingCounterCarts($branch: String) { pendingCounterCarts(branch: $branch) { ${CART_FIELDS} } }`, { branch })
       .pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.pendingLoading.set(false))).subscribe({
         next: data => this.pending.set(data.pendingCounterCarts),
         error: error => this.pendingError.set(this.message(error, 'Could not load pending sales. Please retry.'))
@@ -360,8 +363,9 @@ export class CounterPage {
   }
 
   canAdd(product: CounterProduct): boolean {
-    return !this.busy() && !this.catalogLoading() && !this.catalogError() && product.sellingPrice !== null &&
-      Number.isFinite(product.sellingPrice) && product.sellingPrice >= 0 && (this.quantityByProduct().get(product.id) || 0) < product.availableQuantity;
+    const price = product.discountedPrice ?? product.sellingPrice;
+    return !this.busy() && !this.catalogLoading() && !this.catalogError() && price !== null &&
+      Number.isFinite(price) && price >= 0 && (this.quantityByProduct().get(product.id) || 0) < product.availableQuantity;
   }
 
   canAddDiscounted(product: CounterProduct): boolean {
@@ -371,14 +375,15 @@ export class CounterPage {
   addProduct(product: CounterProduct, discounted = false): void {
     if (discounted ? !this.canAddDiscounted(product) : !this.canAdd(product)) return;
     const existing = this.lines().find(line => line.productId === product.id);
-    const unitPrice = discounted ? product.suggestedSellingPrice! : product.sellingPrice!;
+    const basePrice = product.discountedPrice ?? product.sellingPrice!;
+    const unitPrice = discounted ? Math.min(product.suggestedSellingPrice!, basePrice) : basePrice;
     if (existing) {
       if (Math.abs(existing.unitPrice - unitPrice) > 0.0001) { this.actionError.set('This product is already in the cart at a different price. Remove it first.'); return; }
       this.setQuantity(product.id, existing.quantity + 1);
     } else {
       if (this.lines().length >= 100) { this.actionError.set('A cart can contain up to 100 different products.'); return; }
       this.lines.update(lines => [...lines, { productId: product.id, sku: product.sku, productName: product.name, quantity: 1,
-        unitPrice, expiryDate: product.expiryDate, location: this.location.value.trim() || this.branchCtx.writeBranch() }]);
+        unitPrice, originalPrice: unitPrice < product.sellingPrice! ? product.sellingPrice : null, expiryDate: product.expiryDate, location: this.location.value.trim() || this.branchCtx.writeBranch() }]);
       this.dirty.set(true);
       this.actionError.set(null);
     }
@@ -436,7 +441,7 @@ export class CounterPage {
     if (this.debtPreview() > 0 && !customerId) { this.actionError.set('Select a registered customer to sell on debt.'); return; }
     this.busy.set(true);
     this.actionError.set(null);
-    this.gql.request<{ checkoutCounterCart: { id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; returnedQuantity?: number }[] } }>('mutation CheckoutCounterCart($input: CheckoutCounterCartInput!) { checkoutCounterCart(input: $input) { id referenceNumber soldAt soldBy customer paymentMethod amountReceived discount returnedValue lines { productName quantity unitPrice returnedQuantity } } }', {
+    this.gql.request<{ checkoutCounterCart: { id: string; referenceNumber?: string | null; soldAt: string; soldBy?: string | null; customer?: string | null; paymentMethod?: string | null; amountReceived?: number | null; discount?: number | null; returnedValue?: number; lines: { productName: string; quantity: number; unitPrice: number; originalPrice?: number | null; returnedQuantity?: number }[] } }>('mutation CheckoutCounterCart($input: CheckoutCounterCartInput!) { checkoutCounterCart(input: $input) { id referenceNumber soldAt soldBy customer paymentMethod amountReceived discount returnedValue lines { productName quantity unitPrice originalPrice returnedQuantity } } }', {
       input: {
         id: this.cartId(),
         version: this.cartVersion(),
@@ -500,7 +505,7 @@ export class CounterPage {
     this.busy.set(true);
     this.expenseError.set(null);
     this.gql.request<{ createExpense: { id: string } }>('mutation CounterCreateExpense($input: CreateExpenseInput!) { createExpense(input: $input) { id } }', {
-      input: { ...value, description: value.description.trim() || null }
+      input: { ...value, description: value.description.trim() || null, branch: this.location.value.trim() || this.branchCtx.writeBranch() }
     }).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.busy.set(false))).subscribe({
       next: () => { this.expenseOpen.set(false); this.expenseSuccess.set('Expense recorded successfully.'); },
       error: error => this.expenseError.set(this.message(error, 'Could not record this expense.'))

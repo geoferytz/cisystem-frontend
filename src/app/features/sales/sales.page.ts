@@ -41,6 +41,7 @@ type SalesOrderLine = {
   quantity: number;
   location: string;
   unitPrice: number;
+  originalPrice?: number | null;
   deductions: SalesDeduction[];
   returnedQuantity: number;
 };
@@ -708,7 +709,7 @@ export class SalesPage {
     this.loading.set(true);
     this.error.set(null);
 
-    const q = `query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice } } }`;
+    const q = `query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice originalPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice } } }`;
 
     this.gql.request<SalesOrdersQueryResult>(q, { branch: this.branchCtx.effective() }).subscribe({
       next: (res) => {
@@ -729,8 +730,8 @@ export class SalesPage {
       }
     });
 
-    const cq = `query PendingCarts { pendingCounterCarts { id customer referenceNumber createdAt createdBy total lines { productName quantity unitPrice location } } }`;
-    this.gql.request<PendingCartsQueryResult>(cq).subscribe({
+    const cq = `query PendingCarts($branch: String) { pendingCounterCarts(branch: $branch) { id customer referenceNumber createdAt createdBy total lines { productName quantity unitPrice location } } }`;
+    this.gql.request<PendingCartsQueryResult>(cq, { branch: this.branchCtx.effective() }).subscribe({
       next: (res) => this.pendingCarts.set(res.pendingCounterCarts ?? []),
       error: () => this.pendingCarts.set([])
     });
@@ -811,7 +812,7 @@ export class SalesPage {
       const mutation = `mutation UpdateSale($input: UpdateSaleInput!) {
         updateSale(input: $input) {
           id soldAt discount customerId paymentMethod amountReceived
-          lines { id productId sku productName quantity location unitPrice deductions { id batchId batchNumber expiryDate quantity } }
+          lines { id productId sku productName quantity location unitPrice originalPrice deductions { id batchId batchNumber expiryDate quantity } }
         }
       }`;
 
@@ -847,7 +848,7 @@ export class SalesPage {
     const mutation = `mutation CreateSale($input: CreateSaleInput!) {
       createSale(input: $input) {
         id soldAt discount customerId paymentMethod amountReceived
-        lines { id productId sku productName quantity location unitPrice deductions { id batchId batchNumber expiryDate quantity } }
+        lines { id productId sku productName quantity location unitPrice originalPrice deductions { id batchId batchNumber expiryDate quantity } }
       }
     }`;
 

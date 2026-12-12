@@ -156,8 +156,14 @@ export class StockMovementsPage {
         const names = new Set(categories.categories.filter((c) => c.active).map((c) => c.name));
         let hasUncategorized = false;
 
+        // In branch mode only products with a stock record at the branch count;
+        // products never stocked there are not "out of stock" at that branch.
+        const branchScoped = this.branchCtx.effective() != null;
+        const stockedIds = new Set(inventory.inventory.map((i) => String(i.productId)));
+
         const out: OosProduct[] = [];
         for (const p of products.products.filter((x) => x.active)) {
+          if (branchScoped && !stockedIds.has(String(p.id))) continue;
           const qty = qtyMap.get(p.id) ?? 0;
           if (qty <= 0) {
             const category = (p.category ?? '').trim() || 'Uncategorized';
@@ -194,7 +200,8 @@ export class StockMovementsPage {
     this.gql
       .request<StockMovementsQueryResult>(q, {
         filter: {
-          type: type || null
+          type: type || null,
+          branch: this.branchCtx.effective()
         }
       })
       .subscribe({

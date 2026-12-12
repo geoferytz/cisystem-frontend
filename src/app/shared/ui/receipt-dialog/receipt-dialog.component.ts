@@ -46,7 +46,7 @@ import { ModalComponent } from '../modal/modal.component';
               <span class="min-w-0 flex-1">{{ l.productName }}</span>
               <span class="whitespace-nowrap">{{ lineTotal(l) | money }}</span>
             </div>
-            <div class="text-[10px] text-slate-600">{{ l.quantity }} × {{ l.unitPrice | money }}</div>
+            <div class="text-[10px] text-slate-600">{{ l.quantity }} × @if (l.originalPrice && l.originalPrice > l.unitPrice) {<span style="text-decoration: line-through;">{{ l.originalPrice | money }}</span> }{{ l.unitPrice | money }}</div>
             @if ((l.returnedQuantity ?? 0) > 0) {
               <div class="text-[10px] font-bold">↩ RUDISHWA ×{{ l.returnedQuantity }}</div>
             }

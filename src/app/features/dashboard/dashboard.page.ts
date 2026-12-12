@@ -243,17 +243,40 @@ export class DashboardPage {
       error: () => {}
     });
 
-    const qCounts = `query DashboardCounts {
-      products { id }
-      categories { id }
-    }`;
-    this.gql.request<ProductsCountQueryResult & CategoriesCountQueryResult>(qCounts).subscribe({
-      next: (res) => {
-        this.productsCount.set(res.products.length);
-        this.categoriesCount.set(res.categories.length);
-      },
-      error: () => {}
-    });
+    const branch = this.branchCtx.effective();
+    if (branch) {
+      // Branch-scoped: count products actually stocked at this branch, and their categories.
+      const qBranchCounts = `query DashboardBranchCounts($filter: InventoryFilter) {
+        products { id category }
+        inventory(filter: $filter) { productId qtyOnHand }
+      }`;
+      this.gql.request<{ products: Array<{ id: string; category?: string | null }>; inventory: Array<{ productId: string; qtyOnHand: number }> }>(
+        qBranchCounts, { filter: { branch } }
+      ).subscribe({
+        next: (res) => {
+          const inStock = new Set(
+            (res.inventory ?? []).filter(i => Number(i.qtyOnHand ?? 0) > 0).map(i => String(i.productId))
+          );
+          const branchProducts = (res.products ?? []).filter(pr => inStock.has(String(pr.id)));
+          this.productsCount.set(branchProducts.length);
+          const cats = new Set(branchProducts.map(pr => (pr.category ?? '').trim() || 'Uncategorized'));
+          this.categoriesCount.set(cats.size);
+        },
+        error: () => {}
+      });
+    } else {
+      const qCounts = `query DashboardCounts {
+        products { id }
+        categories { id }
+      }`;
+      this.gql.request<ProductsCountQueryResult & CategoriesCountQueryResult>(qCounts).subscribe({
+        next: (res) => {
+          this.productsCount.set(res.products.length);
+          this.categoriesCount.set(res.categories.length);
+        },
+        error: () => {}
+      });
+    }
 
     const qAlerts = `query DashboardAlerts($days: Int!, $threshold: Int!, $branch: String) {
       expiryAlerts(days: $days, branch: $branch) { productId }
@@ -267,12 +290,12 @@ export class DashboardPage {
       error: () => {}
     });
 
-    const qMovements = `query RecentMovements {
-      stockMovements {
+    const qMovements = `query RecentMovements($filter: StockMovementFilter) {
+      stockMovements(filter: $filter) {
         id type quantity createdAt sku productName
       }
     }`;
-    this.gql.request<RecentMovementsQueryResult>(qMovements).subscribe({
+    this.gql.request<RecentMovementsQueryResult>(qMovements, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => {
         this.recentMovements.set(res.stockMovements.slice(0, 8));
         this.loading.set(false);
@@ -325,8 +348,8 @@ export class DashboardPage {
       return;
     }
 
-    const qDaily = `query DailySales($date: String!) {
-      dailySalesReport(date: $date) {
+    const qDaily = `query DailySales($date: String!, $branch: String) {
+      dailySalesReport(date: $date, branch: $branch) {
         date
         totalSalesAmount
         totalProfitAmount
@@ -345,9 +368,10 @@ export class DashboardPage {
     const from7 = this.addDaysIso(date, -6);
     const last7Dates = Array.from({ length: 7 }).map((_, i) => this.addDaysIso(date, i - 6));
 
-    const dailyReq = this.gql.request<DailySalesReportQueryResult>(qDaily, { date });
-    const expensesReq = this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: from7, to: date } });
-    const last7DailyReqs = last7Dates.map((d) => this.gql.request<DailySalesReportQueryResult>(qDaily, { date: d }));
+    const branch = this.branchCtx.effective();
+    const dailyReq = this.gql.request<DailySalesReportQueryResult>(qDaily, { date, branch });
+    const expensesReq = this.gql.request<ExpensesQueryResult>(qExpenses, { filter: { from: from7, to: date, branch } });
+    const last7DailyReqs = last7Dates.map((d) => this.gql.request<DailySalesReportQueryResult>(qDaily, { date: d, branch }));
 
     forkJoin({
       daily: dailyReq,

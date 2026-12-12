@@ -3,6 +3,8 @@ import { Component, computed, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { PermissionService } from '../../shared/services/permission.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
+import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { CIS_FORM_IMPORTS, FormField } from '../../shared/ui/form/form-field.component';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
@@ -34,17 +36,25 @@ type DeleteExpenseCategoryMutationResult = {
 @Component({
   selector: 'cis-expense-categories-page',
   standalone: true,
-  imports: [ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, CIS_FORM_IMPORTS],
+  imports: [ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, MoneyPipe, CIS_FORM_IMPORTS],
   templateUrl: './expense-categories.page.html',
   styleUrl: './expense-categories.page.scss'
 })
 export class ExpenseCategoriesPage {
   readonly perm = inject(PermissionService);
+  private readonly branchCtx = inject(BranchContext);
 
   loading = signal(false);
   error = signal<string | null>(null);
 
   categories = signal<ExpenseCategory[]>([]);
+  /** Total expenses per category id at the selected branch (all branches when none selected). */
+  spentByCategory = signal<Map<string, number>>(new Map());
+  readonly branchSelected = () => this.branchCtx.effective() != null;
+
+  spentFor(id: string): number {
+    return this.spentByCategory().get(String(id)) ?? 0;
+  }
   pageSize = signal(10);
   pageIndex = signal(0);
   displayedCategories = computed(() => {
@@ -89,6 +99,24 @@ export class ExpenseCategoriesPage {
   load(): void {
     this.loading.set(true);
     this.error.set(null);
+
+    const qExpenses = `query CategoryExpenses($filter: ExpenseFilter) {
+      expenses(filter: $filter) { id amount category { id } }
+    }`;
+    this.gql.request<{ expenses: Array<{ id: string; amount: number; category: { id: string } }> }>(
+      qExpenses, { filter: { branch: this.branchCtx.effective() } }
+    ).subscribe({
+      next: (res) => {
+        const map = new Map<string, number>();
+        for (const e of res.expenses ?? []) {
+          const key = String(e.category?.id ?? '');
+          if (!key) continue;
+          map.set(key, (map.get(key) ?? 0) + Number(e.amount ?? 0));
+        }
+        this.spentByCategory.set(map);
+      },
+      error: () => this.spentByCategory.set(new Map())
+    });
 
     const query = `query ExpenseCategories($filter: ExpenseCategoryFilter) {
       expenseCategories(filter: $filter) { id name description active }

@@ -6,6 +6,7 @@ import { RouterLink } from '@angular/router';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { MoneyPipe } from '../../shared/pipes/money.pipe';
 import { PermissionService } from '../../shared/services/permission.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
 import { PagerComponent } from '../../shared/ui/pager/pager.component';
@@ -64,6 +65,7 @@ export class MySalesPage {
 
   private readonly fb = inject(FormBuilder);
   private readonly gql = inject(GraphqlService);
+  private readonly branchCtx = inject(BranchContext);
 
   headerForm = this.fb.group({
     customer: [''],
@@ -153,8 +155,8 @@ export class MySalesPage {
     this.loading.set(true);
     this.error.set(null);
 
-    const q = `query { mySales { id createdAt createdBy customer referenceNumber lines { id productName quantity unitPrice } } }`;
-    this.gql.request<MySalesQueryResult>(q).subscribe({
+    const q = `query MySales($branch: String) { mySales(branch: $branch) { id createdAt createdBy customer referenceNumber branch lines { id productName quantity unitPrice } } }`;
+    this.gql.request<MySalesQueryResult>(q, { branch: this.branchCtx.effective() }).subscribe({
       next: (res) => {
         this.sales.set(res.mySales);
         this.loading.set(false);
@@ -281,7 +283,8 @@ export class MySalesPage {
         input: {
           customer: header.customer?.trim() ? String(header.customer).trim() : null,
           referenceNumber: header.referenceNumber?.trim() ? String(header.referenceNumber).trim() : null,
-          lines: this.lines()
+          lines: this.lines(),
+          branch: this.branchCtx.writeBranch()
         }
       })
       .subscribe({
