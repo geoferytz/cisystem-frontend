@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import "./chunk-2ASZAHQT.js";
 import {
   ConfirmDialogComponent
@@ -23,11 +23,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   CommonModule,
@@ -1575,4 +1575,4 @@ var TransfersPage = class _TransfersPage {
 export {
   TransfersPage
 };
-//# sourceMappingURL=chunk-BAGF5MHG.js.map
+//# sourceMappingURL=chunk-GNKHGDBU.js.map

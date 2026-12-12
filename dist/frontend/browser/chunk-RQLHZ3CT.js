@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import "./chunk-2ASZAHQT.js";
 import {
   ConfirmDialogComponent
@@ -31,10 +31,10 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   Component,
@@ -525,8 +525,8 @@ var PurchasingPage = class _PurchasingPage {
     });
   }
   loadCategories() {
-    const q = `query Categories { categories { id name } }`;
-    this.gql.request(q).subscribe({
+    const q = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name } }`;
+    this.gql.request(q, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => this.categories.set(res.categories ?? []),
       error: () => this.categories.set([])
     });
@@ -1255,4 +1255,4 @@ var PurchasingPage = class _PurchasingPage {
 export {
   PurchasingPage
 };
-//# sourceMappingURL=chunk-U3OJ4VPQ.js.map
+//# sourceMappingURL=chunk-RQLHZ3CT.js.map

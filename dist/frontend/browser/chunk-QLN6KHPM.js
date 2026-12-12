@@ -3,7 +3,7 @@ import {
   PwaService,
   ReceiptDialogComponent,
   ReturnDialogComponent
-} from "./chunk-FFGTBETI.js";
+} from "./chunk-ZAC6WFR6.js";
 import "./chunk-S5QBJLZ2.js";
 import {
   CurrencyInputDirective
@@ -51,11 +51,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   CommonModule,
@@ -2819,4 +2819,4 @@ var CounterPage = class _CounterPage {
 export {
   CounterPage
 };
-//# sourceMappingURL=chunk-IOE3LAHK.js.map
+//# sourceMappingURL=chunk-QLN6KHPM.js.map

@@ -3,6 +3,7 @@ import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 
 import { GraphqlService } from '../../../core/graphql/graphql.service';
+import { BranchContext } from '../../../shared/services/branch-context.service';
 import { TranslatePipe } from '../../../core/i18n/translate.pipe';
 import { ModalComponent } from '../../../shared/ui/modal/modal.component';
 import { CIS_FORM_IMPORTS, FormField } from '../../../shared/ui/form/form-field.component';
@@ -35,6 +36,7 @@ export class ProductEditDialogComponent implements OnInit {
   readonly cancelled = output<void>();
 
   private readonly gql = inject(GraphqlService);
+  private readonly branchCtx = inject(BranchContext);
   private readonly fb = inject(FormBuilder);
   private readonly destroy = inject(DestroyRef);
 
@@ -164,7 +166,7 @@ export class ProductEditDialogComponent implements OnInit {
   }
 
   private loadCategories(): void {
-    this.gql.request<CategoriesResult>(`query Categories { categories { id name active } }`)
+    this.gql.request<CategoriesResult>(`query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`, { filter: { branch: this.branchCtx.effective() } })
       .pipe(takeUntilDestroyed(this.destroy))
       .subscribe({
         next: (res) => this.categories.set(res.categories.filter(c => c.active).map(c => c.name)),

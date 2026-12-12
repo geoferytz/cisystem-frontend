@@ -131,6 +131,10 @@ var translations = {
     "common.delete": "Delete",
     "expenseCategories.manage": "Manage expense categories.",
     "expenseCategories.spentBranch": "Spent (branch)",
+    "categories.productsBranch": "Products (branch)",
+    "categories.productsAll": "Products (all branches)",
+    "categories.qtyBranch": "Stock qty (branch)",
+    "categories.qtyAll": "Stock qty (all branches)",
     "expenseCategories.spentAll": "Spent (all branches)",
     "common.deleteConfirm": "Are you sure you want to delete this item? This action cannot be undone.",
     "common.details": "Details",
@@ -636,6 +640,10 @@ var translations = {
     "common.delete": "Futa",
     "expenseCategories.manage": "Dhibiti vitengo vya matumizi.",
     "expenseCategories.spentBranch": "Matumizi (tawi)",
+    "categories.productsBranch": "Bidhaa (tawi)",
+    "categories.productsAll": "Bidhaa (matawi yote)",
+    "categories.qtyBranch": "Idadi ya stock (tawi)",
+    "categories.qtyAll": "Idadi ya stock (matawi yote)",
     "expenseCategories.spentAll": "Matumizi (matawi yote)",
     "common.deleteConfirm": "Una uhakika unataka kufuta kipengee hiki? Hatua hii haiwezi kurudishwa.",
     "common.details": "Maelezo",
@@ -1105,4 +1113,4 @@ export {
   TranslationService,
   TranslatePipe
 };
-//# sourceMappingURL=chunk-NI4MFNYK.js.map
+//# sourceMappingURL=chunk-5XY6HXEM.js.map

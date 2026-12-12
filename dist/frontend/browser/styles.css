@@ -2777,6 +2777,9 @@ body:has(.cis-modal-overlay) {
 .dark\:bg-purple-900\/30:is(.dark *) {
   background-color: rgb(37 31 71 / 0.3);
 }
+.dark\:bg-purple-900\/40:is(.dark *) {
+  background-color: rgb(37 31 71 / 0.4);
+}
 .dark\:bg-red-900\/10:is(.dark *) {
   background-color: rgb(127 29 29 / 0.1);
 }

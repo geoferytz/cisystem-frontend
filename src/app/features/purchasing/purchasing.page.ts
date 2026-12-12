@@ -212,8 +212,8 @@ export class PurchasingPage {
   }
 
   loadCategories(): void {
-    const q = `query Categories { categories { id name } }`;
-    this.gql.request<{ categories: Array<{ id: string; name: string }> }>(q).subscribe({
+    const q = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name } }`;
+    this.gql.request<{ categories: Array<{ id: string; name: string }> }>(q, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => this.categories.set(res.categories ?? []),
       error: () => this.categories.set([])
     });

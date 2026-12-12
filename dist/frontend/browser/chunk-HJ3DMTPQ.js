@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import "./chunk-2ASZAHQT.js";
 import {
   RowActionsMenuComponent
@@ -19,10 +19,10 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   Component,
@@ -620,4 +620,4 @@ var BranchesPage = class _BranchesPage {
 export {
   BranchesPage
 };
-//# sourceMappingURL=chunk-DNTIXOIO.js.map
+//# sourceMappingURL=chunk-HJ3DMTPQ.js.map

@@ -1,10 +1,10 @@
 import {
   ProductEditDialogComponent
-} from "./chunk-XVJJBALV.js";
+} from "./chunk-ZUTY6KVM.js";
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import "./chunk-2ASZAHQT.js";
 import "./chunk-V7QCAAYC.js";
 import "./chunk-BBD5LARU.js";
@@ -32,7 +32,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   Component,
@@ -1186,4 +1186,4 @@ var InventoryPage = class _InventoryPage {
 export {
   InventoryPage
 };
-//# sourceMappingURL=chunk-NREUT32E.js.map
+//# sourceMappingURL=chunk-J7CYVS3D.js.map

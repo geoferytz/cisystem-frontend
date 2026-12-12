@@ -140,12 +140,12 @@ export class StockMovementsPage {
 
     const qProducts = `query { products { id sku name category active } }`;
     const qInv = `query Inv($branch: String) { inventory(filter: { includeZero: true, branch: $branch }) { productId qtyOnHand } }`;
-    const qCats = `query { categories { id name active } }`;
+    const qCats = `query Cats($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`;
 
     forkJoin({
       products: this.gql.request<ProductsQueryResult>(qProducts),
       inventory: this.gql.request<InventoryQueryResult>(qInv, { branch: this.branchCtx.effective() }),
-      categories: this.gql.request<CategoriesQueryResult>(qCats)
+      categories: this.gql.request<CategoriesQueryResult>(qCats, { filter: { branch: this.branchCtx.effective() } })
     }).subscribe({
       next: ({ products, inventory, categories }) => {
         const qtyMap = new Map<string, number>();

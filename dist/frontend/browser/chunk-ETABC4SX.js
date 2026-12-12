@@ -1,6 +1,6 @@
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   Component,
   Input,
@@ -170,4 +170,4 @@ var PagerComponent = class _PagerComponent {
 export {
   PagerComponent
 };
-//# sourceMappingURL=chunk-YBZUVDR6.js.map
+//# sourceMappingURL=chunk-ETABC4SX.js.map

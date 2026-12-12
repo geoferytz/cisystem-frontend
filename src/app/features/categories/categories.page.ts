@@ -1,8 +1,10 @@
 
+import { CommonModule } from '@angular/common';
 import { Component, computed, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { PermissionService } from '../../shared/services/permission.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { RowActionsMenuComponent } from '../../shared/ui/row-actions-menu/row-actions-menu.component';
 import { PagerComponent } from '../../shared/ui/pager/pager.component';
@@ -12,6 +14,7 @@ type Category = {
   id: string;
   name: string;
   description?: string | null;
+  branch?: string | null;
   active: boolean;
 };
 
@@ -34,16 +37,29 @@ type DeleteCategoryMutationResult = {
 @Component({
   selector: 'cis-categories-page',
   standalone: true,
-  imports: [ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, CIS_FORM_IMPORTS],
+  imports: [CommonModule, ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, CIS_FORM_IMPORTS],
   templateUrl: './categories.page.html',
   styleUrl: './categories.page.scss'
 })
 export class CategoriesPage {
   readonly perm = inject(PermissionService);
+  private readonly branchCtx = inject(BranchContext);
 
   loading = signal(false);
   error = signal<string | null>(null);
   categories = signal<Category[]>([]);
+  /** Per-category branch stats keyed by lowercased category name. */
+  productCountByCategory = signal<Map<string, number>>(new Map());
+  qtyByCategory = signal<Map<string, number>>(new Map());
+  readonly branchSelected = () => this.branchCtx.effective() != null;
+
+  productCountFor(name: string): number {
+    return this.productCountByCategory().get((name ?? '').trim().toLowerCase()) ?? 0;
+  }
+
+  qtyFor(name: string): number {
+    return this.qtyByCategory().get((name ?? '').trim().toLowerCase()) ?? 0;
+  }
   pageSize = signal(10);
   pageIndex = signal(0);
   displayedCategories = computed(() => {
@@ -107,9 +123,39 @@ export class CategoriesPage {
     this.loading.set(true);
     this.error.set(null);
 
-    const query = `query Categories { categories { id name description active } }`;
+    const qStock = `query CategoryBranchStock($filter: InventoryFilter) {
+      products { id category active }
+      inventory(filter: $filter) { productId qtyOnHand }
+    }`;
+    this.gql.request<{ products: Array<{ id: string; category?: string | null; active: boolean }>; inventory: Array<{ productId: string; qtyOnHand: number }> }>(
+      qStock, { filter: { includeZero: true, branch: this.branchCtx.effective() } }
+    ).subscribe({
+      next: (res) => {
+        const qtyByProduct = new Map<string, number>();
+        for (const item of res.inventory ?? []) {
+          qtyByProduct.set(String(item.productId), (qtyByProduct.get(String(item.productId)) ?? 0) + Number(item.qtyOnHand ?? 0));
+        }
+        const counts = new Map<string, number>();
+        const qtys = new Map<string, number>();
+        for (const pr of (res.products ?? []).filter((x) => x.active)) {
+          const qty = qtyByProduct.get(String(pr.id)) ?? 0;
+          if (qty <= 0) continue;
+          const cat = (pr.category ?? '').trim().toLowerCase() || 'uncategorized';
+          counts.set(cat, (counts.get(cat) ?? 0) + 1);
+          qtys.set(cat, (qtys.get(cat) ?? 0) + qty);
+        }
+        this.productCountByCategory.set(counts);
+        this.qtyByCategory.set(qtys);
+      },
+      error: () => {
+        this.productCountByCategory.set(new Map());
+        this.qtyByCategory.set(new Map());
+      }
+    });
 
-    this.gql.request<CategoriesQueryResult>(query).subscribe({
+    const query = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name description branch active } }`;
+
+    this.gql.request<CategoriesQueryResult>(query, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => {
         this.categories.set(res.categories);
         this.loading.set(false);
@@ -127,8 +173,8 @@ export class CategoriesPage {
     this.loading.set(true);
     this.error.set(null);
 
-    const input = this.createForm.getRawValue();
-    const mutation = `mutation CreateCategory($input: CreateCategoryInput!) { createCategory(input: $input) { id name description active } }`;
+    const input = { ...this.createForm.getRawValue(), branch: this.branchCtx.effective() };
+    const mutation = `mutation CreateCategory($input: CreateCategoryInput!) { createCategory(input: $input) { id name description branch active } }`;
 
     this.gql.request<CreateCategoryMutationResult>(mutation, { input }).subscribe({
       next: () => {

@@ -9,10 +9,10 @@ import {
 } from "./chunk-HQY3GGCP.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   BranchContext,
   CommonModule,
@@ -1145,4 +1145,4 @@ var ProductDashboardPage = class _ProductDashboardPage {
 export {
   ProductDashboardPage
 };
-//# sourceMappingURL=chunk-TJQAJAIN.js.map
+//# sourceMappingURL=chunk-MC4GVSDL.js.map

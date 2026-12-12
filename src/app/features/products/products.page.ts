@@ -136,8 +136,8 @@ export class ProductsPage {
   }
 
   loadCategories(): void {
-    const query = `query Categories { categories { id name active } }`;
-    this.gql.request<CategoriesQueryResult>(query).subscribe({
+    const query = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`;
+    this.gql.request<CategoriesQueryResult>(query, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => {
         this.categories.set(res.categories.filter((c) => c.active));
       },

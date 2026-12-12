@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import {
   takeUntilDestroyed
 } from "./chunk-V7QCAAYC.js";
@@ -18,8 +18,9 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
+  BranchContext,
   Component,
   DestroyRef,
   GraphqlService,
@@ -66,6 +67,7 @@ var ProductEditDialogComponent = class _ProductEditDialogComponent {
   saved = output();
   cancelled = output();
   gql = inject(GraphqlService);
+  branchCtx = inject(BranchContext);
   fb = inject(FormBuilder);
   destroy = inject(DestroyRef);
   saving = signal(false, ...ngDevMode ? [{ debugName: "saving" }] : []);
@@ -180,7 +182,7 @@ var ProductEditDialogComponent = class _ProductEditDialogComponent {
     });
   }
   loadCategories() {
-    this.gql.request(`query Categories { categories { id name active } }`).pipe(takeUntilDestroyed(this.destroy)).subscribe({
+    this.gql.request(`query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`, { filter: { branch: this.branchCtx.effective() } }).pipe(takeUntilDestroyed(this.destroy)).subscribe({
       next: (res) => this.categories.set(res.categories.filter((c) => c.active).map((c) => c.name)),
       error: () => this.categories.set([])
     });
@@ -256,10 +258,10 @@ var ProductEditDialogComponent = class _ProductEditDialogComponent {
   }], null, { product: [{ type: Input, args: [{ isSignal: true, alias: "product", required: true }] }], saved: [{ type: Output, args: ["saved"] }], cancelled: [{ type: Output, args: ["cancelled"] }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ProductEditDialogComponent, { className: "ProductEditDialogComponent", filePath: "app/features/products/product-edit-dialog/product-edit-dialog.component.ts", lineNumber: 32 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ProductEditDialogComponent, { className: "ProductEditDialogComponent", filePath: "app/features/products/product-edit-dialog/product-edit-dialog.component.ts", lineNumber: 33 });
 })();
 
 export {
   ProductEditDialogComponent
 };
-//# sourceMappingURL=chunk-XVJJBALV.js.map
+//# sourceMappingURL=chunk-ZUTY6KVM.js.map

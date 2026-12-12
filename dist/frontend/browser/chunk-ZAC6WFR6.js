@@ -27,7 +27,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   ApplicationRef,
   CommonModule,
@@ -2774,4 +2774,4 @@ export {
    * found in the LICENSE file at https://angular.dev/license
    *)
 */
-//# sourceMappingURL=chunk-FFGTBETI.js.map
+//# sourceMappingURL=chunk-ZAC6WFR6.js.map

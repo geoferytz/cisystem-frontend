@@ -1,6 +1,6 @@
 import {
   ProductEditDialogComponent
-} from "./chunk-XVJJBALV.js";
+} from "./chunk-ZUTY6KVM.js";
 import {
   PendingReceivingService
 } from "./chunk-EYCA7UZJ.js";
@@ -9,13 +9,13 @@ import {
   CisCellDirective,
   CisDataTableComponent,
   ResponsiveTablesDirective
-} from "./chunk-2AZVXFMG.js";
+} from "./chunk-FHPT33CH.js";
 import {
   CIS_FORM_IMPORTS,
   CisFieldTplDirective,
   CisFormFieldComponent,
   CisFormFieldsComponent
-} from "./chunk-64NI7GJF.js";
+} from "./chunk-COQ5BJ5B.js";
 import {
   CalendarService,
   calendarDate
@@ -26,7 +26,7 @@ import {
   ReceiptDialogComponent,
   ReturnDialogComponent,
   provideServiceWorker
-} from "./chunk-FFGTBETI.js";
+} from "./chunk-ZAC6WFR6.js";
 import "./chunk-S5QBJLZ2.js";
 import "./chunk-2ASZAHQT.js";
 import {
@@ -87,17 +87,18 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-YBZUVDR6.js";
+} from "./chunk-ETABC4SX.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   AuthService,
   BranchContext,
   CommonModule,
   Component,
   DatePipe,
+  DecimalPipe,
   DestroyRef,
   EventEmitter,
   GraphqlService,
@@ -7187,8 +7188,8 @@ var ProductsPage = class _ProductsPage {
     return { id: latest.id, batchNumber: latest.batchNumber };
   }
   loadCategories() {
-    const query = `query Categories { categories { id name active } }`;
-    this.gql.request(query).subscribe({
+    const query = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`;
+    this.gql.request(query, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => {
         this.categories.set(res.categories.filter((c) => c.active));
       },
@@ -8088,7 +8089,7 @@ var ProductsPage = class _ProductsPage {
 function CategoriesPage_Conditional_3_Template(rf, ctx) {
   if (rf & 1) {
     const _r1 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 13);
+    \u0275\u0275elementStart(0, "button", 14);
     \u0275\u0275listener("click", function CategoriesPage_Conditional_3_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r1);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -8106,7 +8107,7 @@ function CategoriesPage_Conditional_3_Template(rf, ctx) {
 }
 function CategoriesPage_Conditional_4_Conditional_13_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 20);
+    \u0275\u0275elementStart(0, "div", 21);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -8119,14 +8120,14 @@ function CategoriesPage_Conditional_4_Conditional_13_Template(rf, ctx) {
 function CategoriesPage_Conditional_4_Template(rf, ctx) {
   if (rf & 1) {
     const _r3 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 3)(1, "div", 14);
+    \u0275\u0275elementStart(0, "div", 3)(1, "div", 15);
     \u0275\u0275listener("click", function CategoriesPage_Conditional_4_Template_div_click_1_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.closeCreate());
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(2, "div", 15)(3, "div", 16);
+    \u0275\u0275elementStart(2, "div", 16)(3, "div", 17);
     \u0275\u0275listener("click", function CategoriesPage_Conditional_4_Template_div_click_3_listener($event) {
       \u0275\u0275restoreView(_r3);
       return \u0275\u0275resetView($event.stopPropagation());
@@ -8136,7 +8137,7 @@ function CategoriesPage_Conditional_4_Template(rf, ctx) {
     \u0275\u0275pipe(7, "translate");
     \u0275\u0275pipe(8, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(9, "button", 17);
+    \u0275\u0275elementStart(9, "button", 18);
     \u0275\u0275listener("click", function CategoriesPage_Conditional_4_Template_button_click_9_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -8144,15 +8145,15 @@ function CategoriesPage_Conditional_4_Template(rf, ctx) {
     });
     \u0275\u0275text(10, "\u2715");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(11, "form", 18);
+    \u0275\u0275elementStart(11, "form", 19);
     \u0275\u0275listener("ngSubmit", function CategoriesPage_Conditional_4_Template_form_ngSubmit_11_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.create());
     });
-    \u0275\u0275element(12, "cis-form-fields", 19);
-    \u0275\u0275conditionalCreate(13, CategoriesPage_Conditional_4_Conditional_13_Template, 2, 1, "div", 20);
-    \u0275\u0275elementStart(14, "div", 21)(15, "button", 22);
+    \u0275\u0275element(12, "cis-form-fields", 20);
+    \u0275\u0275conditionalCreate(13, CategoriesPage_Conditional_4_Conditional_13_Template, 2, 1, "div", 21);
+    \u0275\u0275elementStart(14, "div", 22)(15, "button", 23);
     \u0275\u0275listener("click", function CategoriesPage_Conditional_4_Template_button_click_15_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -8161,7 +8162,7 @@ function CategoriesPage_Conditional_4_Template(rf, ctx) {
     \u0275\u0275text(16);
     \u0275\u0275pipe(17, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(18, "button", 23);
+    \u0275\u0275elementStart(18, "button", 24);
     \u0275\u0275text(19);
     \u0275\u0275pipe(20, "translate");
     \u0275\u0275pipe(21, "translate");
@@ -8185,30 +8186,57 @@ function CategoriesPage_Conditional_4_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", ctx_r1.loading() ? \u0275\u0275pipeBind1(20, 15, "common.saving") : \u0275\u0275pipeBind1(21, 17, "common.create"), " ");
   }
 }
-function CategoriesPage_For_30_Conditional_2_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_2_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 25);
+    \u0275\u0275elementStart(0, "span", 31);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    const c_r4 = \u0275\u0275nextContext(2).$implicit;
+    \u0275\u0275advance();
+    \u0275\u0275textInterpolate(c_r4.branch);
+  }
+}
+function CategoriesPage_For_36_Conditional_2_Conditional_3_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275elementStart(0, "span", 32);
+    \u0275\u0275text(1);
+    \u0275\u0275pipe(2, "translate");
+    \u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    \u0275\u0275advance();
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "common.allBranches"));
+  }
+}
+function CategoriesPage_For_36_Conditional_2_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275elementStart(0, "span", 26);
+    \u0275\u0275text(1);
+    \u0275\u0275elementEnd();
+    \u0275\u0275conditionalCreate(2, CategoriesPage_For_36_Conditional_2_Conditional_2_Template, 2, 1, "span", 31)(3, CategoriesPage_For_36_Conditional_2_Conditional_3_Template, 3, 3, "span", 32);
   }
   if (rf & 2) {
     const c_r4 = \u0275\u0275nextContext().$implicit;
     \u0275\u0275advance();
     \u0275\u0275textInterpolate(c_r4.name);
+    \u0275\u0275advance();
+    \u0275\u0275conditional(c_r4.branch ? 2 : 3);
   }
 }
-function CategoriesPage_For_30_Conditional_3_Conditional_0_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_3_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275element(0, "cis-form-field", 28);
+    \u0275\u0275element(0, "cis-form-field", 33);
   }
   if (rf & 2) {
     const ctx_r1 = \u0275\u0275nextContext(3);
     \u0275\u0275property("field", ctx_r1.editNameField)("control", ctx);
   }
 }
-function CategoriesPage_For_30_Conditional_3_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_3_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275conditionalCreate(0, CategoriesPage_For_30_Conditional_3_Conditional_0_Template, 1, 2, "cis-form-field", 28);
+    \u0275\u0275conditionalCreate(0, CategoriesPage_For_36_Conditional_3_Conditional_0_Template, 1, 2, "cis-form-field", 33);
   }
   if (rf & 2) {
     let tmp_11_0;
@@ -8216,9 +8244,9 @@ function CategoriesPage_For_30_Conditional_3_Template(rf, ctx) {
     \u0275\u0275conditional((tmp_11_0 = ctx_r1.editForm.controls.name) ? 0 : -1, tmp_11_0);
   }
 }
-function CategoriesPage_For_30_Conditional_5_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_5_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 25);
+    \u0275\u0275elementStart(0, "span", 26);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -8228,18 +8256,18 @@ function CategoriesPage_For_30_Conditional_5_Template(rf, ctx) {
     \u0275\u0275textInterpolate(c_r4.description || "-");
   }
 }
-function CategoriesPage_For_30_Conditional_6_Conditional_0_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_6_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275element(0, "cis-form-field", 28);
+    \u0275\u0275element(0, "cis-form-field", 33);
   }
   if (rf & 2) {
     const ctx_r1 = \u0275\u0275nextContext(3);
     \u0275\u0275property("field", ctx_r1.editDescField)("control", ctx);
   }
 }
-function CategoriesPage_For_30_Conditional_6_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275conditionalCreate(0, CategoriesPage_For_30_Conditional_6_Conditional_0_Template, 1, 2, "cis-form-field", 28);
+    \u0275\u0275conditionalCreate(0, CategoriesPage_For_36_Conditional_6_Conditional_0_Template, 1, 2, "cis-form-field", 33);
   }
   if (rf & 2) {
     let tmp_11_0;
@@ -8247,9 +8275,9 @@ function CategoriesPage_For_30_Conditional_6_Template(rf, ctx) {
     \u0275\u0275conditional((tmp_11_0 = ctx_r1.editForm.controls.description) ? 0 : -1, tmp_11_0);
   }
 }
-function CategoriesPage_For_30_Conditional_8_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_13_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 29);
+    \u0275\u0275elementStart(0, "span", 34);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275pipe(3, "translate");
@@ -8262,18 +8290,18 @@ function CategoriesPage_For_30_Conditional_8_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", c_r4.active ? \u0275\u0275pipeBind1(2, 5, "common.active") : \u0275\u0275pipeBind1(3, 7, "common.inactive"), " ");
   }
 }
-function CategoriesPage_For_30_Conditional_9_Conditional_0_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_14_Conditional_0_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275element(0, "cis-form-field", 28);
+    \u0275\u0275element(0, "cis-form-field", 33);
   }
   if (rf & 2) {
     const ctx_r1 = \u0275\u0275nextContext(3);
     \u0275\u0275property("field", ctx_r1.editActiveField)("control", ctx);
   }
 }
-function CategoriesPage_For_30_Conditional_9_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_14_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275conditionalCreate(0, CategoriesPage_For_30_Conditional_9_Conditional_0_Template, 1, 2, "cis-form-field", 28);
+    \u0275\u0275conditionalCreate(0, CategoriesPage_For_36_Conditional_14_Conditional_0_Template, 1, 2, "cis-form-field", 33);
   }
   if (rf & 2) {
     let tmp_11_0;
@@ -8281,19 +8309,19 @@ function CategoriesPage_For_30_Conditional_9_Template(rf, ctx) {
     \u0275\u0275conditional((tmp_11_0 = ctx_r1.editForm.controls.active) ? 0 : -1, tmp_11_0);
   }
 }
-function CategoriesPage_For_30_Conditional_11_Conditional_1_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_16_Conditional_1_Template(rf, ctx) {
   if (rf & 1) {
     const _r5 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 32);
-    \u0275\u0275listener("click", function CategoriesPage_For_30_Conditional_11_Conditional_1_Template_button_click_0_listener() {
+    \u0275\u0275elementStart(0, "button", 37);
+    \u0275\u0275listener("click", function CategoriesPage_For_36_Conditional_16_Conditional_1_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r5);
       const c_r4 = \u0275\u0275nextContext(2).$implicit;
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.startEdit(c_r4));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 33);
-    \u0275\u0275element(2, "path", 34);
+    \u0275\u0275elementStart(1, "svg", 38);
+    \u0275\u0275element(2, "path", 39);
     \u0275\u0275elementEnd();
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
@@ -8306,19 +8334,19 @@ function CategoriesPage_For_30_Conditional_11_Conditional_1_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(4, 2, "common.edit"), " ");
   }
 }
-function CategoriesPage_For_30_Conditional_11_Conditional_2_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_16_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
     const _r6 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 35);
-    \u0275\u0275listener("click", function CategoriesPage_For_30_Conditional_11_Conditional_2_Template_button_click_0_listener() {
+    \u0275\u0275elementStart(0, "button", 40);
+    \u0275\u0275listener("click", function CategoriesPage_For_36_Conditional_16_Conditional_2_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r6);
       const c_r4 = \u0275\u0275nextContext(2).$implicit;
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.delete(c_r4));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 33);
-    \u0275\u0275element(2, "path", 36);
+    \u0275\u0275elementStart(1, "svg", 38);
+    \u0275\u0275element(2, "path", 41);
     \u0275\u0275elementEnd();
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
@@ -8331,11 +8359,11 @@ function CategoriesPage_For_30_Conditional_11_Conditional_2_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(4, 2, "common.delete"), " ");
   }
 }
-function CategoriesPage_For_30_Conditional_11_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_16_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "cis-row-actions");
-    \u0275\u0275conditionalCreate(1, CategoriesPage_For_30_Conditional_11_Conditional_1_Template, 5, 4, "button", 30);
-    \u0275\u0275conditionalCreate(2, CategoriesPage_For_30_Conditional_11_Conditional_2_Template, 5, 4, "button", 31);
+    \u0275\u0275conditionalCreate(1, CategoriesPage_For_36_Conditional_16_Conditional_1_Template, 5, 4, "button", 35);
+    \u0275\u0275conditionalCreate(2, CategoriesPage_For_36_Conditional_16_Conditional_2_Template, 5, 4, "button", 36);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -8346,11 +8374,11 @@ function CategoriesPage_For_30_Conditional_11_Template(rf, ctx) {
     \u0275\u0275conditional(ctx_r1.perm.canDelete("CATEGORIES") ? 2 : -1);
   }
 }
-function CategoriesPage_For_30_Conditional_12_Template(rf, ctx) {
+function CategoriesPage_For_36_Conditional_17_Template(rf, ctx) {
   if (rf & 1) {
     const _r7 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 27)(1, "button", 37);
-    \u0275\u0275listener("click", function CategoriesPage_For_30_Conditional_12_Template_button_click_1_listener() {
+    \u0275\u0275elementStart(0, "div", 30)(1, "button", 42);
+    \u0275\u0275listener("click", function CategoriesPage_For_36_Conditional_17_Template_button_click_1_listener() {
       \u0275\u0275restoreView(_r7);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.saveEdit());
@@ -8358,8 +8386,8 @@ function CategoriesPage_For_30_Conditional_12_Template(rf, ctx) {
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "button", 38);
-    \u0275\u0275listener("click", function CategoriesPage_For_30_Conditional_12_Template_button_click_4_listener() {
+    \u0275\u0275elementStart(4, "button", 43);
+    \u0275\u0275listener("click", function CategoriesPage_For_36_Conditional_17_Template_button_click_4_listener() {
       \u0275\u0275restoreView(_r7);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.cancelEdit());
@@ -8380,19 +8408,26 @@ function CategoriesPage_For_30_Conditional_12_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(6, 6, "common.close"), " ");
   }
 }
-function CategoriesPage_For_30_Template(rf, ctx) {
+function CategoriesPage_For_36_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "tr", 12)(1, "td", 24);
-    \u0275\u0275conditionalCreate(2, CategoriesPage_For_30_Conditional_2_Template, 2, 1, "span", 25)(3, CategoriesPage_For_30_Conditional_3_Template, 1, 1);
+    \u0275\u0275elementStart(0, "tr", 13)(1, "td", 25);
+    \u0275\u0275conditionalCreate(2, CategoriesPage_For_36_Conditional_2_Template, 4, 2)(3, CategoriesPage_For_36_Conditional_3_Template, 1, 1);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "td", 24);
-    \u0275\u0275conditionalCreate(5, CategoriesPage_For_30_Conditional_5_Template, 2, 1, "span", 25)(6, CategoriesPage_For_30_Conditional_6_Template, 1, 1);
+    \u0275\u0275elementStart(4, "td", 25);
+    \u0275\u0275conditionalCreate(5, CategoriesPage_For_36_Conditional_5_Template, 2, 1, "span", 26)(6, CategoriesPage_For_36_Conditional_6_Template, 1, 1);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(7, "td", 24);
-    \u0275\u0275conditionalCreate(8, CategoriesPage_For_30_Conditional_8_Template, 4, 9, "span", 26)(9, CategoriesPage_For_30_Conditional_9_Template, 1, 1);
+    \u0275\u0275elementStart(7, "td", 27);
+    \u0275\u0275text(8);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(10, "td", 24);
-    \u0275\u0275conditionalCreate(11, CategoriesPage_For_30_Conditional_11_Template, 3, 2, "cis-row-actions")(12, CategoriesPage_For_30_Conditional_12_Template, 7, 8, "div", 27);
+    \u0275\u0275elementStart(9, "td", 28);
+    \u0275\u0275text(10);
+    \u0275\u0275pipe(11, "number");
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(12, "td", 25);
+    \u0275\u0275conditionalCreate(13, CategoriesPage_For_36_Conditional_13_Template, 4, 9, "span", 29)(14, CategoriesPage_For_36_Conditional_14_Template, 1, 1);
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(15, "td", 25);
+    \u0275\u0275conditionalCreate(16, CategoriesPage_For_36_Conditional_16_Template, 3, 2, "cis-row-actions")(17, CategoriesPage_For_36_Conditional_17_Template, 7, 8, "div", 30);
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -8403,17 +8438,32 @@ function CategoriesPage_For_30_Template(rf, ctx) {
     \u0275\u0275advance(3);
     \u0275\u0275conditional(ctx_r1.editingId() !== c_r4.id ? 5 : 6);
     \u0275\u0275advance(3);
-    \u0275\u0275conditional(ctx_r1.editingId() !== c_r4.id ? 8 : 9);
+    \u0275\u0275textInterpolate(ctx_r1.productCountFor(c_r4.name));
+    \u0275\u0275advance(2);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(11, 6, ctx_r1.qtyFor(c_r4.name)));
     \u0275\u0275advance(3);
-    \u0275\u0275conditional(ctx_r1.editingId() !== c_r4.id ? 11 : 12);
+    \u0275\u0275conditional(ctx_r1.editingId() !== c_r4.id ? 13 : 14);
+    \u0275\u0275advance(3);
+    \u0275\u0275conditional(ctx_r1.editingId() !== c_r4.id ? 16 : 17);
   }
 }
 var CategoriesPage = class _CategoriesPage {
   gql;
   perm = inject(PermissionService);
+  branchCtx = inject(BranchContext);
   loading = signal(false, ...ngDevMode ? [{ debugName: "loading" }] : []);
   error = signal(null, ...ngDevMode ? [{ debugName: "error" }] : []);
   categories = signal([], ...ngDevMode ? [{ debugName: "categories" }] : []);
+  /** Per-category branch stats keyed by lowercased category name. */
+  productCountByCategory = signal(/* @__PURE__ */ new Map(), ...ngDevMode ? [{ debugName: "productCountByCategory" }] : []);
+  qtyByCategory = signal(/* @__PURE__ */ new Map(), ...ngDevMode ? [{ debugName: "qtyByCategory" }] : []);
+  branchSelected = () => this.branchCtx.effective() != null;
+  productCountFor(name) {
+    return this.productCountByCategory().get((name ?? "").trim().toLowerCase()) ?? 0;
+  }
+  qtyFor(name) {
+    return this.qtyByCategory().get((name ?? "").trim().toLowerCase()) ?? 0;
+  }
   pageSize = signal(10, ...ngDevMode ? [{ debugName: "pageSize" }] : []);
   pageIndex = signal(0, ...ngDevMode ? [{ debugName: "pageIndex" }] : []);
   displayedCategories = computed(() => {
@@ -8466,8 +8516,36 @@ var CategoriesPage = class _CategoriesPage {
   load() {
     this.loading.set(true);
     this.error.set(null);
-    const query = `query Categories { categories { id name description active } }`;
-    this.gql.request(query).subscribe({
+    const qStock = `query CategoryBranchStock($filter: InventoryFilter) {
+      products { id category active }
+      inventory(filter: $filter) { productId qtyOnHand }
+    }`;
+    this.gql.request(qStock, { filter: { includeZero: true, branch: this.branchCtx.effective() } }).subscribe({
+      next: (res) => {
+        const qtyByProduct = /* @__PURE__ */ new Map();
+        for (const item of res.inventory ?? []) {
+          qtyByProduct.set(String(item.productId), (qtyByProduct.get(String(item.productId)) ?? 0) + Number(item.qtyOnHand ?? 0));
+        }
+        const counts = /* @__PURE__ */ new Map();
+        const qtys = /* @__PURE__ */ new Map();
+        for (const pr of (res.products ?? []).filter((x) => x.active)) {
+          const qty = qtyByProduct.get(String(pr.id)) ?? 0;
+          if (qty <= 0)
+            continue;
+          const cat = (pr.category ?? "").trim().toLowerCase() || "uncategorized";
+          counts.set(cat, (counts.get(cat) ?? 0) + 1);
+          qtys.set(cat, (qtys.get(cat) ?? 0) + qty);
+        }
+        this.productCountByCategory.set(counts);
+        this.qtyByCategory.set(qtys);
+      },
+      error: () => {
+        this.productCountByCategory.set(/* @__PURE__ */ new Map());
+        this.qtyByCategory.set(/* @__PURE__ */ new Map());
+      }
+    });
+    const query = `query Categories($filter: CategoryFilter) { categories(filter: $filter) { id name description branch active } }`;
+    this.gql.request(query, { filter: { branch: this.branchCtx.effective() } }).subscribe({
       next: (res) => {
         this.categories.set(res.categories);
         this.loading.set(false);
@@ -8483,8 +8561,8 @@ var CategoriesPage = class _CategoriesPage {
       return;
     this.loading.set(true);
     this.error.set(null);
-    const input = this.createForm.getRawValue();
-    const mutation = `mutation CreateCategory($input: CreateCategoryInput!) { createCategory(input: $input) { id name description active } }`;
+    const input = __spreadProps(__spreadValues({}, this.createForm.getRawValue()), { branch: this.branchCtx.effective() });
+    const mutation = `mutation CreateCategory($input: CreateCategoryInput!) { createCategory(input: $input) { id name description branch active } }`;
     this.gql.request(mutation, { input }).subscribe({
       next: () => {
         this.createForm.reset({ name: "", description: "" });
@@ -8558,7 +8636,7 @@ var CategoriesPage = class _CategoriesPage {
   static \u0275fac = function CategoriesPage_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _CategoriesPage)(\u0275\u0275directiveInject(GraphqlService));
   };
-  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _CategoriesPage, selectors: [["cis-categories-page"]], decls: 31, vars: 20, consts: [[1, "flex", "items-center", "justify-between"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "mt-4", "grid", "grid-cols-1", "gap-4", "xl:grid-cols-1"], [1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-3", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "mt-3", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "w-full", "border-collapse", "text-sm"], [1, "bg-slate-50", "dark:bg-slate-700"], [1, "px-3", "py-2", "text-left", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "border-t", "border-slate-100", "dark:border-slate-700"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", 3, "click"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-800", "dark:text-slate-200", 3, "click"], [1, "mt-4", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [3, "form", "fields"], [1, "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-2", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "disabled"], [1, "px-3", "py-2"], [1, "text-slate-900", "dark:text-slate-300"], [1, "text-slate-800", "dark:text-slate-300", 3, "text-[#B81104]", "dark:text-red-400"], [1, "flex", "gap-2"], [3, "field", "control"], [1, "text-slate-800", "dark:text-slate-300"], [1, "cis-row-action", 3, "disabled"], [1, "cis-row-action", "cis-row-action-danger", 3, "disabled"], [1, "cis-row-action", 3, "click", "disabled"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"], [1, "cis-row-action", "cis-row-action-danger", 3, "click", "disabled"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"], [1, "rounded-lg", "bg-emerald-700", "px-2", "py-1", "text-xs", "font-semibold", "text-white", 3, "click", "disabled"], [1, "rounded-lg", "bg-slate-700", "px-2", "py-1", "text-xs", "font-semibold", "text-white", 3, "click", "disabled"]], template: function CategoriesPage_Template(rf, ctx) {
+  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _CategoriesPage, selectors: [["cis-categories-page"]], decls: 37, vars: 26, consts: [[1, "flex", "items-center", "justify-between"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "mt-4", "grid", "grid-cols-1", "gap-4", "xl:grid-cols-1"], [1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-3", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "mt-3", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "w-full", "border-collapse", "text-sm"], [1, "bg-slate-50", "dark:bg-slate-700"], [1, "px-3", "py-2", "text-left", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "border-t", "border-slate-100", "dark:border-slate-700"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", 3, "click"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-800", "dark:text-slate-200", 3, "click"], [1, "mt-4", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [3, "form", "fields"], [1, "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-2", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "disabled"], [1, "px-3", "py-2"], [1, "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-slate-900", "dark:text-slate-300"], [1, "text-slate-800", "dark:text-slate-300", 3, "text-[#B81104]", "dark:text-red-400"], [1, "flex", "gap-2"], [1, "ml-2", "rounded-full", "bg-purple-100", "dark:bg-purple-900/40", "px-2", "py-0.5", "text-[10px]", "font-semibold", "text-purple-700", "dark:text-purple-300"], [1, "ml-2", "rounded-full", "bg-slate-100", "dark:bg-slate-700", "px-2", "py-0.5", "text-[10px]", "font-semibold", "text-slate-500", "dark:text-slate-400"], [3, "field", "control"], [1, "text-slate-800", "dark:text-slate-300"], [1, "cis-row-action", 3, "disabled"], [1, "cis-row-action", "cis-row-action-danger", 3, "disabled"], [1, "cis-row-action", 3, "click", "disabled"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"], [1, "cis-row-action", "cis-row-action-danger", 3, "click", "disabled"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"], [1, "rounded-lg", "bg-emerald-700", "px-2", "py-1", "text-xs", "font-semibold", "text-white", 3, "click", "disabled"], [1, "rounded-lg", "bg-slate-700", "px-2", "py-1", "text-xs", "font-semibold", "text-white", 3, "click", "disabled"]], template: function CategoriesPage_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 0)(1, "h2", 1);
       \u0275\u0275text(2, "Categories");
@@ -8587,16 +8665,24 @@ var CategoriesPage = class _CategoriesPage {
       \u0275\u0275text(20);
       \u0275\u0275pipe(21, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(22, "th", 11);
+      \u0275\u0275elementStart(22, "th", 12);
       \u0275\u0275text(23);
       \u0275\u0275pipe(24, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(25, "th", 11);
+      \u0275\u0275elementStart(25, "th", 12);
       \u0275\u0275text(26);
       \u0275\u0275pipe(27, "translate");
+      \u0275\u0275elementEnd();
+      \u0275\u0275elementStart(28, "th", 11);
+      \u0275\u0275text(29);
+      \u0275\u0275pipe(30, "translate");
+      \u0275\u0275elementEnd();
+      \u0275\u0275elementStart(31, "th", 11);
+      \u0275\u0275text(32);
+      \u0275\u0275pipe(33, "translate");
       \u0275\u0275elementEnd()()();
-      \u0275\u0275elementStart(28, "tbody");
-      \u0275\u0275repeaterCreate(29, CategoriesPage_For_30_Template, 13, 4, "tr", 12, \u0275\u0275repeaterTrackByIdentity);
+      \u0275\u0275elementStart(34, "tbody");
+      \u0275\u0275repeaterCreate(35, CategoriesPage_For_36_Template, 18, 8, "tr", 13, \u0275\u0275repeaterTrackByIdentity);
       \u0275\u0275elementEnd()()()()();
     }
     if (rf & 2) {
@@ -8605,176 +8691,189 @@ var CategoriesPage = class _CategoriesPage {
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.createOpen() ? 4 : -1);
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(10, 10, "common.list"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(10, 12, "common.list"));
       \u0275\u0275advance(2);
       \u0275\u0275property("total", ctx.categories().length);
       \u0275\u0275twoWayProperty("pageSize", ctx.pageSize)("pageIndex", ctx.pageIndex);
       \u0275\u0275advance(6);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(18, 12, "common.name"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(18, 14, "common.name"));
       \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(21, 14, "common.description"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(21, 16, "common.description"));
       \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(24, 16, "common.status"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(24, 18, ctx.branchSelected() ? "categories.productsBranch" : "categories.productsAll"));
       \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 18, "common.actions"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 20, ctx.branchSelected() ? "categories.qtyBranch" : "categories.qtyAll"));
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(30, 22, "common.status"));
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(33, 24, "common.actions"));
       \u0275\u0275advance(3);
       \u0275\u0275repeater(ctx.displayedCategories());
     }
-  }, dependencies: [ReactiveFormsModule, \u0275NgNoValidate, NgControlStatusGroup, FormGroupDirective, RowActionsMenuComponent, PagerComponent, CisFormFieldsComponent, CisFormFieldComponent, TranslatePipe], encapsulation: 2 });
+  }, dependencies: [CommonModule, ReactiveFormsModule, \u0275NgNoValidate, NgControlStatusGroup, FormGroupDirective, RowActionsMenuComponent, PagerComponent, CisFormFieldsComponent, CisFormFieldComponent, DecimalPipe, TranslatePipe], encapsulation: 2 });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(CategoriesPage, [{
     type: Component,
-    args: [{ selector: "cis-categories-page", standalone: true, imports: [ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, CIS_FORM_IMPORTS], template: `<div class="flex items-center justify-between">
-  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Categories</h2>
-  @if (perm.canCreate('CATEGORIES')) {
-    <button class="rounded-xl bg-pink-500 px-4 py-2 text-sm font-semibold text-white" type="button" (click)="openCreate()">
-      {{ 'common.add' | translate }} {{ 'common.category' | translate }}
-    </button>
-  }
-</div>
-
-@if (createOpen()) {
-  <div class="cis-modal-overlay fixed inset-0 z-50">
-    <div class="absolute inset-0 bg-slate-900/40" (click)="closeCreate()"></div>
-    <div class="absolute inset-0 flex items-center justify-center p-4">
-      <div class="w-full max-w-md rounded-2xl bg-white dark:bg-slate-800 p-5 shadow-xl ring-1 ring-slate-200 dark:ring-slate-700" (click)="$event.stopPropagation()">
-        <div class="flex items-center justify-between">
-          <div class="text-base font-semibold text-slate-900 dark:text-slate-100">{{ 'common.add' | translate }} {{ 'common.category' | translate }}</div>
-          <button class="rounded-xl bg-slate-100 dark:bg-slate-700 px-3 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200" type="button" (click)="closeCreate()">\u2715</button>
-        </div>
-        <form class="mt-4 grid gap-3" [formGroup]="createForm" (ngSubmit)="create()">
-          <cis-form-fields [form]="createForm" [fields]="categoryFields" />
-          @if (error()) {
-            <div class="text-sm text-[#B81104] dark:text-red-400">{{ error() }}</div>
-          }
-          <div class="mt-2 flex items-center justify-end gap-2">
-            <button
-              type="button"
-              class="rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-2 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600"
-              (click)="closeCreate()"
-              >
-              {{ 'common.close' | translate }}
-            </button>
-            <button
-              class="rounded-xl bg-pink-500 px-4 py-2 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-70"
-              type="submit"
-              [disabled]="createForm.invalid || loading()"
-              >
-              {{ loading() ? ('common.saving' | translate) : ('common.create' | translate) }}
-            </button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-}
-
-<div class="mt-4 grid grid-cols-1 gap-4 xl:grid-cols-1">
-  <section class="rounded-2xl bg-white dark:bg-slate-800 p-4 shadow-sm ring-1 ring-slate-100 dark:ring-slate-700">
-    <div class="flex items-center justify-between">
-      <h3 class="text-base font-semibold text-slate-900 dark:text-slate-100">{{ 'common.list' | translate }}</h3>
-    </div>
-
-    <cis-pager class="mt-3 block" [total]="categories().length" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
-
-    <div class="mt-3 overflow-auto rounded-xl ring-1 ring-slate-100 dark:ring-slate-700">
-      <table class="w-full border-collapse text-sm">
-        <thead class="bg-slate-50 dark:bg-slate-700">
-          <tr>
-            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.name' | translate }}</th>
-            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.description' | translate }}</th>
-            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.status' | translate }}</th>
-            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.actions' | translate }}</th>
-          </tr>
-        </thead>
-        <tbody>
-          @for (c of displayedCategories(); track c) {
-            <tr class="border-t border-slate-100 dark:border-slate-700">
-              <td class="px-3 py-2">
-                @if (editingId() !== c.id) {
-                  <span class="text-slate-900 dark:text-slate-300">{{ c.name }}</span>
-                } @else {
-                  @if (editForm.controls.name; as c) {
-                    <cis-form-field [field]="editNameField" [control]="c" />
-                  }
-                }
-              </td>
-              <td class="px-3 py-2">
-                @if (editingId() !== c.id) {
-                  <span class="text-slate-900 dark:text-slate-300">{{ c.description || '-' }}</span>
-                } @else {
-                  @if (editForm.controls.description; as c) {
-                    <cis-form-field [field]="editDescField" [control]="c" />
-                  }
-                }
-              </td>
-              <td class="px-3 py-2">
-                @if (editingId() !== c.id) {
-                  <span class="text-slate-800 dark:text-slate-300" [class.text-[#B81104]]="!c.active" [class.dark:text-red-400]="!c.active">
-                    {{ c.active ? ('common.active' | translate) : ('common.inactive' | translate) }}
-                  </span>
-                } @else {
-                  @if (editForm.controls.active; as c) {
-                    <cis-form-field [field]="editActiveField" [control]="c" />
-                  }
-                }
-              </td>
-              <td class="px-3 py-2">
-                @if (editingId() !== c.id) {
-                  <cis-row-actions>
-                    @if (perm.canEdit('CATEGORIES')) {
-                      <button
-                        class="cis-row-action"
-                        (click)="startEdit(c)"
-                        [disabled]="loading()"
-                        >
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
-                        {{ 'common.edit' | translate }}
-                      </button>
-                    }
-                    @if (perm.canDelete('CATEGORIES')) {
-                      <button
-                        class="cis-row-action cis-row-action-danger"
-                        (click)="delete(c)"
-                        [disabled]="loading()"
-                        >
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
-                        {{ 'common.delete' | translate }}
-                      </button>
-                    }
-                  </cis-row-actions>
-                } @else {
-                  <div class="flex gap-2">
-                    <button
-                      class="rounded-lg bg-emerald-700 px-2 py-1 text-xs font-semibold text-white"
-                      (click)="saveEdit()"
-                      [disabled]="loading() || editForm.invalid"
-                      >
-                      {{ 'common.save' | translate }}
-                    </button>
-                    <button
-                      class="rounded-lg bg-slate-700 px-2 py-1 text-xs font-semibold text-white"
-                      (click)="cancelEdit()"
-                      [disabled]="loading()"
-                      >
-                      {{ 'common.close' | translate }}
-                    </button>
-                  </div>
-                }
-              </td>
-            </tr>
-          }
-        </tbody>
-      </table>
-    </div>
-  </section>
-</div>
+    args: [{ selector: "cis-categories-page", standalone: true, imports: [CommonModule, ReactiveFormsModule, TranslatePipe, RowActionsMenuComponent, PagerComponent, CIS_FORM_IMPORTS], template: `<div class="flex items-center justify-between">\r
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Categories</h2>\r
+  @if (perm.canCreate('CATEGORIES')) {\r
+    <button class="rounded-xl bg-pink-500 px-4 py-2 text-sm font-semibold text-white" type="button" (click)="openCreate()">\r
+      {{ 'common.add' | translate }} {{ 'common.category' | translate }}\r
+    </button>\r
+  }\r
+</div>\r
+\r
+@if (createOpen()) {\r
+  <div class="cis-modal-overlay fixed inset-0 z-50">\r
+    <div class="absolute inset-0 bg-slate-900/40" (click)="closeCreate()"></div>\r
+    <div class="absolute inset-0 flex items-center justify-center p-4">\r
+      <div class="w-full max-w-md rounded-2xl bg-white dark:bg-slate-800 p-5 shadow-xl ring-1 ring-slate-200 dark:ring-slate-700" (click)="$event.stopPropagation()">\r
+        <div class="flex items-center justify-between">\r
+          <div class="text-base font-semibold text-slate-900 dark:text-slate-100">{{ 'common.add' | translate }} {{ 'common.category' | translate }}</div>\r
+          <button class="rounded-xl bg-slate-100 dark:bg-slate-700 px-3 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200" type="button" (click)="closeCreate()">\u2715</button>\r
+        </div>\r
+        <form class="mt-4 grid gap-3" [formGroup]="createForm" (ngSubmit)="create()">\r
+          <cis-form-fields [form]="createForm" [fields]="categoryFields" />\r
+          @if (error()) {\r
+            <div class="text-sm text-[#B81104] dark:text-red-400">{{ error() }}</div>\r
+          }\r
+          <div class="mt-2 flex items-center justify-end gap-2">\r
+            <button\r
+              type="button"\r
+              class="rounded-xl bg-slate-100 dark:bg-slate-700 px-4 py-2 text-sm font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-600"\r
+              (click)="closeCreate()"\r
+              >\r
+              {{ 'common.close' | translate }}\r
+            </button>\r
+            <button\r
+              class="rounded-xl bg-pink-500 px-4 py-2 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-70"\r
+              type="submit"\r
+              [disabled]="createForm.invalid || loading()"\r
+              >\r
+              {{ loading() ? ('common.saving' | translate) : ('common.create' | translate) }}\r
+            </button>\r
+          </div>\r
+        </form>\r
+      </div>\r
+    </div>\r
+  </div>\r
+}\r
+\r
+<div class="mt-4 grid grid-cols-1 gap-4 xl:grid-cols-1">\r
+  <section class="rounded-2xl bg-white dark:bg-slate-800 p-4 shadow-sm ring-1 ring-slate-100 dark:ring-slate-700">\r
+    <div class="flex items-center justify-between">\r
+      <h3 class="text-base font-semibold text-slate-900 dark:text-slate-100">{{ 'common.list' | translate }}</h3>\r
+    </div>\r
+\r
+    <cis-pager class="mt-3 block" [total]="categories().length" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />\r
+\r
+    <div class="mt-3 overflow-auto rounded-xl ring-1 ring-slate-100 dark:ring-slate-700">\r
+      <table class="w-full border-collapse text-sm">\r
+        <thead class="bg-slate-50 dark:bg-slate-700">\r
+          <tr>\r
+            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.name' | translate }}</th>\r
+            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.description' | translate }}</th>\r
+            <th class="px-3 py-2 text-right text-xs font-semibold text-slate-600 dark:text-slate-300">{{ (branchSelected() ? 'categories.productsBranch' : 'categories.productsAll') | translate }}</th>\r
+            <th class="px-3 py-2 text-right text-xs font-semibold text-slate-600 dark:text-slate-300">{{ (branchSelected() ? 'categories.qtyBranch' : 'categories.qtyAll') | translate }}</th>\r
+            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.status' | translate }}</th>\r
+            <th class="px-3 py-2 text-left text-xs font-semibold text-slate-600 dark:text-slate-300">{{ 'common.actions' | translate }}</th>\r
+          </tr>\r
+        </thead>\r
+        <tbody>\r
+          @for (c of displayedCategories(); track c) {\r
+            <tr class="border-t border-slate-100 dark:border-slate-700">\r
+              <td class="px-3 py-2">\r
+                @if (editingId() !== c.id) {\r
+                  <span class="text-slate-900 dark:text-slate-300">{{ c.name }}</span>\r
+                  @if (c.branch) {\r
+                    <span class="ml-2 rounded-full bg-purple-100 dark:bg-purple-900/40 px-2 py-0.5 text-[10px] font-semibold text-purple-700 dark:text-purple-300">{{ c.branch }}</span>\r
+                  } @else {\r
+                    <span class="ml-2 rounded-full bg-slate-100 dark:bg-slate-700 px-2 py-0.5 text-[10px] font-semibold text-slate-500 dark:text-slate-400">{{ 'common.allBranches' | translate }}</span>\r
+                  }\r
+                } @else {\r
+                  @if (editForm.controls.name; as c) {\r
+                    <cis-form-field [field]="editNameField" [control]="c" />\r
+                  }\r
+                }\r
+              </td>\r
+              <td class="px-3 py-2">\r
+                @if (editingId() !== c.id) {\r
+                  <span class="text-slate-900 dark:text-slate-300">{{ c.description || '-' }}</span>\r
+                } @else {\r
+                  @if (editForm.controls.description; as c) {\r
+                    <cis-form-field [field]="editDescField" [control]="c" />\r
+                  }\r
+                }\r
+              </td>\r
+              <td class="px-3 py-2 text-right text-slate-900 dark:text-slate-300">{{ productCountFor(c.name) }}</td>\r
+              <td class="px-3 py-2 text-right font-semibold text-slate-900 dark:text-slate-300">{{ qtyFor(c.name) | number }}</td>\r
+              <td class="px-3 py-2">\r
+                @if (editingId() !== c.id) {\r
+                  <span class="text-slate-800 dark:text-slate-300" [class.text-[#B81104]]="!c.active" [class.dark:text-red-400]="!c.active">\r
+                    {{ c.active ? ('common.active' | translate) : ('common.inactive' | translate) }}\r
+                  </span>\r
+                } @else {\r
+                  @if (editForm.controls.active; as c) {\r
+                    <cis-form-field [field]="editActiveField" [control]="c" />\r
+                  }\r
+                }\r
+              </td>\r
+              <td class="px-3 py-2">\r
+                @if (editingId() !== c.id) {\r
+                  <cis-row-actions>\r
+                    @if (perm.canEdit('CATEGORIES')) {\r
+                      <button\r
+                        class="cis-row-action"\r
+                        (click)="startEdit(c)"\r
+                        [disabled]="loading()"\r
+                        >\r
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>\r
+                        {{ 'common.edit' | translate }}\r
+                      </button>\r
+                    }\r
+                    @if (perm.canDelete('CATEGORIES')) {\r
+                      <button\r
+                        class="cis-row-action cis-row-action-danger"\r
+                        (click)="delete(c)"\r
+                        [disabled]="loading()"\r
+                        >\r
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-3.5 w-3.5 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>\r
+                        {{ 'common.delete' | translate }}\r
+                      </button>\r
+                    }\r
+                  </cis-row-actions>\r
+                } @else {\r
+                  <div class="flex gap-2">\r
+                    <button\r
+                      class="rounded-lg bg-emerald-700 px-2 py-1 text-xs font-semibold text-white"\r
+                      (click)="saveEdit()"\r
+                      [disabled]="loading() || editForm.invalid"\r
+                      >\r
+                      {{ 'common.save' | translate }}\r
+                    </button>\r
+                    <button\r
+                      class="rounded-lg bg-slate-700 px-2 py-1 text-xs font-semibold text-white"\r
+                      (click)="cancelEdit()"\r
+                      [disabled]="loading()"\r
+                      >\r
+                      {{ 'common.close' | translate }}\r
+                    </button>\r
+                  </div>\r
+                }\r
+              </td>\r
+            </tr>\r
+          }\r
+        </tbody>\r
+      </table>\r
+    </div>\r
+  </section>\r
+</div>\r
 ` }]
   }], () => [{ type: GraphqlService }], null);
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(CategoriesPage, { className: "CategoriesPage", filePath: "app/features/categories/categories.page.ts", lineNumber: 41 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(CategoriesPage, { className: "CategoriesPage", filePath: "app/features/categories/categories.page.ts", lineNumber: 44 });
 })();
 
 // src/app/features/stock-movements/stock-movements.page.ts
@@ -8897,11 +8996,11 @@ var StockMovementsPage = class _StockMovementsPage {
     this.oosError.set(null);
     const qProducts = `query { products { id sku name category active } }`;
     const qInv = `query Inv($branch: String) { inventory(filter: { includeZero: true, branch: $branch }) { productId qtyOnHand } }`;
-    const qCats = `query { categories { id name active } }`;
+    const qCats = `query Cats($filter: CategoryFilter) { categories(filter: $filter) { id name active } }`;
     forkJoin({
       products: this.gql.request(qProducts),
       inventory: this.gql.request(qInv, { branch: this.branchCtx.effective() }),
-      categories: this.gql.request(qCats)
+      categories: this.gql.request(qCats, { filter: { branch: this.branchCtx.effective() } })
     }).subscribe({
       next: ({ products, inventory, categories }) => {
         const qtyMap = /* @__PURE__ */ new Map();
@@ -21104,44 +21203,44 @@ var routes = [
     canActivate: [authGuard],
     children: [
       { path: "home", component: HomePage },
-      { path: "calendar", loadComponent: () => import("./chunk-2SRB6JTL.js").then((m) => m.CalendarPage) },
+      { path: "calendar", loadComponent: () => import("./chunk-JUVTJ3HW.js").then((m) => m.CalendarPage) },
       {
         path: "counter",
-        loadComponent: () => import("./chunk-IOE3LAHK.js").then((m) => m.CounterPage),
+        loadComponent: () => import("./chunk-QLN6KHPM.js").then((m) => m.CounterPage),
         canDeactivate: [(component) => component.canDeactivate()]
       },
       { path: "dashboard", component: DashboardPage },
       {
         path: "product-dashboard",
-        loadComponent: () => import("./chunk-TJQAJAIN.js").then((m) => m.ProductDashboardPage)
+        loadComponent: () => import("./chunk-MC4GVSDL.js").then((m) => m.ProductDashboardPage)
       },
       { path: "products", component: ProductsPage },
       { path: "categories", component: CategoriesPage },
       {
         path: "discounts",
-        loadComponent: () => import("./chunk-HJZ5L4FT.js").then((m) => m.DiscountsPage)
+        loadComponent: () => import("./chunk-BIXS35ZB.js").then((m) => m.DiscountsPage)
       },
       {
         path: "inventory",
-        loadComponent: () => import("./chunk-NREUT32E.js").then((m) => m.InventoryPage)
+        loadComponent: () => import("./chunk-J7CYVS3D.js").then((m) => m.InventoryPage)
       },
       {
         path: "inventory/analytics",
-        loadComponent: () => import("./chunk-QXSY56SQ.js").then((m) => m.InventoryAnalyticsPage)
+        loadComponent: () => import("./chunk-QVO6NHYD.js").then((m) => m.InventoryAnalyticsPage)
       },
       { path: "stock-movements", component: StockMovementsPage },
       {
         path: "purchasing",
-        loadComponent: () => import("./chunk-U3OJ4VPQ.js").then((m) => m.PurchasingPage)
+        loadComponent: () => import("./chunk-RQLHZ3CT.js").then((m) => m.PurchasingPage)
       },
       { path: "sales", component: SalesPage },
       {
         path: "customers",
-        loadComponent: () => import("./chunk-EUMPYJ6P.js").then((m) => m.CustomersPage)
+        loadComponent: () => import("./chunk-TBAUUXIX.js").then((m) => m.CustomersPage)
       },
       {
         path: "returns",
-        loadComponent: () => import("./chunk-3ADLO7MX.js").then((m) => m.ReturnsPage)
+        loadComponent: () => import("./chunk-PXSJ5FPS.js").then((m) => m.ReturnsPage)
       },
       { path: "my-sales", component: MySalesPage },
       { path: "my-sales-report", component: MySalesReportPage },
@@ -21152,19 +21251,19 @@ var routes = [
       { path: "profit-management", component: ProfitManagementPage },
       {
         path: "users",
-        loadComponent: () => import("./chunk-XKF3X4C5.js").then((m) => m.UsersPage)
+        loadComponent: () => import("./chunk-NI4RCSZY.js").then((m) => m.UsersPage)
       },
       {
         path: "roles",
-        loadComponent: () => import("./chunk-QERIAWWW.js").then((m) => m.RolesPage)
+        loadComponent: () => import("./chunk-DFIMLWYT.js").then((m) => m.RolesPage)
       },
       {
         path: "branches",
-        loadComponent: () => import("./chunk-DNTIXOIO.js").then((m) => m.BranchesPage)
+        loadComponent: () => import("./chunk-HJ3DMTPQ.js").then((m) => m.BranchesPage)
       },
       {
         path: "transfers",
-        loadComponent: () => import("./chunk-BAGF5MHG.js").then((m) => m.TransfersPage)
+        loadComponent: () => import("./chunk-GNKHGDBU.js").then((m) => m.TransfersPage)
       }
     ]
   },

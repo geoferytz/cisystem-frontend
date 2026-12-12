@@ -32,7 +32,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-NI4MFNYK.js";
+} from "./chunk-5XY6HXEM.js";
 import {
   Component,
   DestroyRef,
@@ -1260,4 +1260,4 @@ var CalendarPage = class _CalendarPage {
 export {
   CalendarPage
 };
-//# sourceMappingURL=chunk-2SRB6JTL.js.map
+//# sourceMappingURL=chunk-JUVTJ3HW.js.map
