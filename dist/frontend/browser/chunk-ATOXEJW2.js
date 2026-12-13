@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-COQ5BJ5B.js";
+} from "./chunk-RFWMBQIT.js";
 import {
   ReceiptPrintService,
   WhatsappApiService
@@ -32,11 +32,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-ETABC4SX.js";
+} from "./chunk-QRFEW5QB.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   BranchContext,
   CommonModule,
@@ -1735,4 +1735,4 @@ var CustomersPage = class _CustomersPage {
 export {
   CustomersPage
 };
-//# sourceMappingURL=chunk-TBAUUXIX.js.map
+//# sourceMappingURL=chunk-ATOXEJW2.js.map

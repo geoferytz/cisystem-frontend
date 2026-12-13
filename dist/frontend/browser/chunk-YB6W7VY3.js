@@ -3,10 +3,10 @@ import {
 } from "./chunk-PU3GLBLC.js";
 import {
   PagerComponent
-} from "./chunk-ETABC4SX.js";
+} from "./chunk-QRFEW5QB.js";
 import {
   TranslatePipe
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   CommonModule,
   Component,
@@ -616,4 +616,4 @@ export {
   CisDataTableComponent,
   CIS_TABLE_IMPORTS
 };
-//# sourceMappingURL=chunk-FHPT33CH.js.map
+//# sourceMappingURL=chunk-YB6W7VY3.js.map

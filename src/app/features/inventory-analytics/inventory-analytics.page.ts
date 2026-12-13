@@ -149,8 +149,12 @@ export class InventoryAnalyticsPage {
       }
     }
 
+    // In branch mode the universe is products actually stocked or sold at that branch —
+    // otherwise every catalog product the branch never carried would pollute the stats.
+    const branchMode = this.branchCtx.effective() != null;
+    const relevant = new Set<string>([...qtyMap.keys(), ...soldMap.keys()]);
     const rows: ProductStat[] = [];
-    for (const p of this.products().filter((x) => x.active)) {
+    for (const p of this.products().filter((x) => x.active && (!branchMode || relevant.has(x.id)))) {
       const qtyOnHand = qtyMap.get(p.id) ?? 0;
       const sold = soldMap.get(p.id);
       const soldQty = sold?.qty ?? 0;
@@ -391,15 +395,15 @@ export class InventoryAnalyticsPage {
     const qProducts = `query { products { id sku name category buyingPrice sellingPrice active } }`;
     const qInventory = `query Inv($branch: String) { inventory(filter: { includeZero: true, branch: $branch }) { productId sku productName batchId batchNumber expiryDate location qtyOnHand } }`;
     const qSales = `query Sales($branch: String) { salesOrders(branch: $branch) { id soldAt lines { productId productName quantity unitPrice } } }`;
-    const qMovements = `query { stockMovements(filter: { type: "IN" }) { id batchId batchNumber productId createdAt quantity } }`;
+    const qMovements = `query Mov($branch: String) { stockMovements(filter: { type: "IN", branch: $branch }) { id batchId batchNumber productId createdAt quantity } }`;
     const qValuation = `query Val($branch: String) { inventoryValuation(branch: $branch) { totalStockValue } }`;
 
     forkJoin({
       products: this.gql.request<ProductsQueryResult>(qProducts),
       inventory: this.gql.request<InventoryQueryResult>(qInventory, { branch: this.branchCtx.effective() }),
       sales: this.gql.request<SalesOrdersQueryResult>(qSales, { branch: this.branchCtx.effective() }),
-      movements: this.gql.request<StockMovementsQueryResult>(qMovements),
-      valuation: this.gql.request<InventoryValuationResult>(qValuation)
+      movements: this.gql.request<StockMovementsQueryResult>(qMovements, { branch: this.branchCtx.effective() }),
+      valuation: this.gql.request<InventoryValuationResult>(qValuation, { branch: this.branchCtx.effective() })
     }).subscribe({
       next: ({ products, inventory, sales, movements, valuation }) => {
         this.products.set(products.products);

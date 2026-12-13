@@ -7,36 +7,47 @@
 @layer base {
   :root {
     color-scheme: light;
-    --cis-primary: theme('colors.primary.500');
-    --cis-primary-hover: theme('colors.primary.600');
-    --cis-primary-strong: theme('colors.primary.800');
-    --cis-primary-soft: theme('colors.primary.100');
+    --p-50: 241 239 251;
+    --p-100: 227 223 246;
+    --p-200: 203 197 237;
+    --p-300: 173 163 224;
+    --p-400: 132 118 208;
+    --p-500: 93 75 191;
+    --p-600: 77 61 164;
+    --p-700: 64 51 132;
+    --p-800: 51 41 101;
+    --p-900: 37 31 71;
+    --p-950: 25 21 45;
+    --cis-primary: rgb(var(--p-500));
+    --cis-primary-hover: rgb(var(--p-600));
+    --cis-primary-strong: rgb(var(--p-800));
+    --cis-primary-soft: rgb(var(--p-100));
     --cis-primary-rgb: 93, 75, 191;
-    --cis-accent: theme('colors.primary.300');
+    --cis-accent: rgb(var(--p-300));
     --cis-page: theme('colors.slate.50');
     --cis-surface: #ffffff;
     --cis-surface-muted: theme('colors.slate.100');
     --cis-text: theme('colors.slate.900');
     --cis-muted: theme('colors.slate.600');
     --cis-border: theme('colors.slate.200');
-    --cis-table-header: theme('colors.primary.500');
-    --cis-row-hover: theme('colors.primary.100');
+    --cis-table-header: rgb(var(--p-500));
+    --cis-row-hover: rgb(var(--p-100));
   }
 
   .dark {
     color-scheme: dark;
-    --cis-primary-hover: theme('colors.primary.400');
-    --cis-primary-strong: theme('colors.primary.200');
-    --cis-primary-soft: theme('colors.primary.900');
-    --cis-accent: theme('colors.primary.400');
+    --cis-primary-hover: rgb(var(--p-400));
+    --cis-primary-strong: rgb(var(--p-200));
+    --cis-primary-soft: rgb(var(--p-900));
+    --cis-accent: rgb(var(--p-400));
     --cis-page: theme('colors.slate.900');
     --cis-surface: theme('colors.slate.800');
     --cis-surface-muted: theme('colors.slate.700');
     --cis-text: theme('colors.slate.100');
     --cis-muted: theme('colors.slate.300');
     --cis-border: theme('colors.slate.700');
-    --cis-table-header: theme('colors.primary.800');
-    --cis-row-hover: theme('colors.primary.950');
+    --cis-table-header: rgb(var(--p-800));
+    --cis-row-hover: rgb(var(--p-950));
   }
 
   body {

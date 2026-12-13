@@ -1,6 +1,6 @@
 import {
   TranslatePipe
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   CommonModule,
   Component,
@@ -272,7 +272,8 @@ var MODULES = [
   { key: "USERS_ROLES", label: "Users & Roles" },
   { key: "BRANCHES", label: "Branches" },
   { key: "TRANSFERS", label: "Transfers" },
-  { key: "DISCOUNTS", label: "Discounts" }
+  { key: "DISCOUNTS", label: "Discounts" },
+  { key: "SETTINGS", label: "Settings" }
 ];
 var PermissionMatrixComponent = class _PermissionMatrixComponent {
   gql;
@@ -590,10 +591,10 @@ var PermissionMatrixComponent = class _PermissionMatrixComponent {
   }], () => [{ type: GraphqlService }], { ownerKind: [{ type: Input, args: [{ isSignal: true, alias: "ownerKind", required: true }] }], ownerId: [{ type: Input, args: [{ isSignal: true, alias: "ownerId", required: true }] }], saved: [{ type: Output, args: ["saved"] }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(PermissionMatrixComponent, { className: "PermissionMatrixComponent", filePath: "app/shared/ui/permission-matrix/permission-matrix.component.ts", lineNumber: 154 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(PermissionMatrixComponent, { className: "PermissionMatrixComponent", filePath: "app/shared/ui/permission-matrix/permission-matrix.component.ts", lineNumber: 155 });
 })();
 
 export {
   PermissionMatrixComponent
 };
-//# sourceMappingURL=chunk-G7YCCKWM.js.map
+//# sourceMappingURL=chunk-MPQSOCNX.js.map

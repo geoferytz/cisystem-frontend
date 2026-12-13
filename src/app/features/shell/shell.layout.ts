@@ -1,4 +1,4 @@
-import { Component, DestroyRef, HostListener, computed, inject, signal } from '@angular/core';
+import { effect, Component, DestroyRef, HostListener, computed, inject, signal } from '@angular/core';
 import { A11yModule } from '@angular/cdk/a11y';
 import { CommonModule } from '@angular/common';
 import { NavigationEnd, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
@@ -11,6 +11,7 @@ import { ToastsComponent } from '../../shared/ui/toasts/toasts.component';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { PendingReceivingService } from '../../shared/services/pending-receiving.service';
 import { BranchContext } from '../../shared/services/branch-context.service';
+import { BrandingService } from '../../shared/services/branding.service';
 import { CalendarService } from '../../shared/services/calendar.service';
 import { ResponsiveTablesDirective } from '../../shared/ui/table/table-shell.component';
 
@@ -114,6 +115,7 @@ export class ShellLayout {
   readonly calendar = inject(CalendarService);
   private readonly pendingReceiving = inject(PendingReceivingService);
   private readonly branchCtx = inject(BranchContext);
+  private readonly branding = inject(BrandingService);
   pendingReceivingCount = this.pendingReceiving.count;
   langMenuOpen = signal(false);
   branchMenuOpen = signal(false);
@@ -174,6 +176,12 @@ export class ShellLayout {
       this.loadPendingReceiving();
       this.refreshNotifications();
       this.branchCtx.load();
+      // Branding (title, system color, logo) follows the selected branch; re-applies live on switch.
+      effect(() => {
+        if (this.branchCtx.loaded()) {
+          this.branding.apply(this.branchCtx.effective());
+        }
+      });
     }
   }
 

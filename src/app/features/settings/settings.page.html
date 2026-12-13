@@ -1,0 +1,113 @@
+<div class="flex items-center justify-between">
+  <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">{{ 'settings.title' | translate }}</h2>
+</div>
+
+<!-- Scope picker: global default or one branch. Branch rows fall back to the global one. -->
+<div class="mt-4 flex flex-wrap items-center gap-3">
+  <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">{{ 'settings.scope' | translate }}</label>
+  <select
+    class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-800 px-3 py-2 text-sm text-slate-800 dark:text-slate-200"
+    [value]="scope() ?? ''"
+    (change)="setScope($any($event.target).value)">
+    <option value="">{{ 'settings.globalDefault' | translate }}</option>
+    @for (b of scopeOptions(); track b.code) {
+      <option [value]="b.code">{{ b.name }} ({{ b.code }})</option>
+    }
+  </select>
+  @if (scope()) {
+    <span class="text-xs text-slate-500 dark:text-slate-400">{{ 'settings.inheritHint' | translate }}</span>
+  }
+</div>
+
+@if (loading()) {
+  <div class="mt-6 text-sm text-slate-500 dark:text-slate-400">{{ 'common.loading' | translate }}</div>
+} @else {
+  <form class="mt-4 grid max-w-2xl gap-4" [formGroup]="form" (ngSubmit)="save()">
+
+    <!-- Identity: title + description shown in the header and browser tab. -->
+    <section class="rounded-2xl bg-white dark:bg-slate-800 p-5 ring-1 ring-slate-200 dark:ring-slate-700">
+      <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">{{ 'settings.identity' | translate }}</h3>
+      <div class="mt-3 grid gap-3">
+        <label class="grid gap-1">
+          <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">{{ 'settings.systemTitle' | translate }}</span>
+          <input type="text" formControlName="title" [placeholder]="effective()?.title ?? ''"
+            class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-800 dark:text-slate-200" />
+        </label>
+        <label class="grid gap-1">
+          <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">{{ 'settings.description' | translate }}</span>
+          <input type="text" formControlName="description" [placeholder]="effective()?.description ?? ''"
+            class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-800 dark:text-slate-200" />
+        </label>
+      </div>
+    </section>
+
+    <!-- System color: drives the whole primary palette live. -->
+    <section class="rounded-2xl bg-white dark:bg-slate-800 p-5 ring-1 ring-slate-200 dark:ring-slate-700">
+      <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">{{ 'settings.systemColor' | translate }}</h3>
+      <div class="mt-3 flex flex-wrap items-center gap-3">
+        <input type="color" formControlName="primaryColor"
+          class="h-10 w-16 cursor-pointer rounded-lg border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 p-1" />
+        <input type="text" formControlName="primaryColor" placeholder="#5d4bbf"
+          class="w-28 rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 py-2 text-sm font-mono text-slate-800 dark:text-slate-200" />
+        <span class="text-xs text-slate-500 dark:text-slate-400">{{ 'settings.colorHint' | translate }}</span>
+      </div>
+    </section>
+
+    <!-- Logo: stored as a small data URI; empty inherits the default logo. -->
+    <section class="rounded-2xl bg-white dark:bg-slate-800 p-5 ring-1 ring-slate-200 dark:ring-slate-700">
+      <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">{{ 'settings.logo' | translate }}</h3>
+      <div class="mt-3 flex flex-wrap items-center gap-4">
+        @if (logoData(); as lg) {
+          <img [src]="lg" alt="logo" class="h-16 w-16 rounded-xl object-contain ring-1 ring-slate-200 dark:ring-slate-600 bg-white" />
+        } @else if (effective()?.logoData; as eff) {
+          <img [src]="eff" alt="logo" class="h-16 w-16 rounded-xl object-contain ring-1 ring-slate-200 dark:ring-slate-600 bg-white opacity-60" />
+        } @else {
+          <img src="/NABO.png" alt="logo" class="h-16 w-16 rounded-xl object-contain ring-1 ring-slate-200 dark:ring-slate-600 bg-white opacity-60" />
+        }
+        <div class="grid gap-2">
+          <input type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" (change)="onLogoFile($event)"
+            class="text-sm text-slate-600 dark:text-slate-300 file:mr-3 file:rounded-xl file:border-0 file:bg-pink-500 file:px-3 file:py-2 file:text-sm file:font-semibold file:text-white" />
+          <span class="text-xs text-slate-500 dark:text-slate-400">{{ 'settings.logoHint' | translate }}</span>
+          @if (logoTooBig()) {
+            <span class="text-xs font-semibold text-[#B81104] dark:text-red-400">{{ 'settings.logoTooBig' | translate }}</span>
+          }
+          @if (logoData()) {
+            <button type="button" class="w-fit rounded-xl bg-slate-100 dark:bg-slate-700 px-3 py-1.5 text-xs font-semibold text-slate-800 dark:text-slate-200" (click)="clearLogo()">
+              {{ 'settings.clearLogo' | translate }}
+            </button>
+          }
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts shown on the login page. -->
+    <section class="rounded-2xl bg-white dark:bg-slate-800 p-5 ring-1 ring-slate-200 dark:ring-slate-700">
+      <h3 class="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">{{ 'settings.contacts' | translate }}</h3>
+      <div class="mt-3 grid gap-3 sm:grid-cols-2">
+        <label class="grid gap-1">
+          <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">{{ 'settings.contactEmail' | translate }}</span>
+          <input type="email" formControlName="contactEmail" [placeholder]="effective()?.contactEmail ?? ''"
+            class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-800 dark:text-slate-200" />
+        </label>
+        <label class="grid gap-1">
+          <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">{{ 'settings.contactPhone' | translate }}</span>
+          <input type="text" formControlName="contactPhone" [placeholder]="effective()?.contactPhone ?? ''"
+            class="rounded-xl border border-slate-200 dark:border-slate-600 bg-white dark:bg-slate-900 px-3 py-2 text-sm text-slate-800 dark:text-slate-200" />
+        </label>
+      </div>
+    </section>
+
+    @if (error()) {
+      <div class="text-sm text-[#B81104] dark:text-red-400">{{ error() }}</div>
+    }
+
+    @if (canEdit()) {
+      <div class="flex justify-end">
+        <button type="submit" [disabled]="saving()"
+          class="rounded-xl bg-pink-500 px-5 py-2.5 text-sm font-semibold text-white disabled:cursor-not-allowed disabled:opacity-70">
+          {{ saving() ? ('common.saving' | translate) : ('common.save' | translate) }}
+        </button>
+      </div>
+    }
+  </form>
+}

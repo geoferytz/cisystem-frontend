@@ -1,6 +1,9 @@
 import {
+  BrandingService
+} from "./chunk-KB4COYEN.js";
+import {
   ProductEditDialogComponent
-} from "./chunk-ZUTY6KVM.js";
+} from "./chunk-QW54OYNR.js";
 import {
   PendingReceivingService
 } from "./chunk-EYCA7UZJ.js";
@@ -9,13 +12,13 @@ import {
   CisCellDirective,
   CisDataTableComponent,
   ResponsiveTablesDirective
-} from "./chunk-FHPT33CH.js";
+} from "./chunk-YB6W7VY3.js";
 import {
   CIS_FORM_IMPORTS,
   CisFieldTplDirective,
   CisFormFieldComponent,
   CisFormFieldsComponent
-} from "./chunk-COQ5BJ5B.js";
+} from "./chunk-RFWMBQIT.js";
 import {
   CalendarService,
   calendarDate
@@ -26,7 +29,7 @@ import {
   ReceiptDialogComponent,
   ReturnDialogComponent,
   provideServiceWorker
-} from "./chunk-ZAC6WFR6.js";
+} from "./chunk-DTKIAWL7.js";
 import "./chunk-S5QBJLZ2.js";
 import "./chunk-2ASZAHQT.js";
 import {
@@ -87,11 +90,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-ETABC4SX.js";
+} from "./chunk-QRFEW5QB.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   AuthService,
   BranchContext,
@@ -294,7 +297,7 @@ function LoginPage_Conditional_11_Template(rf, ctx) {
     \u0275\u0275elementEnd();
   }
 }
-function LoginPage_Conditional_92_Template(rf, ctx) {
+function LoginPage_Conditional_94_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "p", 45);
     \u0275\u0275text(1);
@@ -305,7 +308,7 @@ function LoginPage_Conditional_92_Template(rf, ctx) {
     \u0275\u0275textInterpolate(ctx);
   }
 }
-function LoginPage_Conditional_94_Conditional_8_Template(rf, ctx) {
+function LoginPage_Conditional_96_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 71);
     \u0275\u0275text(1);
@@ -318,7 +321,7 @@ function LoginPage_Conditional_94_Conditional_8_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, ctx_r1.form.controls.email.hasError("required") ? "login.emailRequired" : "login.emailInvalid"), " ");
   }
 }
-function LoginPage_Conditional_94_Template(rf, ctx) {
+function LoginPage_Conditional_96_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 47)(1, "div", 68);
     \u0275\u0275namespaceSVG();
@@ -330,7 +333,7 @@ function LoginPage_Conditional_94_Template(rf, ctx) {
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275pipe(7, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(8, LoginPage_Conditional_94_Conditional_8_Template, 3, 3, "div", 71);
+    \u0275\u0275conditionalCreate(8, LoginPage_Conditional_96_Conditional_8_Template, 3, 3, "div", 71);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -342,7 +345,7 @@ function LoginPage_Conditional_94_Template(rf, ctx) {
     \u0275\u0275conditional(ctx_r1.showError("email") ? 8 : -1);
   }
 }
-function LoginPage_Conditional_105_Template(rf, ctx) {
+function LoginPage_Conditional_107_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(0, "svg", 53);
@@ -350,7 +353,7 @@ function LoginPage_Conditional_105_Template(rf, ctx) {
     \u0275\u0275elementEnd();
   }
 }
-function LoginPage_Conditional_106_Template(rf, ctx) {
+function LoginPage_Conditional_108_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(0, "svg", 53);
@@ -358,7 +361,7 @@ function LoginPage_Conditional_106_Template(rf, ctx) {
     \u0275\u0275elementEnd();
   }
 }
-function LoginPage_Conditional_107_Template(rf, ctx) {
+function LoginPage_Conditional_109_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 54);
     \u0275\u0275text(1);
@@ -370,7 +373,7 @@ function LoginPage_Conditional_107_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.passwordRequired"));
   }
 }
-function LoginPage_Conditional_108_Template(rf, ctx) {
+function LoginPage_Conditional_110_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 55);
     \u0275\u0275text(1);
@@ -382,7 +385,7 @@ function LoginPage_Conditional_108_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.capsLock"));
   }
 }
-function LoginPage_Conditional_117_Template(rf, ctx) {
+function LoginPage_Conditional_119_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 58);
     \u0275\u0275text(1);
@@ -394,11 +397,11 @@ function LoginPage_Conditional_117_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.forgotHint"));
   }
 }
-function LoginPage_Conditional_118_Template(rf, ctx) {
+function LoginPage_Conditional_120_Template(rf, ctx) {
   if (rf & 1) {
     const _r3 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "button", 78);
-    \u0275\u0275listener("click", function LoginPage_Conditional_118_Template_button_click_0_listener() {
+    \u0275\u0275listener("click", function LoginPage_Conditional_120_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.useDifferentAccount());
@@ -412,7 +415,7 @@ function LoginPage_Conditional_118_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, "login.differentAccount"), " ");
   }
 }
-function LoginPage_Conditional_119_Template(rf, ctx) {
+function LoginPage_Conditional_121_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 58);
     \u0275\u0275text(1);
@@ -425,7 +428,7 @@ function LoginPage_Conditional_119_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, ctx_r1.lockedEmail() ? "login.sessionLocked" : "login.sessionExpired"), " ");
   }
 }
-function LoginPage_Conditional_120_Template(rf, ctx) {
+function LoginPage_Conditional_122_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 60);
     \u0275\u0275text(1);
@@ -469,6 +472,9 @@ var LoginPage = class _LoginPage {
   // dark/light mode (follows OS unless user toggles)
   destroyRef = inject(DestroyRef);
   // auto-unsubscribes observables when the page is destroyed
+  brandingService = inject(BrandingService);
+  // logo/title/contacts from system settings
+  branding = this.brandingService.current;
   // Template refs (#emailInput / #passwordInput) used to move focus and select text.
   emailInput = viewChild("emailInput", ...ngDevMode ? [{ debugName: "emailInput" }] : []);
   passwordInput = viewChild("passwordInput", ...ngDevMode ? [{ debugName: "passwordInput" }] : []);
@@ -476,6 +482,10 @@ var LoginPage = class _LoginPage {
   currentLang = computed(() => this.translationService.currentLang(), ...ngDevMode ? [{ debugName: "currentLang" }] : []);
   // Dark-mode flag exposed for the theme toggle icon (sun vs moon).
   isDark = this.themeService.isDark;
+  /** tel: link with whitespace stripped for the contact phone. */
+  telHref() {
+    return "tel:" + this.branding().contactPhone.replace(/\s+/g, "");
+  }
   /** Switch between dark and light theme; ThemeService persists the choice in localStorage. */
   toggleTheme() {
     this.themeService.toggleTheme();
@@ -508,6 +518,7 @@ var LoginPage = class _LoginPage {
       if (this.error())
         this.error.set(null);
     });
+    this.brandingService.apply(null);
     afterNextRender(() => this.focusFirstField());
   }
   /** Show a field error once the user has left the field or tried to submit. */
@@ -607,7 +618,7 @@ var LoginPage = class _LoginPage {
     if (rf & 2) {
       \u0275\u0275queryAdvance(2);
     }
-  }, decls: 131, vars: 87, consts: [["passwordInput", ""], ["emailInput", ""], [1, "cis-login-shell"], ["aria-hidden", "true", 1, "cis-bg-shapes"], [1, "cis-shape", "cis-shape-circle"], [1, "cis-shape", "cis-shape-circle-2"], [1, "cis-shape", "cis-shape-blob"], [1, "cis-shape", "cis-shape-blob-2"], [1, "cis-shape", "cis-shape-ring"], [1, "cis-shape", "cis-shape-dot"], [1, "cis-top-actions"], ["type", "button", 1, "cis-theme-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["role", "group", "aria-label", "Language", 1, "cis-lang-toggle"], ["type", "button", 3, "click"], [1, "cis-login-split"], [1, "cis-brand-side"], [1, "cis-brand-inner"], ["src", "/NABO.png", "alt", "NABOO", 1, "cis-brand-logo"], [1, "cis-brand-title"], [1, "cis-brand-desc"], ["role", "list", 1, "cis-modules"], ["role", "listitem", 1, "cis-module"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "aria-hidden", "true"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6"], ["cx", "10", "cy", "21", "r", "1"], ["cx", "18", "cy", "21", "r", "1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], [1, "cis-contact"], [1, "cis-contact-label"], ["href", "mailto:info@naboocosmetics.com", 1, "cis-contact-link"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"], ["href", "tel:+255684455740", 1, "cis-contact-link"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"], ["aria-hidden", "true", 1, "cis-divider"], [1, "cis-form-side"], [1, "cis-form-content"], ["src", "/icona.png", "alt", "NABOO", 1, "cis-form-mobile-logo"], [1, "cis-form-heading"], [1, "cis-locked-email"], ["novalidate", "", 1, "cis-login-form", 3, "ngSubmit", "formGroup"], [1, "cis-field"], [1, "cis-password-field"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "cis-field-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], ["formControlName", "password", "autocomplete", "current-password", 3, "keydown", "keyup", "blur", "type", "placeholder"], ["type", "button", 1, "cis-password-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["id", "login-password-error", 1, "cis-field-error"], ["role", "status", 1, "cis-field-hint"], [1, "cis-form-actions"], ["type", "checkbox", "formControlName", "remember"], ["role", "status", 1, "cis-session-notice"], ["type", "button", 1, "cis-switch-account"], ["role", "alert", 1, "cis-error"], ["type", "submit", 1, "cis-submit", 3, "disabled"], ["aria-hidden", "true", 1, "cis-submit-arrow"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 12h14m-6-6 6 6-6 6"], [1, "cis-form-note"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], [1, "cis-input-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-3.5 7.1"], ["type", "email", "inputmode", "email", "autocapitalize", "none", "spellcheck", "false", "formControlName", "email", "autocomplete", "username", 3, "placeholder"], ["id", "login-email-error", 1, "cis-field-error"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3l18 18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.477 10.48a3 3 0 104.243 4.243"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6.228 6.228C4.407 7.5 3.089 9.487 2.458 12c1.274 4.057 5.064 7 9.542 7 1.505 0 2.94-.332 4.228-.928"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9.88 4.24A9.952 9.952 0 0112 5c4.478 0 8.268 2.943 9.542 7a9.967 9.967 0 01-3.274 4.504"], ["type", "button", 1, "cis-switch-account", 3, "click"]], template: function LoginPage_Template(rf, ctx) {
+  }, decls: 133, vars: 96, consts: [["passwordInput", ""], ["emailInput", ""], [1, "cis-login-shell"], ["aria-hidden", "true", 1, "cis-bg-shapes"], [1, "cis-shape", "cis-shape-circle"], [1, "cis-shape", "cis-shape-circle-2"], [1, "cis-shape", "cis-shape-blob"], [1, "cis-shape", "cis-shape-blob-2"], [1, "cis-shape", "cis-shape-ring"], [1, "cis-shape", "cis-shape-dot"], [1, "cis-top-actions"], ["type", "button", 1, "cis-theme-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["role", "group", "aria-label", "Language", 1, "cis-lang-toggle"], ["type", "button", 3, "click"], [1, "cis-login-split"], [1, "cis-brand-side"], [1, "cis-brand-inner"], [1, "cis-brand-logo", 3, "src", "alt"], [1, "cis-brand-eyebrow"], [1, "cis-brand-title"], [1, "cis-brand-desc"], ["role", "list", 1, "cis-modules"], ["role", "listitem", 1, "cis-module"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "aria-hidden", "true"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6"], ["cx", "10", "cy", "21", "r", "1"], ["cx", "18", "cy", "21", "r", "1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], [1, "cis-contact"], [1, "cis-contact-label"], [1, "cis-contact-link", 3, "href"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"], ["aria-hidden", "true", 1, "cis-divider"], [1, "cis-form-side"], [1, "cis-form-content"], [1, "cis-form-mobile-logo", 3, "src", "alt"], [1, "cis-form-heading"], [1, "cis-locked-email"], ["novalidate", "", 1, "cis-login-form", 3, "ngSubmit", "formGroup"], [1, "cis-field"], [1, "cis-password-field"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "cis-field-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], ["formControlName", "password", "autocomplete", "current-password", 3, "keydown", "keyup", "blur", "type", "placeholder"], ["type", "button", 1, "cis-password-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["id", "login-password-error", 1, "cis-field-error"], ["role", "status", 1, "cis-field-hint"], [1, "cis-form-actions"], ["type", "checkbox", "formControlName", "remember"], ["role", "status", 1, "cis-session-notice"], ["type", "button", 1, "cis-switch-account"], ["role", "alert", 1, "cis-error"], ["type", "submit", 1, "cis-submit", 3, "disabled"], ["aria-hidden", "true", 1, "cis-submit-arrow"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 12h14m-6-6 6 6-6 6"], [1, "cis-form-note"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], [1, "cis-input-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-3.5 7.1"], ["type", "email", "inputmode", "email", "autocapitalize", "none", "spellcheck", "false", "formControlName", "email", "autocomplete", "username", 3, "placeholder"], ["id", "login-email-error", 1, "cis-field-error"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3l18 18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.477 10.48a3 3 0 104.243 4.243"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6.228 6.228C4.407 7.5 3.089 9.487 2.458 12c1.274 4.057 5.064 7 9.542 7 1.505 0 2.94-.332 4.228-.928"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9.88 4.24A9.952 9.952 0 0112 5c4.478 0 8.268 2.943 9.542 7a9.967 9.967 0 01-3.274 4.504"], ["type", "button", 1, "cis-switch-account", 3, "click"]], template: function LoginPage_Template(rf, ctx) {
     if (rf & 1) {
       const _r1 = \u0275\u0275getCurrentView();
       \u0275\u0275elementStart(0, "div", 2)(1, "div", 3);
@@ -637,190 +648,193 @@ var LoginPage = class _LoginPage {
       \u0275\u0275elementEnd()()();
       \u0275\u0275elementStart(17, "div", 15)(18, "section", 16)(19, "div", 17);
       \u0275\u0275element(20, "img", 18);
-      \u0275\u0275elementStart(21, "h2", 19);
-      \u0275\u0275text(22, "Sales & Management System");
+      \u0275\u0275elementStart(21, "p", 19);
+      \u0275\u0275text(22);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(23, "p", 20);
-      \u0275\u0275text(24);
-      \u0275\u0275pipe(25, "translate");
+      \u0275\u0275elementStart(23, "h2", 20);
+      \u0275\u0275text(24, "Sales & Management System");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(26, "div", 21)(27, "span", 22);
+      \u0275\u0275elementStart(25, "p", 21);
+      \u0275\u0275text(26);
+      \u0275\u0275pipe(27, "translate");
+      \u0275\u0275elementEnd();
+      \u0275\u0275elementStart(28, "div", 22)(29, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(28, "svg", 23);
-      \u0275\u0275element(29, "path", 24)(30, "circle", 25)(31, "circle", 26);
+      \u0275\u0275elementStart(30, "svg", 24);
+      \u0275\u0275element(31, "path", 25)(32, "circle", 26)(33, "circle", 27);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(32);
-      \u0275\u0275pipe(33, "translate");
+      \u0275\u0275text(34);
+      \u0275\u0275pipe(35, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(34, "span", 22);
+      \u0275\u0275elementStart(36, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(35, "svg", 23);
-      \u0275\u0275element(36, "path", 27);
+      \u0275\u0275elementStart(37, "svg", 24);
+      \u0275\u0275element(38, "path", 28);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(37);
-      \u0275\u0275pipe(38, "translate");
+      \u0275\u0275text(39);
+      \u0275\u0275pipe(40, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(39, "span", 22);
+      \u0275\u0275elementStart(41, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(40, "svg", 23);
-      \u0275\u0275element(41, "path", 28);
+      \u0275\u0275elementStart(42, "svg", 24);
+      \u0275\u0275element(43, "path", 29);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(42);
-      \u0275\u0275pipe(43, "translate");
+      \u0275\u0275text(44);
+      \u0275\u0275pipe(45, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(44, "span", 22);
+      \u0275\u0275elementStart(46, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(45, "svg", 23);
-      \u0275\u0275element(46, "path", 29);
+      \u0275\u0275elementStart(47, "svg", 24);
+      \u0275\u0275element(48, "path", 30);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(47);
-      \u0275\u0275pipe(48, "translate");
+      \u0275\u0275text(49);
+      \u0275\u0275pipe(50, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(49, "span", 22);
+      \u0275\u0275elementStart(51, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(50, "svg", 23);
-      \u0275\u0275element(51, "path", 30);
+      \u0275\u0275elementStart(52, "svg", 24);
+      \u0275\u0275element(53, "path", 31);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(52);
-      \u0275\u0275pipe(53, "translate");
+      \u0275\u0275text(54);
+      \u0275\u0275pipe(55, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(54, "span", 22);
+      \u0275\u0275elementStart(56, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(55, "svg", 23);
-      \u0275\u0275element(56, "path", 31);
+      \u0275\u0275elementStart(57, "svg", 24);
+      \u0275\u0275element(58, "path", 32);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(57);
-      \u0275\u0275pipe(58, "translate");
+      \u0275\u0275text(59);
+      \u0275\u0275pipe(60, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(59, "span", 22);
+      \u0275\u0275elementStart(61, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(60, "svg", 23);
-      \u0275\u0275element(61, "path", 32);
+      \u0275\u0275elementStart(62, "svg", 24);
+      \u0275\u0275element(63, "path", 33);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(62);
-      \u0275\u0275pipe(63, "translate");
+      \u0275\u0275text(64);
+      \u0275\u0275pipe(65, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(64, "span", 22);
+      \u0275\u0275elementStart(66, "span", 23);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(65, "svg", 23);
-      \u0275\u0275element(66, "path", 33);
+      \u0275\u0275elementStart(67, "svg", 24);
+      \u0275\u0275element(68, "path", 34);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(67);
-      \u0275\u0275pipe(68, "translate");
+      \u0275\u0275text(69);
+      \u0275\u0275pipe(70, "translate");
       \u0275\u0275elementEnd()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(69, "div", 34)(70, "span", 35);
-      \u0275\u0275text(71);
-      \u0275\u0275pipe(72, "translate");
+      \u0275\u0275elementStart(71, "div", 35)(72, "span", 36);
+      \u0275\u0275text(73);
+      \u0275\u0275pipe(74, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(73, "a", 36);
+      \u0275\u0275elementStart(75, "a", 37);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(74, "svg", 12);
-      \u0275\u0275element(75, "path", 37);
+      \u0275\u0275elementStart(76, "svg", 12);
+      \u0275\u0275element(77, "path", 38);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(76, " info@naboo.co.tz ");
+      \u0275\u0275text(78);
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(77, "a", 38);
+      \u0275\u0275elementStart(79, "a", 37);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(78, "svg", 12);
-      \u0275\u0275element(79, "path", 39);
+      \u0275\u0275elementStart(80, "svg", 12);
+      \u0275\u0275element(81, "path", 39);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(80, " +255 684 455 740 ");
+      \u0275\u0275text(82);
       \u0275\u0275elementEnd()()()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275element(81, "div", 40);
-      \u0275\u0275elementStart(82, "section", 41)(83, "div", 42);
-      \u0275\u0275element(84, "img", 43);
-      \u0275\u0275elementStart(85, "div", 44)(86, "h1");
-      \u0275\u0275text(87);
-      \u0275\u0275pipe(88, "translate");
+      \u0275\u0275element(83, "div", 40);
+      \u0275\u0275elementStart(84, "section", 41)(85, "div", 42);
+      \u0275\u0275element(86, "img", 43);
+      \u0275\u0275elementStart(87, "div", 44)(88, "h1");
+      \u0275\u0275text(89);
+      \u0275\u0275pipe(90, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(89, "p");
-      \u0275\u0275text(90);
-      \u0275\u0275pipe(91, "translate");
+      \u0275\u0275elementStart(91, "p");
+      \u0275\u0275text(92);
+      \u0275\u0275pipe(93, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275conditionalCreate(92, LoginPage_Conditional_92_Template, 2, 1, "p", 45);
+      \u0275\u0275conditionalCreate(94, LoginPage_Conditional_94_Template, 2, 1, "p", 45);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(93, "form", 46);
-      \u0275\u0275listener("ngSubmit", function LoginPage_Template_form_ngSubmit_93_listener() {
+      \u0275\u0275elementStart(95, "form", 46);
+      \u0275\u0275listener("ngSubmit", function LoginPage_Template_form_ngSubmit_95_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.onSubmit());
       });
-      \u0275\u0275conditionalCreate(94, LoginPage_Conditional_94_Template, 9, 10, "div", 47);
-      \u0275\u0275elementStart(95, "div", 47)(96, "div", 48);
+      \u0275\u0275conditionalCreate(96, LoginPage_Conditional_96_Template, 9, 10, "div", 47);
+      \u0275\u0275elementStart(97, "div", 47)(98, "div", 48);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(97, "svg", 49);
-      \u0275\u0275element(98, "path", 50);
+      \u0275\u0275elementStart(99, "svg", 49);
+      \u0275\u0275element(100, "path", 50);
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(99, "input", 51, 0);
-      \u0275\u0275pipe(101, "translate");
-      \u0275\u0275pipe(102, "translate");
-      \u0275\u0275listener("keydown", function LoginPage_Template_input_keydown_99_listener($event) {
+      \u0275\u0275elementStart(101, "input", 51, 0);
+      \u0275\u0275pipe(103, "translate");
+      \u0275\u0275pipe(104, "translate");
+      \u0275\u0275listener("keydown", function LoginPage_Template_input_keydown_101_listener($event) {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.checkCapsLock($event));
-      })("keyup", function LoginPage_Template_input_keyup_99_listener($event) {
+      })("keyup", function LoginPage_Template_input_keyup_101_listener($event) {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.checkCapsLock($event));
-      })("blur", function LoginPage_Template_input_blur_99_listener() {
+      })("blur", function LoginPage_Template_input_blur_101_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.capsLock.set(false));
       });
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(103, "button", 52);
-      \u0275\u0275pipe(104, "translate");
-      \u0275\u0275listener("click", function LoginPage_Template_button_click_103_listener() {
+      \u0275\u0275elementStart(105, "button", 52);
+      \u0275\u0275pipe(106, "translate");
+      \u0275\u0275listener("click", function LoginPage_Template_button_click_105_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.togglePasswordVisibility());
       });
-      \u0275\u0275conditionalCreate(105, LoginPage_Conditional_105_Template, 3, 0, ":svg:svg", 53);
-      \u0275\u0275conditionalCreate(106, LoginPage_Conditional_106_Template, 5, 0, ":svg:svg", 53);
+      \u0275\u0275conditionalCreate(107, LoginPage_Conditional_107_Template, 3, 0, ":svg:svg", 53);
+      \u0275\u0275conditionalCreate(108, LoginPage_Conditional_108_Template, 5, 0, ":svg:svg", 53);
       \u0275\u0275elementEnd()();
-      \u0275\u0275conditionalCreate(107, LoginPage_Conditional_107_Template, 3, 3, "div", 54);
-      \u0275\u0275conditionalCreate(108, LoginPage_Conditional_108_Template, 3, 3, "div", 55);
+      \u0275\u0275conditionalCreate(109, LoginPage_Conditional_109_Template, 3, 3, "div", 54);
+      \u0275\u0275conditionalCreate(110, LoginPage_Conditional_110_Template, 3, 3, "div", 55);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(109, "div", 56)(110, "label");
-      \u0275\u0275element(111, "input", 57);
-      \u0275\u0275text(112);
-      \u0275\u0275pipe(113, "translate");
+      \u0275\u0275elementStart(111, "div", 56)(112, "label");
+      \u0275\u0275element(113, "input", 57);
+      \u0275\u0275text(114);
+      \u0275\u0275pipe(115, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(114, "button", 14);
-      \u0275\u0275listener("click", function LoginPage_Template_button_click_114_listener() {
+      \u0275\u0275elementStart(116, "button", 14);
+      \u0275\u0275listener("click", function LoginPage_Template_button_click_116_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.showForgotHint.set(!ctx.showForgotHint()));
       });
-      \u0275\u0275text(115);
-      \u0275\u0275pipe(116, "translate");
+      \u0275\u0275text(117);
+      \u0275\u0275pipe(118, "translate");
       \u0275\u0275elementEnd()();
-      \u0275\u0275conditionalCreate(117, LoginPage_Conditional_117_Template, 3, 3, "div", 58);
-      \u0275\u0275conditionalCreate(118, LoginPage_Conditional_118_Template, 3, 3, "button", 59);
       \u0275\u0275conditionalCreate(119, LoginPage_Conditional_119_Template, 3, 3, "div", 58);
-      \u0275\u0275conditionalCreate(120, LoginPage_Conditional_120_Template, 3, 3, "div", 60);
-      \u0275\u0275elementStart(121, "button", 61);
-      \u0275\u0275text(122);
-      \u0275\u0275pipe(123, "translate");
-      \u0275\u0275pipe(124, "translate");
-      \u0275\u0275elementStart(125, "span", 62);
+      \u0275\u0275conditionalCreate(120, LoginPage_Conditional_120_Template, 3, 3, "button", 59);
+      \u0275\u0275conditionalCreate(121, LoginPage_Conditional_121_Template, 3, 3, "div", 58);
+      \u0275\u0275conditionalCreate(122, LoginPage_Conditional_122_Template, 3, 3, "div", 60);
+      \u0275\u0275elementStart(123, "button", 61);
+      \u0275\u0275text(124);
+      \u0275\u0275pipe(125, "translate");
+      \u0275\u0275pipe(126, "translate");
+      \u0275\u0275elementStart(127, "span", 62);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(126, "svg", 63);
-      \u0275\u0275element(127, "path", 64);
+      \u0275\u0275elementStart(128, "svg", 63);
+      \u0275\u0275element(129, "path", 64);
       \u0275\u0275elementEnd()()()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(128, "p", 65);
-      \u0275\u0275text(129);
-      \u0275\u0275pipe(130, "translate");
+      \u0275\u0275elementStart(130, "p", 65);
+      \u0275\u0275text(131);
+      \u0275\u0275pipe(132, "translate");
       \u0275\u0275elementEnd()()()()();
     }
     if (rf & 2) {
-      let tmp_20_0;
+      let tmp_29_0;
       \u0275\u0275advance(9);
       \u0275\u0275attribute("aria-label", ctx.isDark() ? "Switch to light mode" : "Switch to dark mode");
       \u0275\u0275advance();
@@ -833,70 +847,84 @@ var LoginPage = class _LoginPage {
       \u0275\u0275advance(2);
       \u0275\u0275classProp("active", ctx.currentLang() === "sw");
       \u0275\u0275attribute("aria-pressed", ctx.currentLang() === "sw");
-      \u0275\u0275advance(9);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(25, 47, "login.brandDesc"));
-      \u0275\u0275advance(8);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(33, 49, "nav.counter"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(38, 51, "nav.products"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(43, 53, "nav.inventory"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(48, 55, "nav.sales"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(53, 57, "nav.customers"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(58, 59, "nav.transfers"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(63, 61, "nav.reports"), " ");
-      \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(68, 63, "nav.calendar"), " ");
-      \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(72, 65, "login.contactUs"));
-      \u0275\u0275advance(16);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(88, 67, "login.hi"));
-      \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(91, 69, "login.welcome"));
+      \u0275\u0275property("src", ctx.branding().logoData ?? "/NABO.png", \u0275\u0275sanitizeUrl)("alt", ctx.branding().title);
       \u0275\u0275advance(2);
-      \u0275\u0275conditional((tmp_20_0 = ctx.lockedEmail()) ? 92 : -1, tmp_20_0);
+      \u0275\u0275textInterpolate(ctx.branding().title);
+      \u0275\u0275advance(4);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 56, "login.brandDesc"));
+      \u0275\u0275advance(8);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(35, 58, "nav.counter"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(40, 60, "nav.products"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(45, 62, "nav.inventory"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(50, 64, "nav.sales"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(55, 66, "nav.customers"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(60, 68, "nav.transfers"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(65, 70, "nav.reports"), " ");
+      \u0275\u0275advance(5);
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(70, 72, "nav.calendar"), " ");
+      \u0275\u0275advance(4);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(74, 74, "login.contactUs"));
+      \u0275\u0275advance(2);
+      \u0275\u0275property("href", "mailto:" + ctx.branding().contactEmail, \u0275\u0275sanitizeUrl);
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate1(" ", ctx.branding().contactEmail, " ");
+      \u0275\u0275advance();
+      \u0275\u0275property("href", ctx.telHref(), \u0275\u0275sanitizeUrl);
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate1(" ", ctx.branding().contactPhone, " ");
+      \u0275\u0275advance(4);
+      \u0275\u0275property("src", ctx.branding().logoData ?? "/icona.png", \u0275\u0275sanitizeUrl)("alt", ctx.branding().title);
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(90, 76, "login.hi"));
+      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(93, 78, "login.welcome"));
+      \u0275\u0275advance(2);
+      \u0275\u0275conditional((tmp_29_0 = ctx.lockedEmail()) ? 94 : -1, tmp_29_0);
       \u0275\u0275advance();
       \u0275\u0275property("formGroup", ctx.form);
       \u0275\u0275advance();
-      \u0275\u0275conditional(!ctx.lockedEmail() ? 94 : -1);
+      \u0275\u0275conditional(!ctx.lockedEmail() ? 96 : -1);
       \u0275\u0275advance(5);
-      \u0275\u0275property("placeholder", \u0275\u0275interpolate(\u0275\u0275pipeBind1(101, 71, "common.password")))("type", ctx.showPassword() ? "text" : "password");
-      \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(102, 73, "common.password"))("aria-invalid", ctx.showError("password"))("aria-describedby", ctx.showError("password") ? "login-password-error" : null);
+      \u0275\u0275property("placeholder", \u0275\u0275interpolate(\u0275\u0275pipeBind1(103, 80, "common.password")))("type", ctx.showPassword() ? "text" : "password");
+      \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(104, 82, "common.password"))("aria-invalid", ctx.showError("password"))("aria-describedby", ctx.showError("password") ? "login-password-error" : null);
       \u0275\u0275advance(4);
-      \u0275\u0275attribute("aria-pressed", ctx.showPassword())("aria-label", \u0275\u0275pipeBind1(104, 75, ctx.showPassword() ? "login.hidePassword" : "login.showPassword"));
+      \u0275\u0275attribute("aria-pressed", ctx.showPassword())("aria-label", \u0275\u0275pipeBind1(106, 84, ctx.showPassword() ? "login.hidePassword" : "login.showPassword"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional(!ctx.showPassword() ? 105 : -1);
+      \u0275\u0275conditional(!ctx.showPassword() ? 107 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.showPassword() ? 106 : -1);
+      \u0275\u0275conditional(ctx.showPassword() ? 108 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.showError("password") ? 107 : -1);
+      \u0275\u0275conditional(ctx.showError("password") ? 109 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.capsLock() ? 108 : -1);
+      \u0275\u0275conditional(ctx.capsLock() ? 110 : -1);
       \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(113, 77, "login.remember"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(115, 86, "login.remember"), " ");
       \u0275\u0275advance(2);
       \u0275\u0275attribute("aria-expanded", ctx.showForgotHint());
       \u0275\u0275advance();
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(116, 79, "login.forgot"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(118, 88, "login.forgot"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional(ctx.showForgotHint() ? 117 : -1);
+      \u0275\u0275conditional(ctx.showForgotHint() ? 119 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.lockedEmail() ? 118 : -1);
+      \u0275\u0275conditional(ctx.lockedEmail() ? 120 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.sessionExpired() ? 119 : -1);
+      \u0275\u0275conditional(ctx.sessionExpired() ? 121 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.error() ? 120 : -1);
+      \u0275\u0275conditional(ctx.error() ? 122 : -1);
       \u0275\u0275advance();
       \u0275\u0275property("disabled", ctx.loading());
       \u0275\u0275attribute("aria-busy", ctx.loading());
       \u0275\u0275advance();
-      \u0275\u0275textInterpolate1(" ", ctx.loading() ? \u0275\u0275pipeBind1(123, 81, "login.wait") : \u0275\u0275pipeBind1(124, 83, "login.submit"), " ");
+      \u0275\u0275textInterpolate1(" ", ctx.loading() ? \u0275\u0275pipeBind1(125, 90, "login.wait") : \u0275\u0275pipeBind1(126, 92, "login.submit"), " ");
       \u0275\u0275advance(7);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(130, 85, "login.secure"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(132, 94, "login.secure"));
     }
   }, dependencies: [ReactiveFormsModule, \u0275NgNoValidate, DefaultValueAccessor, CheckboxControlValueAccessor, NgControlStatus, NgControlStatusGroup, FormGroupDirective, FormControlName, TranslatePipe], styles: ['\n\n[_nghost-%COMP%] {\n  display: block;\n}\n.cis-login-shell[_ngcontent-%COMP%] {\n  position: relative;\n  min-height: 100vh;\n  width: 100vw;\n  display: grid;\n  place-items: center;\n  overflow: hidden;\n  padding: 32px;\n  background:\n    linear-gradient(\n      135deg,\n      #332965 0%,\n      #4d3da4 45%,\n      #8476d0 100%);\n}\n.cis-login-shell[_ngcontent-%COMP%]::before {\n  content: "";\n  position: absolute;\n  inset: -15%;\n  background:\n    radial-gradient(\n      45% 45% at 20% 15%,\n      rgba(255, 255, 255, 0.1),\n      transparent 65%);\n  animation: _ngcontent-%COMP%_cis-bgDrift 22s ease-in-out infinite alternate;\n  pointer-events: none;\n}\n@keyframes _ngcontent-%COMP%_cis-bgDrift {\n  0% {\n    transform: translate3d(-2%, -1%, 0) scale(1);\n  }\n  100% {\n    transform: translate3d(2%, 2%, 0) scale(1.06);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-rise {\n  from {\n    opacity: 0;\n    transform: translateY(18px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n.cis-bg-shapes[_ngcontent-%COMP%] {\n  position: absolute;\n  inset: 0;\n  overflow: hidden;\n  pointer-events: none;\n}\n.cis-shape[_ngcontent-%COMP%] {\n  position: absolute;\n  display: block;\n}\n.cis-shape-circle[_ngcontent-%COMP%] {\n  width: 420px;\n  height: 420px;\n  top: -140px;\n  left: -120px;\n  border-radius: 50%;\n  background:\n    radial-gradient(\n      circle at 35% 35%,\n      rgba(201, 127, 96, 0.35),\n      rgba(201, 127, 96, 0.06) 68%);\n  animation: _ngcontent-%COMP%_cis-float 12s ease-in-out infinite;\n}\n.cis-shape-circle-2[_ngcontent-%COMP%] {\n  width: 320px;\n  height: 320px;\n  bottom: -110px;\n  right: -90px;\n  border-radius: 50%;\n  background:\n    radial-gradient(\n      circle at 60% 40%,\n      rgba(245, 218, 191, 0.28),\n      rgba(245, 218, 191, 0.05) 70%);\n  animation: _ngcontent-%COMP%_cis-float 14s ease-in-out infinite reverse;\n}\n.cis-shape-blob[_ngcontent-%COMP%] {\n  width: 260px;\n  height: 260px;\n  top: 12%;\n  right: 8%;\n  border-radius: 42% 58% 62% 38%/46% 42% 58% 54%;\n  background: rgba(255, 255, 255, 0.08);\n  animation: _ngcontent-%COMP%_cis-morph 16s ease-in-out infinite;\n}\n.cis-shape-blob-2[_ngcontent-%COMP%] {\n  width: 200px;\n  height: 200px;\n  bottom: 14%;\n  left: 6%;\n  border-radius: 58% 42% 40% 60%/50% 58% 42% 50%;\n  border: 2px solid rgba(245, 218, 191, 0.28);\n  animation: _ngcontent-%COMP%_cis-morph 18s ease-in-out infinite reverse, _ngcontent-%COMP%_cis-float 11s ease-in-out infinite;\n}\n.cis-shape-ring[_ngcontent-%COMP%] {\n  width: 120px;\n  height: 120px;\n  top: 58%;\n  left: 44%;\n  border-radius: 50%;\n  border: 14px solid rgba(255, 255, 255, 0.07);\n  animation: _ngcontent-%COMP%_cis-spin 24s linear infinite;\n}\n.cis-shape-dot[_ngcontent-%COMP%] {\n  width: 16px;\n  height: 16px;\n  top: 26%;\n  left: 38%;\n  border-radius: 50%;\n  background: rgba(245, 218, 191, 0.55);\n  box-shadow:\n    60px 90px 0 -4px rgba(255, 255, 255, 0.3),\n    140px -60px 0 -6px rgba(245, 218, 191, 0.4),\n    -80px 160px 0 -5px rgba(245, 218, 191, 0.35);\n  animation: _ngcontent-%COMP%_cis-float 9s ease-in-out infinite;\n}\n@keyframes _ngcontent-%COMP%_cis-float {\n  0%, 100% {\n    transform: translate(0, 0);\n  }\n  50% {\n    transform: translate(18px, -24px);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-morph {\n  0%, 100% {\n    border-radius: 42% 58% 62% 38%/46% 42% 58% 54%;\n    transform: rotate(0deg);\n  }\n  50% {\n    border-radius: 58% 42% 40% 60%/54% 58% 42% 46%;\n    transform: rotate(14deg);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-spin {\n  to {\n    transform: rotate(360deg);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-shape[_ngcontent-%COMP%], \n   .cis-login-shell[_ngcontent-%COMP%]::before, \n   .cis-form-content[_ngcontent-%COMP%], \n   .cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%], \n   .cis-module[_ngcontent-%COMP%], \n   .cis-brand-eyebrow[_ngcontent-%COMP%], \n   .cis-brand-title[_ngcontent-%COMP%], \n   .cis-brand-desc[_ngcontent-%COMP%], \n   .cis-brand-logo[_ngcontent-%COMP%] {\n    animation: none !important;\n  }\n}\n.cis-top-actions[_ngcontent-%COMP%] {\n  position: fixed;\n  top: max(20px, env(safe-area-inset-top));\n  right: max(20px, env(safe-area-inset-right));\n  z-index: 10;\n  display: flex;\n  align-items: center;\n  gap: 8px;\n}\n.cis-lang-toggle[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 4px;\n  border: 1px solid rgba(255, 255, 255, 0.25);\n  border-radius: 999px;\n  padding: 4px;\n  background: rgba(26, 5, 8, 0.35);\n  -webkit-backdrop-filter: blur(8px);\n  backdrop-filter: blur(8px);\n}\n.cis-lang-toggle[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  min-width: 44px;\n  min-height: 32px;\n  border: 0;\n  border-radius: 999px;\n  background: transparent;\n  color: rgba(255, 255, 255, 0.72);\n  font-size: 12px;\n  font-weight: 800;\n  letter-spacing: 0.04em;\n}\n.cis-lang-toggle[_ngcontent-%COMP%]   button.active[_ngcontent-%COMP%] {\n  background: #ffffff;\n  color: #4d3da4;\n}\n.cis-theme-toggle[_ngcontent-%COMP%] {\n  display: grid;\n  place-items: center;\n  width: 42px;\n  height: 42px;\n  border: 1px solid rgba(255, 255, 255, 0.25);\n  border-radius: 50%;\n  background: rgba(26, 5, 8, 0.35);\n  -webkit-backdrop-filter: blur(8px);\n  backdrop-filter: blur(8px);\n  color: #ffffff;\n  transition: background 160ms ease, transform 160ms ease;\n}\n.cis-theme-toggle[_ngcontent-%COMP%]:hover {\n  background: rgba(26, 5, 8, 0.55);\n  transform: translateY(-1px);\n}\n.cis-theme-toggle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 19px;\n  height: 19px;\n}\n.cis-login-split[_ngcontent-%COMP%] {\n  position: relative;\n  z-index: 1;\n  display: grid;\n  grid-template-columns: 1fr auto 1fr;\n  align-items: stretch;\n  width: min(1080px, 100%);\n  min-height: 560px;\n}\n.cis-divider[_ngcontent-%COMP%] {\n  width: 1px;\n  margin: 0 8px;\n  background:\n    linear-gradient(\n      180deg,\n      transparent,\n      rgba(255, 255, 255, 0.4) 20%,\n      rgba(255, 255, 255, 0.4) 80%,\n      transparent);\n}\n.cis-form-side[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 48px 56px;\n}\n.cis-form-content[_ngcontent-%COMP%] {\n  width: 100%;\n  max-width: 380px;\n  padding: 34px 32px 26px;\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 22px;\n  background: rgba(255, 255, 255, 0.07);\n  -webkit-backdrop-filter: blur(16px);\n  backdrop-filter: blur(16px);\n  box-shadow: 0 24px 60px rgba(24, 12, 48, 0.28);\n  animation: _ngcontent-%COMP%_cis-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%] {\n  animation: _ngcontent-%COMP%_cis-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(2), \n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(3) {\n  animation-delay: 0.07s;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(4), \n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(5) {\n  animation-delay: 0.14s;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(n+6) {\n  animation-delay: 0.21s;\n}\n.cis-form-heading[_ngcontent-%COMP%] {\n  margin-bottom: 30px;\n}\n.cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n  margin: 0;\n  color: #ffffff;\n  font-size: clamp(36px, 4vw, 50px);\n  font-weight: 900;\n  letter-spacing: -0.04em;\n  line-height: 1.05;\n}\n.cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 10px 0 0;\n  color: rgba(255, 255, 255, 0.78);\n  font-size: 14px;\n  font-weight: 600;\n}\n.cis-login-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 14px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 100%;\n  height: 68px;\n  border: 1px solid rgba(255, 255, 255, 0.28);\n  border-radius: 22px;\n  padding: 0 16px;\n  background: rgba(255, 255, 255, 0.1);\n  color: #ffffff;\n  font-size: 14px;\n  outline: none;\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  transition:\n    border-color 160ms ease,\n    box-shadow 160ms ease,\n    background 160ms ease;\n}\n.cis-input-icon[_ngcontent-%COMP%] {\n  position: relative;\n  display: block;\n}\n.cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n.cis-field-icon[_ngcontent-%COMP%] {\n  position: absolute;\n  left: 15px;\n  top: 50%;\n  width: 17px;\n  height: 17px;\n  transform: translateY(-50%);\n  color: rgba(255, 255, 255, 0.55);\n  pointer-events: none;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.cis-input-icon[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  padding-left: 44px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n  color: rgba(255, 255, 255, 0.6);\n}\n.cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n  border-color: rgba(255, 255, 255, 0.75);\n  background: rgba(255, 255, 255, 0.16);\n  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);\n}\n.cis-field[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[aria-invalid=true][_ngcontent-%COMP%] {\n  border-color: rgba(254, 202, 202, 0.85);\n}\n.cis-field-error[_ngcontent-%COMP%], \n.cis-field-hint[_ngcontent-%COMP%] {\n  padding-left: 4px;\n  font-size: 12px;\n  font-weight: 600;\n}\n.cis-field-error[_ngcontent-%COMP%] {\n  color: #fecaca;\n}\n.cis-field-hint[_ngcontent-%COMP%] {\n  color: #fde68a;\n}\n.cis-locked-email[_ngcontent-%COMP%] {\n  overflow: hidden;\n  color: #ffffff !important;\n  font-weight: 700 !important;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.cis-password-field[_ngcontent-%COMP%] {\n  position: relative;\n}\n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  padding-right: 48px;\n}\n.cis-password-toggle[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 50%;\n  right: 14px;\n  display: grid;\n  place-items: center;\n  width: 26px;\n  height: 26px;\n  border: 0;\n  background: transparent;\n  color: rgba(255, 255, 255, 0.72);\n  transform: translateY(-50%);\n}\n.cis-password-toggle[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.cis-password-toggle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 17px;\n  height: 17px;\n}\n.cis-form-actions[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: rgba(255, 255, 255, 0.78);\n  font-size: 12px;\n}\n.cis-form-actions[_ngcontent-%COMP%]   label[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n}\n.cis-form-actions[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%] {\n  accent-color: #e3dff6;\n}\n.cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  border: 0;\n  background: transparent;\n  color: #e3dff6;\n  font-weight: 700;\n}\n.cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:hover {\n  text-decoration: underline;\n}\n.cis-switch-account[_ngcontent-%COMP%] {\n  border: 0;\n  background: transparent;\n  color: #e3dff6;\n  font-size: 12px;\n  font-weight: 700;\n  text-align: center;\n}\n.cis-switch-account[_ngcontent-%COMP%]:hover {\n  text-decoration: underline;\n}\n.cis-error[_ngcontent-%COMP%] {\n  padding: 10px 14px;\n  border-radius: 12px;\n  background: rgba(254, 202, 202, 0.16);\n  border: 1px solid rgba(254, 202, 202, 0.35);\n  color: #fecaca;\n  font-size: 13px;\n  font-weight: 600;\n}\n.cis-session-notice[_ngcontent-%COMP%] {\n  padding: 10px 14px;\n  border-radius: 12px;\n  background: rgba(254, 243, 199, 0.16);\n  border: 1px solid rgba(254, 243, 199, 0.35);\n  color: #fde68a;\n  font-size: 13px;\n  font-weight: 600;\n}\n.cis-submit[_ngcontent-%COMP%] {\n  position: relative;\n  overflow: hidden;\n  height: 50px;\n  border: 0;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #8476d0 0%,\n      #5d4bbf 100%);\n  color: #ffffff;\n  font-size: 14px;\n  font-weight: 900;\n  box-shadow: 0 15px 30px rgba(26, 5, 8, 0.35);\n  transition:\n    transform 160ms ease,\n    box-shadow 160ms ease,\n    filter 160ms ease;\n}\n.cis-submit[_ngcontent-%COMP%]::after {\n  content: "";\n  position: absolute;\n  top: 0;\n  left: -80%;\n  width: 50%;\n  height: 100%;\n  background:\n    linear-gradient(\n      100deg,\n      transparent,\n      rgba(255, 255, 255, 0.35),\n      transparent);\n  transform: skewX(-20deg);\n  transition: left 0.6s ease;\n}\n.cis-submit[_ngcontent-%COMP%]:hover:not(:disabled) {\n  filter: brightness(1.06);\n  transform: translateY(-2px);\n}\n.cis-submit[_ngcontent-%COMP%]:hover:not(:disabled)::after {\n  left: 130%;\n}\n.cis-submit[_ngcontent-%COMP%]:disabled {\n  cursor: not-allowed;\n  opacity: 0.6;\n}\n.cis-form-note[_ngcontent-%COMP%] {\n  margin-top: 20px;\n  color: rgba(255, 255, 255, 0.62);\n  font-size: 12px;\n  text-align: center;\n}\n.cis-brand-side[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 48px 56px;\n}\n.cis-brand-inner[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 14px;\n  text-align: center;\n}\n.cis-brand-logo[_ngcontent-%COMP%] {\n  display: block;\n  height: 84px;\n  width: auto;\n  max-width: 100%;\n  object-fit: contain;\n  filter: drop-shadow(0 10px 24px rgba(26, 5, 8, 0.4));\n}\n.cis-brand-eyebrow[_ngcontent-%COMP%], \n.cis-brand-title[_ngcontent-%COMP%], \n.cis-brand-desc[_ngcontent-%COMP%] {\n  animation: _ngcontent-%COMP%_cis-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-brand-eyebrow[_ngcontent-%COMP%] {\n  margin: 0;\n  color: rgba(245, 218, 191, 0.85);\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.28em;\n  text-transform: uppercase;\n}\n.cis-brand-title[_ngcontent-%COMP%] {\n  margin: 0;\n  color: #fff;\n  font-size: clamp(18px, 2vw, 24px);\n  font-weight: 800;\n  animation-delay: 0.06s;\n}\n.cis-brand-desc[_ngcontent-%COMP%] {\n  margin: 12px 0 0;\n  color: rgba(255, 255, 255, 0.72);\n  font-size: 13.5px;\n  font-weight: 500;\n  line-height: 1.6;\n  animation-delay: 0.12s;\n}\n.cis-modules[_ngcontent-%COMP%] {\n  margin-top: 26px;\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 9px;\n}\n.cis-module[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  padding: 7px 13px;\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.08);\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  color: rgba(255, 255, 255, 0.88);\n  font-size: 12px;\n  font-weight: 700;\n  animation: _ngcontent-%COMP%_cis-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;\n  transition: all 160ms ease;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(2), \n.cis-module[_ngcontent-%COMP%]:nth-child(3) {\n  animation-delay: 0.15s;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(4), \n.cis-module[_ngcontent-%COMP%]:nth-child(5) {\n  animation-delay: 0.22s;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(n+6) {\n  animation-delay: 0.29s;\n}\n.cis-module[_ngcontent-%COMP%]:hover {\n  background: rgba(255, 255, 255, 0.16);\n  border-color: rgba(255, 255, 255, 0.32);\n  transform: translateY(-2px);\n}\n.cis-module[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 15px;\n  height: 15px;\n  flex-shrink: 0;\n  color: #f5dabf;\n}\n.cis-contact[_ngcontent-%COMP%] {\n  margin-top: 28px;\n  display: grid;\n  gap: 10px;\n  justify-items: center;\n}\n.cis-contact-label[_ngcontent-%COMP%] {\n  color: #e3dff6;\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.16em;\n  text-transform: uppercase;\n}\n.cis-contact-link[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  color: #ffffff;\n  font-size: 13px;\n  font-weight: 600;\n  text-decoration: none;\n  opacity: 0.92;\n}\n.cis-contact-link[_ngcontent-%COMP%]:hover {\n  opacity: 1;\n  text-decoration: underline;\n}\n.cis-contact-link[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 16px;\n  height: 16px;\n  flex-shrink: 0;\n}\n.dark[_nghost-%COMP%]   .cis-login-shell[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-shell[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #17123a 0%,\n      #2a2160 45%,\n      #3d2a7a 100%);\n}\n.dark[_nghost-%COMP%]   .cis-form-content[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-content[_ngcontent-%COMP%] {\n  background: rgba(12, 10, 28, 0.55);\n  border-color: rgba(255, 255, 255, 0.12);\n  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);\n}\n.dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  background: rgba(255, 255, 255, 0.06);\n  border-color: rgba(255, 255, 255, 0.18);\n}\n.dark[_nghost-%COMP%]   .cis-module[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-module[_ngcontent-%COMP%] {\n  background: rgba(255, 255, 255, 0.05);\n  border-color: rgba(255, 255, 255, 0.12);\n}\n.dark[_nghost-%COMP%]   .cis-lang-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-lang-toggle[_ngcontent-%COMP%], \n.dark[_nghost-%COMP%]   .cis-theme-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-theme-toggle[_ngcontent-%COMP%] {\n  background: rgba(0, 0, 0, 0.4);\n}\n@media (max-width: 860px) {\n  .cis-login-shell[_ngcontent-%COMP%] {\n    padding: 18px;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    font-size: 16px;\n  }\n  .cis-login-split[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    min-height: auto;\n    gap: 0;\n  }\n  .cis-divider[_ngcontent-%COMP%] {\n    width: auto;\n    height: 1px;\n    margin: 8px 0;\n    background:\n      linear-gradient(\n        90deg,\n        transparent,\n        rgba(255, 255, 255, 0.4) 20%,\n        rgba(255, 255, 255, 0.4) 80%,\n        transparent);\n  }\n  .cis-form-side[_ngcontent-%COMP%] {\n    padding: 40px 28px 30px;\n    order: 1;\n  }\n  .cis-brand-side[_ngcontent-%COMP%] {\n    padding: 30px 28px 40px;\n    order: 2;\n  }\n  .cis-brand-logo[_ngcontent-%COMP%] {\n    height: 60px;\n  }\n  .cis-form-content[_ngcontent-%COMP%] {\n    padding: 26px 20px 20px;\n    max-width: 100%;\n  }\n}\n.cis-form-mobile-logo[_ngcontent-%COMP%], \n.cis-submit-arrow[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-brand-side[_ngcontent-%COMP%], \n   .cis-divider[_ngcontent-%COMP%], \n   .cis-top-actions[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-login-shell[_ngcontent-%COMP%] {\n    padding: 26px 20px;\n    background:\n      linear-gradient(\n        160deg,\n        #f7faff 0%,\n        #eef4ff 55%,\n        #e9f0fd 100%);\n  }\n  .cis-shape-circle[_ngcontent-%COMP%] {\n    background:\n      radial-gradient(\n        circle at 35% 35%,\n        rgba(93, 75, 191, 0.14),\n        rgba(93, 75, 191, 0.03) 68%);\n  }\n  .cis-shape-circle-2[_ngcontent-%COMP%] {\n    background:\n      radial-gradient(\n        circle at 60% 40%,\n        rgba(132, 118, 208, 0.16),\n        rgba(132, 118, 208, 0.03) 70%);\n  }\n  .cis-shape-blob[_ngcontent-%COMP%] {\n    background: rgba(93, 75, 191, 0.05);\n  }\n  .cis-shape-blob-2[_ngcontent-%COMP%] {\n    border-color: rgba(93, 75, 191, 0.18);\n  }\n  .cis-shape-ring[_ngcontent-%COMP%] {\n    border-color: rgba(93, 75, 191, 0.09);\n  }\n  .cis-shape-dot[_ngcontent-%COMP%] {\n    background: rgba(93, 75, 191, 0.35);\n    box-shadow:\n      60px 90px 0 -4px rgba(93, 75, 191, 0.22),\n      140px -60px 0 -6px rgba(93, 75, 191, 0.28),\n      -80px 160px 0 -5px rgba(93, 75, 191, 0.2);\n  }\n  .cis-login-split[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .cis-form-side[_ngcontent-%COMP%] {\n    padding: 0;\n  }\n  .cis-form-content[_ngcontent-%COMP%] {\n    margin-inline: auto;\n    padding: 0 4px;\n    border: 0;\n    background: transparent;\n    box-shadow: none;\n    -webkit-backdrop-filter: none;\n    backdrop-filter: none;\n    animation: cis-pop 0.6s cubic-bezier(0.22, 1.2, 0.36, 1) both;\n  }\n  @keyframes cis-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.92) translateY(18px);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1) translateY(0);\n    }\n  }\n  .cis-form-mobile-logo[_ngcontent-%COMP%] {\n    display: block;\n    box-sizing: border-box;\n    width: 96px;\n    height: 96px;\n    margin: 0 auto 20px;\n    padding: 20px;\n    border-radius: 30px;\n    background: #ffffff;\n    box-shadow: 0 18px 40px rgba(93, 75, 191, 0.2), 0 2px 8px rgba(15, 23, 42, 0.06);\n  }\n  .cis-form-heading[_ngcontent-%COMP%] {\n    margin-bottom: 26px;\n    text-align: center;\n  }\n  .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    color: #17203a;\n    font-size: 30px;\n  }\n  .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    color: #64748b;\n    font-size: 12.5px;\n    letter-spacing: 0.1em;\n  }\n  .cis-locked-email[_ngcontent-%COMP%] {\n    color: #17203a !important;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    height: 62px;\n    border-color: rgba(255, 255, 255, 0.9);\n    border-radius: 22px;\n    background: #f7faff;\n    color: #17203a;\n    box-shadow:\n      7px 7px 14px rgba(163, 177, 198, 0.4),\n      -7px -7px 14px rgba(255, 255, 255, 0.95),\n      inset 0 1px 0 rgba(255, 255, 255, 0.8);\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n    color: #8ca3c0;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n    border-color: #8fb6ff;\n    background: #f7faff;\n    box-shadow:\n      7px 7px 14px rgba(163, 177, 198, 0.4),\n      -7px -7px 14px rgba(255, 255, 255, 0.95),\n      0 0 0 4px rgba(124, 156, 255, 0.22);\n  }\n  .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n   .cis-field-icon[_ngcontent-%COMP%] {\n    color: #7c93b0;\n  }\n  .cis-password-toggle[_ngcontent-%COMP%] {\n    color: #7d8aa0;\n  }\n  .cis-password-toggle[_ngcontent-%COMP%]:hover {\n    color: #5d4bbf;\n  }\n  .cis-form-actions[_ngcontent-%COMP%] {\n    color: #475569;\n  }\n  .cis-form-actions[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%] {\n    accent-color: #5d4bbf;\n  }\n  .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .cis-switch-account[_ngcontent-%COMP%] {\n    color: #5d4bbf;\n  }\n  .cis-field[_ngcontent-%COMP%] {\n    position: relative;\n    padding-bottom: 18px;\n  }\n  .cis-field-error[_ngcontent-%COMP%] {\n    position: absolute;\n    top: calc(100% - 18px);\n    left: 14px;\n    color: #dc2626;\n  }\n  .cis-field-hint[_ngcontent-%COMP%] {\n    color: #b45309;\n  }\n  .cis-error[_ngcontent-%COMP%] {\n    border-color: #fecaca;\n    background: #fef2f2;\n    color: #dc2626;\n  }\n  .cis-session-notice[_ngcontent-%COMP%] {\n    border-color: #fde68a;\n    background: #fffbeb;\n    color: #b45309;\n  }\n  .cis-login-form[_ngcontent-%COMP%] {\n    gap: 8px;\n  }\n  .cis-submit[_ngcontent-%COMP%] {\n    height: 54px;\n    box-shadow: none;\n  }\n  .cis-submit-arrow[_ngcontent-%COMP%] {\n    position: absolute;\n    top: 50%;\n    right: 7px;\n    display: grid;\n    place-items: center;\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.22);\n    transform: translateY(-50%);\n  }\n  .cis-submit-arrow[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 18px;\n    height: 18px;\n  }\n  .cis-form-note[_ngcontent-%COMP%] {\n    color: #8b98ad;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    color: #ffffff;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.78);\n  }\n  .dark[_nghost-%COMP%]   .cis-locked-email[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-locked-email[_ngcontent-%COMP%] {\n    color: #ffffff !important;\n  }\n  .dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    color: #ffffff;\n    border-color: rgba(255, 255, 255, 0.1);\n    background: rgba(255, 255, 255, 0.05);\n    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.35), -4px -4px 10px rgba(255, 255, 255, 0.04);\n  }\n  .dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n   .dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n    color: rgba(255, 255, 255, 0.6);\n  }\n  .dark[_nghost-%COMP%]   .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-field-icon[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-icon[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.55);\n  }\n  .dark[_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.72);\n  }\n  .dark[_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%]:hover, .dark   [_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%]:hover {\n    color: #ffffff;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.78);\n  }\n  .dark[_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-switch-account[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-switch-account[_ngcontent-%COMP%] {\n    color: #e3dff6;\n  }\n  .dark[_nghost-%COMP%]   .cis-field-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-error[_ngcontent-%COMP%] {\n    color: #fecaca;\n  }\n  .dark[_nghost-%COMP%]   .cis-field-hint[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-hint[_ngcontent-%COMP%] {\n    color: #fde68a;\n  }\n  .dark[_nghost-%COMP%]   .cis-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-error[_ngcontent-%COMP%] {\n    border-color: rgba(254, 202, 202, 0.35);\n    background: rgba(254, 202, 202, 0.16);\n    color: #fecaca;\n  }\n  .dark[_nghost-%COMP%]   .cis-session-notice[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-session-notice[_ngcontent-%COMP%] {\n    border-color: rgba(254, 243, 199, 0.35);\n    background: rgba(254, 243, 199, 0.16);\n    color: #fde68a;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-note[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-note[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.62);\n  }\n  .dark[_nghost-%COMP%]   .cis-form-mobile-logo[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-mobile-logo[_ngcontent-%COMP%] {\n    background: rgba(255, 255, 255, 0.1);\n    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);\n  }\n}\n/*# sourceMappingURL=login.page.css.map */'] });
 };
@@ -950,8 +978,8 @@ var LoginPage = class _LoginPage {
          Module labels reuse nav.* translation keys so they match the sidebar. -->
     <section class="cis-brand-side">
       <div class="cis-brand-inner">
-        <img src="/NABO.png" alt="NABOO" class="cis-brand-logo" />
-        <!-- <p class="cis-brand-eyebrow">NABOO COSMETICS</p> -->
+        <img [src]="branding().logoData ?? '/NABO.png'" [alt]="branding().title" class="cis-brand-logo" />
+        <p class="cis-brand-eyebrow">{{ branding().title }}</p>
         <h2 class="cis-brand-title">Sales &amp; Management System</h2>
         <p class="cis-brand-desc">{{ 'login.brandDesc' | translate }}</p>
 
@@ -995,17 +1023,17 @@ var LoginPage = class _LoginPage {
         <!-- Contact block: email + phone. Update href/text here if details change. -->
         <div class="cis-contact">
           <span class="cis-contact-label">{{ 'login.contactUs' | translate }}</span>
-          <a class="cis-contact-link" href="mailto:info@naboocosmetics.com">
+          <a class="cis-contact-link" [href]="'mailto:' + branding().contactEmail">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
-            info@naboo.co.tz
+            {{ branding().contactEmail }}
           </a>
-          <a class="cis-contact-link" href="tel:+255684455740">
+          <a class="cis-contact-link" [href]="telHref()">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
             </svg>
-            +255 684 455 740
+            {{ branding().contactPhone }}
           </a>
         </div>
 
@@ -1020,7 +1048,7 @@ var LoginPage = class _LoginPage {
       <div class="cis-form-content">
         <!-- Mobile-only compact logo (<=767px): hidden on tablet/desktop by CSS.
              Shown because the brand panel is hidden on phones. -->
-        <img src="/icona.png" alt="NABOO" class="cis-form-mobile-logo" />
+        <img [src]="branding().logoData ?? '/icona.png'" [alt]="branding().title" class="cis-form-mobile-logo" />
         <!-- Heading: greeting + welcome subtitle. lockedEmail() shows the account
              email when the user was redirected here by an expired/revoked session. -->
         <div class="cis-form-heading">
@@ -1164,7 +1192,7 @@ var LoginPage = class _LoginPage {
   }], () => [{ type: GraphqlService }, { type: AuthService }, { type: Router }, { type: ActivatedRoute }], { emailInput: [{ type: ViewChild, args: ["emailInput", { isSignal: true }] }], passwordInput: [{ type: ViewChild, args: ["passwordInput", { isSignal: true }] }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(LoginPage, { className: "LoginPage", filePath: "app/features/login/login.page.ts", lineNumber: 32 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(LoginPage, { className: "LoginPage", filePath: "app/features/login/login.page.ts", lineNumber: 33 });
 })();
 
 // src/app/core/auth/session.service.ts
@@ -1767,6 +1795,8 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
   themeService = inject(ThemeService);
   translationService = inject(TranslationService);
   branchCtx = inject(BranchContext);
+  brandingService = inject(BrandingService);
+  branding = this.brandingService.current;
   calendar = inject(CalendarService);
   day = calendarDate;
   user = null;
@@ -1854,20 +1884,20 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
   static \u0275fac = function ShellHeaderComponent_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _ShellHeaderComponent)();
   };
-  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _ShellHeaderComponent, selectors: [["app-shell-header"]], inputs: { user: "user", isAuthed: "isAuthed", showSidebarToggle: "showSidebarToggle", sidebarOpen: "sidebarOpen", notificationsCount: "notificationsCount", canViewAlerts: "canViewAlerts", notificationsOpen: "notificationsOpen", userMenuOpen: "userMenuOpen", langMenuOpen: "langMenuOpen", branchMenuOpen: "branchMenuOpen" }, outputs: { toggleNotifications: "toggleNotifications", toggleUserMenu: "toggleUserMenu", closeMenus: "closeMenus", changePassword: "changePassword", resetUserPassword: "resetUserPassword", logout: "logout", toggleSidebar: "toggleSidebar", toggleLangMenu: "toggleLangMenu", toggleBranchMenu: "toggleBranchMenu" }, decls: 33, vars: 17, consts: [[1, "relative", "z-40", "mb-4", "flex", "flex-wrap", "items-center", "gap-1", "rounded-md", "bg-white", "dark:bg-slate-800", "px-2", "py-3", "sm:gap-3", "sm:px-4", "shadow-sm", "ring-1", "ring-slate-200", "dark:ring-slate-700", "max-md:mt-2", "max-md:rounded-2xl", "max-md:bg-white/85", "max-md:px-2.5", "max-md:py-2", "max-md:shadow-[0_10px_28px_rgba(93,75,191,0.18)]", "max-md:ring-0", "max-md:backdrop-blur-md", "max-md:dark:bg-slate-800/85"], ["type", "button", "aria-label", "Toggle navigation", "aria-controls", "main-sidebar", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", "max-md:bg-primary-50", "max-md:text-primary-600", "max-md:dark:bg-primary-900/50", "max-md:dark:text-primary-100"], ["routerLink", "/home", "aria-label", "Home", 1, "flex", "items-center", "gap-2", "md:items-baseline"], ["src", "/icona.png", "alt", "NABOO", 1, "ml-1", "h-8", "w-auto", "md:hidden"], [1, "hidden", "md:inline", "text-sm", "font-bold", "text-primary-800", "dark:text-primary-200"], [1, "hidden", "md:inline", "text-xs", "font-light", "text-slate-400", "dark:text-slate-500"], [1, "hidden", "md:inline", "text-xs", "italic", "font-semibold", "text-slate-500", "dark:text-slate-400"], [1, "ml-auto", "flex", "items-center", "justify-end", "gap-1", "sm:gap-3"], [1, "relative", 3, "click"], ["type", "button", "aria-label", "Toggle theme", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-5", "w-5"], [1, "relative", "hidden", "md:block", 3, "click"], ["type", "button", "aria-label", "Toggle fullscreen", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["type", "button", 1, "inline-flex", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], [1, "absolute", "right-0", "z-50", "mt-2", "w-32", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "relative"], [1, "flex", "items-center"], ["type", "button", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "aria-label"], [1, "flex", "h-9", "w-9", "items-center", "justify-center", "rounded-xl", "bg-pink-500", "text-sm", "font-bold", "text-white"], [1, "absolute", "right-0", "z-50", "mt-2", "w-64", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], ["type", "button", "aria-label", "Toggle navigation", "aria-controls", "main-sidebar", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", "max-md:bg-primary-50", "max-md:text-primary-600", "max-md:dark:bg-primary-900/50", "max-md:dark:text-primary-100", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18L18 6M6 6l12 12"], ["type", "button", 1, "flex", "w-full", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "bg-slate-100", "dark:bg-slate-700"], ["type", "button", 1, "flex", "w-full", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 13l4 4L19 7"], ["type", "button", "aria-label", "Notifications", 1, "relative", "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0a3 3 0 11-6 0m6 0H9"], [1, "absolute", "-right-1", "-top-1", "inline-flex", "min-w-[18px]", "items-center", "justify-center", "rounded-full", "bg-[#B81104]", "px-1.5", "py-0.5", "text-[10px]", "font-bold", "leading-none", "text-white"], [1, "absolute", "right-0", "z-50", "mt-2", "w-80", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-3", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-2", "max-h-52", "overflow-auto"], [1, "mt-1", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "mt-3", "rounded-xl", "bg-slate-50", "dark:bg-slate-700", "p-3", "text-sm", "text-slate-700", "dark:text-slate-200"], [1, "font-semibold"], ["routerLink", "/expiry-alerts", 1, "mt-3", "block", "rounded-xl", "bg-pink-500", "px-3", "py-2", "text-center", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600"], ["routerLink", "/calendar", 1, "block", "rounded-lg", "px-3", "py-2", "text-sm", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "queryParams"], ["routerLink", "/calendar", 1, "block", "rounded-lg", "px-3", "py-2", "text-sm", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "queryParams"], ["routerLink", "/expiry-alerts", 1, "mt-3", "block", "rounded-xl", "bg-pink-500", "px-3", "py-2", "text-center", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click"], ["type", "button", 1, "inline-flex", "items-center", "gap-1", "rounded-xl", "px-2.5", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "aria-label", "title"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 21h18M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16M9 21v-6h6v6"], [1, "absolute", "right-0", "z-50", "mt-2", "w-56", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "flex", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "bg-slate-100", "dark:bg-slate-700"], [1, "ml-1", "rounded-md", "bg-amber-100", "px-1.5", "py-0.5", "text-[9px]", "font-bold", "uppercase", "tracking-wide", "text-amber-700", "dark:bg-amber-900/40", "dark:text-amber-300"], [1, "px-3", "py-2"], [1, "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "my-1", "h-px", "bg-slate-100", "dark:bg-slate-700"], ["type", "button", 1, "flex", "w-full", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-slate-500", "dark:text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 11c1.657 0 3-1.343 3-3S13.657 5 12 5 9 6.343 9 8s1.343 3 3 3z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 19v-1a6 6 0 0112 0v1"], ["type", "button", 1, "flex", "w-full", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10 16l4-4-4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M14 12H3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M21 19V5a2 2 0 00-2-2h-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 14h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"]], template: function ShellHeaderComponent_Template(rf, ctx) {
+  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _ShellHeaderComponent, selectors: [["app-shell-header"]], inputs: { user: "user", isAuthed: "isAuthed", showSidebarToggle: "showSidebarToggle", sidebarOpen: "sidebarOpen", notificationsCount: "notificationsCount", canViewAlerts: "canViewAlerts", notificationsOpen: "notificationsOpen", userMenuOpen: "userMenuOpen", langMenuOpen: "langMenuOpen", branchMenuOpen: "branchMenuOpen" }, outputs: { toggleNotifications: "toggleNotifications", toggleUserMenu: "toggleUserMenu", closeMenus: "closeMenus", changePassword: "changePassword", resetUserPassword: "resetUserPassword", logout: "logout", toggleSidebar: "toggleSidebar", toggleLangMenu: "toggleLangMenu", toggleBranchMenu: "toggleBranchMenu" }, decls: 33, vars: 21, consts: [[1, "relative", "z-40", "mb-4", "flex", "flex-wrap", "items-center", "gap-1", "rounded-md", "bg-white", "dark:bg-slate-800", "px-2", "py-3", "sm:gap-3", "sm:px-4", "shadow-sm", "ring-1", "ring-slate-200", "dark:ring-slate-700", "max-md:mt-2", "max-md:rounded-2xl", "max-md:bg-white/85", "max-md:px-2.5", "max-md:py-2", "max-md:shadow-[0_10px_28px_rgba(93,75,191,0.18)]", "max-md:ring-0", "max-md:backdrop-blur-md", "max-md:dark:bg-slate-800/85"], ["type", "button", "aria-label", "Toggle navigation", "aria-controls", "main-sidebar", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", "max-md:bg-primary-50", "max-md:text-primary-600", "max-md:dark:bg-primary-900/50", "max-md:dark:text-primary-100"], ["routerLink", "/home", "aria-label", "Home", 1, "flex", "items-center", "gap-2", "md:items-baseline"], [1, "ml-1", "h-8", "w-auto", "md:hidden", 3, "src", "alt"], [1, "hidden", "md:inline", "text-sm", "font-bold", "text-primary-800", "dark:text-primary-200"], [1, "hidden", "md:inline", "text-xs", "font-light", "text-slate-400", "dark:text-slate-500"], [1, "hidden", "md:inline", "text-xs", "italic", "font-semibold", "text-slate-500", "dark:text-slate-400"], [1, "ml-auto", "flex", "items-center", "justify-end", "gap-1", "sm:gap-3"], [1, "relative", 3, "click"], ["type", "button", "aria-label", "Toggle theme", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-5", "w-5"], [1, "relative", "hidden", "md:block", 3, "click"], ["type", "button", "aria-label", "Toggle fullscreen", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["type", "button", 1, "inline-flex", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], [1, "absolute", "right-0", "z-50", "mt-2", "w-32", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "relative"], [1, "flex", "items-center"], ["type", "button", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "aria-label"], [1, "flex", "h-9", "w-9", "items-center", "justify-center", "rounded-xl", "bg-pink-500", "text-sm", "font-bold", "text-white"], [1, "absolute", "right-0", "z-50", "mt-2", "w-64", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], ["type", "button", "aria-label", "Toggle navigation", "aria-controls", "main-sidebar", 1, "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", "max-md:bg-primary-50", "max-md:text-primary-600", "max-md:dark:bg-primary-900/50", "max-md:dark:text-primary-100", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18L18 6M6 6l12 12"], ["type", "button", 1, "flex", "w-full", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "bg-slate-100", "dark:bg-slate-700"], ["type", "button", 1, "flex", "w-full", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 13l4 4L19 7"], ["type", "button", "aria-label", "Notifications", 1, "relative", "inline-flex", "h-10", "w-10", "items-center", "justify-center", "rounded-xl", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0a3 3 0 11-6 0m6 0H9"], [1, "absolute", "-right-1", "-top-1", "inline-flex", "min-w-[18px]", "items-center", "justify-center", "rounded-full", "bg-[#B81104]", "px-1.5", "py-0.5", "text-[10px]", "font-bold", "leading-none", "text-white"], [1, "absolute", "right-0", "z-50", "mt-2", "w-80", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-3", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-2", "max-h-52", "overflow-auto"], [1, "mt-1", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "mt-3", "rounded-xl", "bg-slate-50", "dark:bg-slate-700", "p-3", "text-sm", "text-slate-700", "dark:text-slate-200"], [1, "font-semibold"], ["routerLink", "/expiry-alerts", 1, "mt-3", "block", "rounded-xl", "bg-pink-500", "px-3", "py-2", "text-center", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600"], ["routerLink", "/calendar", 1, "block", "rounded-lg", "px-3", "py-2", "text-sm", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "queryParams"], ["routerLink", "/calendar", 1, "block", "rounded-lg", "px-3", "py-2", "text-sm", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "queryParams"], ["routerLink", "/expiry-alerts", 1, "mt-3", "block", "rounded-xl", "bg-pink-500", "px-3", "py-2", "text-center", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click"], ["type", "button", 1, "inline-flex", "items-center", "gap-1", "rounded-xl", "px-2.5", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-100", "dark:hover:bg-slate-700", 3, "click", "aria-label", "title"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 21h18M5 21V5a2 2 0 012-2h10a2 2 0 012 2v16M9 21v-6h6v6"], [1, "absolute", "right-0", "z-50", "mt-2", "w-56", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-2", "shadow-lg", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "flex", "items-center", "justify-between", "rounded-xl", "px-3", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "bg-slate-100", "dark:bg-slate-700"], [1, "ml-1", "rounded-md", "bg-amber-100", "px-1.5", "py-0.5", "text-[9px]", "font-bold", "uppercase", "tracking-wide", "text-amber-700", "dark:bg-amber-900/40", "dark:text-amber-300"], [1, "px-3", "py-2"], [1, "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "my-1", "h-px", "bg-slate-100", "dark:bg-slate-700"], ["type", "button", 1, "flex", "w-full", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-slate-500", "dark:text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 11c1.657 0 3-1.343 3-3S13.657 5 12 5 9 6.343 9 8s1.343 3 3 3z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 19v-1a6 6 0 0112 0v1"], ["type", "button", 1, "flex", "w-full", "items-center", "gap-2", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10 16l4-4-4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M14 12H3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M21 19V5a2 2 0 00-2-2h-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 14h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"]], template: function ShellHeaderComponent_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "header", 0);
       \u0275\u0275conditionalCreate(1, ShellHeaderComponent_Conditional_1_Template, 3, 1, "button", 1);
       \u0275\u0275elementStart(2, "a", 2);
       \u0275\u0275element(3, "img", 3);
       \u0275\u0275elementStart(4, "span", 4);
-      \u0275\u0275text(5, "Gyla Cosmetics");
+      \u0275\u0275text(5);
       \u0275\u0275elementEnd();
       \u0275\u0275elementStart(6, "span", 5);
       \u0275\u0275text(7, "|");
       \u0275\u0275elementEnd();
       \u0275\u0275elementStart(8, "span", 6);
-      \u0275\u0275text(9, "Your Beauty, Our Duty");
+      \u0275\u0275text(9);
       \u0275\u0275elementEnd()();
       \u0275\u0275elementStart(10, "div", 7)(11, "div", 8);
       \u0275\u0275listener("click", function ShellHeaderComponent_Template_div_click_11_listener($event) {
@@ -1925,7 +1955,13 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
     if (rf & 2) {
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.showSidebarToggle ? 1 : -1);
-      \u0275\u0275advance(12);
+      \u0275\u0275advance(2);
+      \u0275\u0275property("src", ctx.branding().logoData ?? "/icona.png", \u0275\u0275sanitizeUrl)("alt", ctx.branding().title);
+      \u0275\u0275advance(2);
+      \u0275\u0275textInterpolate(ctx.branding().title);
+      \u0275\u0275advance(4);
+      \u0275\u0275textInterpolate(ctx.branding().description);
+      \u0275\u0275advance(4);
       \u0275\u0275conditional(!ctx.isDark() ? 13 : -1);
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.isDark() ? 14 : -1);
@@ -1934,7 +1970,7 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.isFullscreen() ? 18 : -1);
       \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(23, 13, ctx.currentLang()));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(23, 17, ctx.currentLang()));
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.langMenuOpen ? 24 : -1);
       \u0275\u0275advance();
@@ -1942,7 +1978,7 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.isAuthed && ctx.branchCtx.loaded() && (ctx.branchCtx.options().length || ctx.branchCtx.locked()) ? 26 : -1);
       \u0275\u0275advance(2);
-      \u0275\u0275ariaProperty("aria-label", \u0275\u0275interpolate((ctx.user == null ? null : ctx.user.name) || \u0275\u0275pipeBind1(29, 15, "header.user")));
+      \u0275\u0275ariaProperty("aria-label", \u0275\u0275interpolate((ctx.user == null ? null : ctx.user.name) || \u0275\u0275pipeBind1(29, 19, "header.user")));
       \u0275\u0275advance(3);
       \u0275\u0275textInterpolate1(" ", (ctx.user == null ? null : ctx.user.name == null ? null : ctx.user.name.slice(0, 1)) || "U", " ");
       \u0275\u0275advance();
@@ -1971,10 +2007,10 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
   }
 
   <a routerLink="/home" class="flex items-center gap-2 md:items-baseline" aria-label="Home">
-    <img src="/icona.png" alt="NABOO" class="ml-1 h-8 w-auto md:hidden" />
-    <span class="hidden md:inline text-sm font-bold text-primary-800 dark:text-primary-200">Gyla Cosmetics</span>
+    <img [src]="branding().logoData ?? '/icona.png'" [alt]="branding().title" class="ml-1 h-8 w-auto md:hidden" />
+    <span class="hidden md:inline text-sm font-bold text-primary-800 dark:text-primary-200">{{ branding().title }}</span>
     <span class="hidden md:inline text-xs font-light text-slate-400 dark:text-slate-500">|</span>
-    <span class="hidden md:inline text-xs italic font-semibold text-slate-500 dark:text-slate-400">Your Beauty, Our Duty</span>
+    <span class="hidden md:inline text-xs italic font-semibold text-slate-500 dark:text-slate-400">{{ branding().description }}</span>
   </a>
 
   <div class="ml-auto flex items-center justify-end gap-1 sm:gap-3">
@@ -2290,7 +2326,7 @@ var ShellHeaderComponent = class _ShellHeaderComponent {
   }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ShellHeaderComponent, { className: "ShellHeaderComponent", filePath: "app/features/shell/shell-header.component.ts", lineNumber: 23 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ShellHeaderComponent, { className: "ShellHeaderComponent", filePath: "app/features/shell/shell-header.component.ts", lineNumber: 24 });
 })();
 
 // src/app/shared/ui/toasts/toasts.component.ts
@@ -2422,8 +2458,8 @@ function ShellLayout_Conditional_3_Conditional_19_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "a", 36)(1, "span", 33);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(2, "svg", 63);
-    \u0275\u0275element(3, "path", 64);
+    \u0275\u0275elementStart(2, "svg", 64);
+    \u0275\u0275element(3, "path", 65);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -2439,7 +2475,7 @@ function ShellLayout_Conditional_3_Conditional_19_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_31_Template(rf, ctx) {
   if (rf & 1) {
     const _r4 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 65);
+    \u0275\u0275elementStart(0, "div", 66);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_31_Template_div_click_0_listener() {
       \u0275\u0275restoreView(_r4);
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -2450,7 +2486,7 @@ function ShellLayout_Conditional_3_Conditional_31_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_3_Conditional_32_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 70);
+    \u0275\u0275elementStart(0, "a", 71);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -2463,14 +2499,14 @@ function ShellLayout_Conditional_3_Conditional_32_Conditional_6_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_32_Conditional_7_Template(rf, ctx) {
   if (rf & 1) {
     const _r6 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 75);
+    \u0275\u0275elementStart(0, "a", 76);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_32_Conditional_7_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r6);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleProducts());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 76);
+    \u0275\u0275elementStart(1, "svg", 77);
     \u0275\u0275element(2, "path", 40)(3, "path", 41);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
@@ -2488,15 +2524,15 @@ function ShellLayout_Conditional_3_Conditional_32_Conditional_7_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_32_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
     const _r7 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 77);
+    \u0275\u0275elementStart(0, "a", 78);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_32_Conditional_8_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r7);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleProducts());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 78);
-    \u0275\u0275element(2, "path", 79);
+    \u0275\u0275elementStart(1, "svg", 79);
+    \u0275\u0275element(2, "path", 80);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
@@ -2513,15 +2549,15 @@ function ShellLayout_Conditional_3_Conditional_32_Conditional_8_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_32_Conditional_9_Template(rf, ctx) {
   if (rf & 1) {
     const _r8 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 80);
+    \u0275\u0275elementStart(0, "a", 81);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_32_Conditional_9_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r8);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleProducts());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 81);
-    \u0275\u0275element(2, "path", 82);
+    \u0275\u0275elementStart(1, "svg", 82);
+    \u0275\u0275element(2, "path", 83);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
@@ -2538,15 +2574,15 @@ function ShellLayout_Conditional_3_Conditional_32_Conditional_9_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_32_Conditional_10_Template(rf, ctx) {
   if (rf & 1) {
     const _r9 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 83);
+    \u0275\u0275elementStart(0, "a", 84);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_32_Conditional_10_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r9);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleProducts());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 84);
-    \u0275\u0275element(2, "path", 85)(3, "path", 86);
+    \u0275\u0275elementStart(1, "svg", 85);
+    \u0275\u0275element(2, "path", 86)(3, "path", 87);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -2563,21 +2599,21 @@ function ShellLayout_Conditional_3_Conditional_32_Conditional_10_Template(rf, ct
 function ShellLayout_Conditional_3_Conditional_32_Template(rf, ctx) {
   if (rf & 1) {
     const _r5 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 66);
+    \u0275\u0275elementStart(0, "div", 67);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_32_Template_div_click_0_listener($event) {
       \u0275\u0275restoreView(_r5);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(1, "div", 67)(2, "div", 68);
+    \u0275\u0275elementStart(1, "div", 68)(2, "div", 69);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(5, "div", 69);
-    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_32_Conditional_6_Template, 3, 3, "a", 70);
-    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_32_Conditional_7_Template, 7, 5, "a", 71);
-    \u0275\u0275conditionalCreate(8, ShellLayout_Conditional_3_Conditional_32_Conditional_8_Template, 6, 5, "a", 72);
-    \u0275\u0275conditionalCreate(9, ShellLayout_Conditional_3_Conditional_32_Conditional_9_Template, 6, 5, "a", 73);
-    \u0275\u0275conditionalCreate(10, ShellLayout_Conditional_3_Conditional_32_Conditional_10_Template, 7, 5, "a", 74);
+    \u0275\u0275elementStart(5, "div", 70);
+    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_32_Conditional_6_Template, 3, 3, "a", 71);
+    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_32_Conditional_7_Template, 7, 5, "a", 72);
+    \u0275\u0275conditionalCreate(8, ShellLayout_Conditional_3_Conditional_32_Conditional_8_Template, 6, 5, "a", 73);
+    \u0275\u0275conditionalCreate(9, ShellLayout_Conditional_3_Conditional_32_Conditional_9_Template, 6, 5, "a", 74);
+    \u0275\u0275conditionalCreate(10, ShellLayout_Conditional_3_Conditional_32_Conditional_10_Template, 7, 5, "a", 75);
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -2598,7 +2634,7 @@ function ShellLayout_Conditional_3_Conditional_32_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_3_Conditional_33_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 90);
+    \u0275\u0275elementStart(0, "span", 91);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -2613,9 +2649,9 @@ function ShellLayout_Conditional_3_Conditional_33_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 46)(1, "span", 39);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 87)(4, "path", 88)(5, "path", 89);
+    \u0275\u0275element(3, "path", 88)(4, "path", 89)(5, "path", 90);
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_33_Conditional_6_Template, 2, 1, "span", 90);
+    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_33_Conditional_6_Template, 2, 1, "span", 91);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(7, "span");
@@ -2637,7 +2673,7 @@ function ShellLayout_Conditional_3_Conditional_34_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 47)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 91)(4, "path", 92);
+    \u0275\u0275element(3, "path", 92)(4, "path", 93);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(5, "span");
@@ -2656,7 +2692,7 @@ function ShellLayout_Conditional_3_Conditional_35_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 48)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 93);
+    \u0275\u0275element(3, "path", 94);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -2675,7 +2711,7 @@ function ShellLayout_Conditional_3_Conditional_36_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 49)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 94)(4, "path", 95);
+    \u0275\u0275element(3, "path", 95)(4, "path", 96);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(5, "span");
@@ -2692,7 +2728,7 @@ function ShellLayout_Conditional_3_Conditional_36_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_49_Template(rf, ctx) {
   if (rf & 1) {
     const _r10 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 65);
+    \u0275\u0275elementStart(0, "div", 66);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_49_Template_div_click_0_listener() {
       \u0275\u0275restoreView(_r10);
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -2704,14 +2740,14 @@ function ShellLayout_Conditional_3_Conditional_49_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_50_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
     const _r12 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 98);
+    \u0275\u0275elementStart(0, "a", 99);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_50_Conditional_6_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r12);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleSales());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 78);
+    \u0275\u0275elementStart(1, "svg", 79);
     \u0275\u0275element(2, "path", 51)(3, "path", 52)(4, "path", 53);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
@@ -2729,15 +2765,15 @@ function ShellLayout_Conditional_3_Conditional_50_Conditional_6_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_50_Conditional_7_Template(rf, ctx) {
   if (rf & 1) {
     const _r13 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 99);
+    \u0275\u0275elementStart(0, "a", 100);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_50_Conditional_7_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r13);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleSales());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 76);
-    \u0275\u0275element(2, "path", 100)(3, "path", 101);
+    \u0275\u0275elementStart(1, "svg", 77);
+    \u0275\u0275element(2, "path", 101)(3, "path", 102);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -2754,18 +2790,18 @@ function ShellLayout_Conditional_3_Conditional_50_Conditional_7_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_50_Template(rf, ctx) {
   if (rf & 1) {
     const _r11 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 66);
+    \u0275\u0275elementStart(0, "div", 67);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_50_Template_div_click_0_listener($event) {
       \u0275\u0275restoreView(_r11);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(1, "div", 67)(2, "div", 68);
+    \u0275\u0275elementStart(1, "div", 68)(2, "div", 69);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(5, "div", 69);
-    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_50_Conditional_6_Template, 8, 5, "a", 96);
-    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_50_Conditional_7_Template, 7, 5, "a", 97);
+    \u0275\u0275elementStart(5, "div", 70);
+    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_50_Conditional_6_Template, 8, 5, "a", 97);
+    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_50_Conditional_7_Template, 7, 5, "a", 98);
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -2781,7 +2817,7 @@ function ShellLayout_Conditional_3_Conditional_50_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_62_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
     const _r15 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 105);
+    \u0275\u0275elementStart(0, "a", 106);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_62_Conditional_2_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r15);
       const ctx_r1 = \u0275\u0275nextContext(3);
@@ -2799,16 +2835,16 @@ function ShellLayout_Conditional_3_Conditional_62_Conditional_2_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_62_Template(rf, ctx) {
   if (rf & 1) {
     const _r14 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 65);
+    \u0275\u0275elementStart(0, "div", 66);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_62_Template_div_click_0_listener() {
       \u0275\u0275restoreView(_r14);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.customersExpanded.set(false));
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(1, "div", 102);
-    \u0275\u0275conditionalCreate(2, ShellLayout_Conditional_3_Conditional_62_Conditional_2_Template, 3, 3, "a", 103);
-    \u0275\u0275elementStart(3, "a", 104);
+    \u0275\u0275elementStart(1, "div", 103);
+    \u0275\u0275conditionalCreate(2, ShellLayout_Conditional_3_Conditional_62_Conditional_2_Template, 3, 3, "a", 104);
+    \u0275\u0275elementStart(3, "a", 105);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_62_Template_a_click_3_listener() {
       \u0275\u0275restoreView(_r14);
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -2831,7 +2867,7 @@ function ShellLayout_Conditional_3_Conditional_63_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 58)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 106)(4, "path", 107);
+    \u0275\u0275element(3, "path", 107)(4, "path", 108);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(5, "span");
@@ -2848,7 +2884,7 @@ function ShellLayout_Conditional_3_Conditional_63_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_76_Template(rf, ctx) {
   if (rf & 1) {
     const _r16 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 65);
+    \u0275\u0275elementStart(0, "div", 66);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_76_Template_div_click_0_listener() {
       \u0275\u0275restoreView(_r16);
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -2860,14 +2896,14 @@ function ShellLayout_Conditional_3_Conditional_76_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_77_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
     const _r18 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 111);
+    \u0275\u0275elementStart(0, "a", 112);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_77_Conditional_6_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r18);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleFinance());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 78);
+    \u0275\u0275elementStart(1, "svg", 79);
     \u0275\u0275element(2, "path", 51)(3, "path", 52);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
@@ -2885,15 +2921,15 @@ function ShellLayout_Conditional_3_Conditional_77_Conditional_6_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_77_Conditional_7_Template(rf, ctx) {
   if (rf & 1) {
     const _r19 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 112);
+    \u0275\u0275elementStart(0, "a", 113);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_77_Conditional_7_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r19);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleFinance());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 84);
-    \u0275\u0275element(2, "path", 79);
+    \u0275\u0275elementStart(1, "svg", 85);
+    \u0275\u0275element(2, "path", 80);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
@@ -2910,15 +2946,15 @@ function ShellLayout_Conditional_3_Conditional_77_Conditional_7_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_77_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
     const _r20 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "a", 113);
+    \u0275\u0275elementStart(0, "a", 114);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_77_Conditional_8_Template_a_click_0_listener() {
       \u0275\u0275restoreView(_r20);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleFinance());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 76);
-    \u0275\u0275element(2, "path", 114)(3, "path", 115);
+    \u0275\u0275elementStart(1, "svg", 77);
+    \u0275\u0275element(2, "path", 115)(3, "path", 116);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -2935,19 +2971,19 @@ function ShellLayout_Conditional_3_Conditional_77_Conditional_8_Template(rf, ctx
 function ShellLayout_Conditional_3_Conditional_77_Template(rf, ctx) {
   if (rf & 1) {
     const _r17 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 66);
+    \u0275\u0275elementStart(0, "div", 67);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_77_Template_div_click_0_listener($event) {
       \u0275\u0275restoreView(_r17);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(1, "div", 67)(2, "div", 68);
+    \u0275\u0275elementStart(1, "div", 68)(2, "div", 69);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(5, "div", 69);
-    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_77_Conditional_6_Template, 7, 5, "a", 108);
-    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_77_Conditional_7_Template, 6, 5, "a", 109);
-    \u0275\u0275conditionalCreate(8, ShellLayout_Conditional_3_Conditional_77_Conditional_8_Template, 7, 5, "a", 110);
+    \u0275\u0275elementStart(5, "div", 70);
+    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_3_Conditional_77_Conditional_6_Template, 7, 5, "a", 109);
+    \u0275\u0275conditionalCreate(7, ShellLayout_Conditional_3_Conditional_77_Conditional_7_Template, 6, 5, "a", 110);
+    \u0275\u0275conditionalCreate(8, ShellLayout_Conditional_3_Conditional_77_Conditional_8_Template, 7, 5, "a", 111);
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -2967,7 +3003,7 @@ function ShellLayout_Conditional_3_Conditional_78_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 59)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 114)(4, "path", 115);
+    \u0275\u0275element(3, "path", 115)(4, "path", 116);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(5, "span");
@@ -2984,7 +3020,7 @@ function ShellLayout_Conditional_3_Conditional_78_Template(rf, ctx) {
 function ShellLayout_Conditional_3_Conditional_79_Conditional_14_Template(rf, ctx) {
   if (rf & 1) {
     const _r22 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 65);
+    \u0275\u0275elementStart(0, "div", 66);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_79_Conditional_14_Template_div_click_0_listener() {
       \u0275\u0275restoreView(_r22);
       const ctx_r1 = \u0275\u0275nextContext(3);
@@ -2996,39 +3032,39 @@ function ShellLayout_Conditional_3_Conditional_79_Conditional_14_Template(rf, ct
 function ShellLayout_Conditional_3_Conditional_79_Conditional_15_Template(rf, ctx) {
   if (rf & 1) {
     const _r23 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 66);
+    \u0275\u0275elementStart(0, "div", 67);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_79_Conditional_15_Template_div_click_0_listener($event) {
       \u0275\u0275restoreView(_r23);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(1, "div", 67)(2, "div", 68);
+    \u0275\u0275elementStart(1, "div", 68)(2, "div", 69);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(5, "div", 69)(6, "a", 121);
+    \u0275\u0275elementStart(5, "div", 70)(6, "a", 122);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_79_Conditional_15_Template_a_click_6_listener() {
       \u0275\u0275restoreView(_r23);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleUsersRoles());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(7, "svg", 122);
-    \u0275\u0275element(8, "path", 123);
+    \u0275\u0275elementStart(7, "svg", 123);
+    \u0275\u0275element(8, "path", 124);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(9, "span");
     \u0275\u0275text(10);
     \u0275\u0275pipe(11, "translate");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(12, "a", 124);
+    \u0275\u0275elementStart(12, "a", 125);
     \u0275\u0275listener("click", function ShellLayout_Conditional_3_Conditional_79_Conditional_15_Template_a_click_12_listener() {
       \u0275\u0275restoreView(_r23);
       const ctx_r1 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r1.toggleUsersRoles());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(13, "svg", 125);
-    \u0275\u0275element(14, "path", 126);
+    \u0275\u0275elementStart(13, "svg", 126);
+    \u0275\u0275element(14, "path", 127);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(15, "span");
@@ -3062,7 +3098,7 @@ function ShellLayout_Conditional_3_Conditional_79_Template(rf, ctx) {
     \u0275\u0275elementStart(2, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(3, "svg", 34);
-    \u0275\u0275element(4, "path", 116)(5, "path", 117)(6, "path", 118)(7, "path", 119)(8, "path", 120);
+    \u0275\u0275element(4, "path", 117)(5, "path", 118)(6, "path", 119)(7, "path", 120)(8, "path", 121);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(9, "span");
@@ -3096,7 +3132,7 @@ function ShellLayout_Conditional_3_Conditional_80_Template(rf, ctx) {
     \u0275\u0275elementStart(0, "a", 60)(1, "span", 33);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 34);
-    \u0275\u0275element(3, "path", 127)(4, "path", 128)(5, "path", 129);
+    \u0275\u0275element(3, "path", 128)(4, "path", 129)(5, "path", 130);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(6, "span");
@@ -3108,6 +3144,25 @@ function ShellLayout_Conditional_3_Conditional_80_Template(rf, ctx) {
     \u0275\u0275property("routerLinkActiveOptions", \u0275\u0275pureFunction0(4, _c12));
     \u0275\u0275advance(7);
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(8, 2, "nav.branches"));
+  }
+}
+function ShellLayout_Conditional_3_Conditional_81_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275elementStart(0, "a", 61)(1, "span", 33);
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(2, "svg", 34);
+    \u0275\u0275element(3, "path", 131)(4, "path", 132);
+    \u0275\u0275elementEnd()();
+    \u0275\u0275namespaceHTML();
+    \u0275\u0275elementStart(5, "span");
+    \u0275\u0275text(6);
+    \u0275\u0275pipe(7, "translate");
+    \u0275\u0275elementEnd()();
+  }
+  if (rf & 2) {
+    \u0275\u0275property("routerLinkActiveOptions", \u0275\u0275pureFunction0(4, _c12));
+    \u0275\u0275advance(6);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(7, 2, "nav.settings"));
   }
 }
 function ShellLayout_Conditional_3_Template(rf, ctx) {
@@ -3263,33 +3318,34 @@ function ShellLayout_Conditional_3_Template(rf, ctx) {
     \u0275\u0275conditionalCreate(78, ShellLayout_Conditional_3_Conditional_78_Template, 8, 5, "a", 59);
     \u0275\u0275conditionalCreate(79, ShellLayout_Conditional_3_Conditional_79_Template, 16, 11, "div", 37);
     \u0275\u0275conditionalCreate(80, ShellLayout_Conditional_3_Conditional_80_Template, 9, 5, "a", 60);
+    \u0275\u0275conditionalCreate(81, ShellLayout_Conditional_3_Conditional_81_Template, 8, 5, "a", 61);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(81, "div", 61)(82, "div", 62);
-    \u0275\u0275text(83);
-    \u0275\u0275pipe(84, "translate");
+    \u0275\u0275elementStart(82, "div", 62)(83, "div", 63);
+    \u0275\u0275text(84);
+    \u0275\u0275pipe(85, "translate");
     \u0275\u0275elementEnd()()();
   }
   if (rf & 2) {
     const ctx_r1 = \u0275\u0275nextContext();
     \u0275\u0275classProp("cis-sidebar-open", ctx_r1.isMobile() && ctx_r1.sidebarOpen());
-    \u0275\u0275property("cdkTrapFocus", ctx_r1.isMobile() && ctx_r1.sidebarOpen())("cdkTrapFocusAutoCapture", ctx_r1.isMobile() && ctx_r1.sidebarOpen())("ngClass", ctx_r1.isMobile() ? \u0275\u0275pureFunction2(63, _c2, ctx_r1.sidebarOpen(), !ctx_r1.sidebarOpen()) : \u0275\u0275pureFunction3(66, _c3, !ctx_r1.sidebarOpen(), ctx_r1.isMini(), !ctx_r1.isMini()));
+    \u0275\u0275property("cdkTrapFocus", ctx_r1.isMobile() && ctx_r1.sidebarOpen())("cdkTrapFocusAutoCapture", ctx_r1.isMobile() && ctx_r1.sidebarOpen())("ngClass", ctx_r1.isMobile() ? \u0275\u0275pureFunction2(64, _c2, ctx_r1.sidebarOpen(), !ctx_r1.sidebarOpen()) : \u0275\u0275pureFunction3(67, _c3, !ctx_r1.sidebarOpen(), ctx_r1.isMini(), !ctx_r1.isMini()));
     \u0275\u0275attribute("role", ctx_r1.isMobile() ? "dialog" : null)("aria-modal", ctx_r1.isMobile() && ctx_r1.sidebarOpen() ? true : null)("inert", ctx_r1.isMobile() && !ctx_r1.sidebarOpen() ? "" : null);
     \u0275\u0275advance(7);
     \u0275\u0275property("src", ctx_r1.isMini() ? "/icona.png" : "/NABO.png", \u0275\u0275sanitizeUrl);
     \u0275\u0275advance(5);
-    \u0275\u0275property("routerLinkActiveOptions", \u0275\u0275pureFunction0(70, _c12));
+    \u0275\u0275property("routerLinkActiveOptions", \u0275\u0275pureFunction0(71, _c12));
     \u0275\u0275advance(5);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(18, 49, "nav.dashboard"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(18, 50, "nav.dashboard"));
     \u0275\u0275advance(2);
     \u0275\u0275conditional(ctx_r1.canView("COUNTER") || ctx_r1.canView("SALES") || ctx_r1.canView("EXPENSES") ? 19 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275property("routerLink", ctx_r1.isMobile() ? null : "/product-dashboard")("ngClass", \u0275\u0275pureFunction1(71, _c4, ctx_r1.isProductsSection() || ctx_r1.productsExpanded()));
+    \u0275\u0275property("routerLink", ctx_r1.isMobile() ? null : "/product-dashboard")("ngClass", \u0275\u0275pureFunction1(72, _c4, ctx_r1.isProductsSection() || ctx_r1.productsExpanded()));
     \u0275\u0275attribute("role", ctx_r1.isMobile() ? "button" : null)("tabindex", ctx_r1.isMobile() ? 0 : null)("aria-expanded", ctx_r1.productsExpanded());
     \u0275\u0275advance(6);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(28, 51, "nav.productDashboard"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(28, 52, "nav.productDashboard"));
     \u0275\u0275advance(2);
-    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(73, _c5, ctx_r1.productsExpanded()));
+    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(74, _c5, ctx_r1.productsExpanded()));
     \u0275\u0275advance(2);
     \u0275\u0275conditional(ctx_r1.productsExpanded() ? 31 : -1);
     \u0275\u0275advance();
@@ -3303,20 +3359,20 @@ function ShellLayout_Conditional_3_Template(rf, ctx) {
     \u0275\u0275advance();
     \u0275\u0275conditional(ctx_r1.canView("PURCHASING") ? 36 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(75, _c4, ctx_r1.isSalesSection() || ctx_r1.salesExpanded()));
+    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(76, _c4, ctx_r1.isSalesSection() || ctx_r1.salesExpanded()));
     \u0275\u0275advance(7);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(46, 53, "nav.sales"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(46, 54, "nav.sales"));
     \u0275\u0275advance(2);
-    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(77, _c5, ctx_r1.salesExpanded()));
+    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(78, _c5, ctx_r1.salesExpanded()));
     \u0275\u0275advance(2);
     \u0275\u0275conditional(ctx_r1.salesExpanded() ? 49 : -1);
     \u0275\u0275advance();
     \u0275\u0275conditional(ctx_r1.salesExpanded() ? 50 : -1);
     \u0275\u0275advance(2);
     \u0275\u0275classProp("cis-nav-active", ctx_r1.isCustomersSection() || ctx_r1.customersExpanded());
-    \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(53, 55, "nav.customers"))("aria-expanded", ctx_r1.customersExpanded());
+    \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(53, 56, "nav.customers"))("aria-expanded", ctx_r1.customersExpanded());
     \u0275\u0275advance(6);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(59, 57, "nav.customers"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(59, 58, "nav.customers"));
     \u0275\u0275advance(2);
     \u0275\u0275classProp("rotate-90", ctx_r1.customersExpanded());
     \u0275\u0275advance(2);
@@ -3324,11 +3380,11 @@ function ShellLayout_Conditional_3_Template(rf, ctx) {
     \u0275\u0275advance();
     \u0275\u0275conditional(ctx_r1.canView("RETURNS") || ctx_r1.canView("SALES") ? 63 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(79, _c4, ctx_r1.isFinanceSection() || ctx_r1.financeExpanded()));
+    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(80, _c4, ctx_r1.isFinanceSection() || ctx_r1.financeExpanded()));
     \u0275\u0275advance(7);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(73, 59, "nav.finance"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(73, 60, "nav.finance"));
     \u0275\u0275advance(2);
-    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(81, _c5, ctx_r1.financeExpanded()));
+    \u0275\u0275property("ngClass", \u0275\u0275pureFunction1(82, _c5, ctx_r1.financeExpanded()));
     \u0275\u0275advance(2);
     \u0275\u0275conditional(ctx_r1.financeExpanded() ? 76 : -1);
     \u0275\u0275advance();
@@ -3339,8 +3395,10 @@ function ShellLayout_Conditional_3_Template(rf, ctx) {
     \u0275\u0275conditional(ctx_r1.canView("USERS_ROLES") ? 79 : -1);
     \u0275\u0275advance();
     \u0275\u0275conditional(ctx_r1.canView("BRANCHES") ? 80 : -1);
+    \u0275\u0275advance();
+    \u0275\u0275conditional(ctx_r1.canView("SETTINGS") ? 81 : -1);
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate2(" \xA9 ", ctx_r1.currentYear, " ", \u0275\u0275pipeBind1(84, 61, "common.footer"), " ");
+    \u0275\u0275textInterpolate2(" \xA9 ", ctx_r1.currentYear, " ", \u0275\u0275pipeBind1(85, 62, "common.footer"), " ");
   }
 }
 function ShellLayout_Conditional_9_Template(rf, ctx) {
@@ -3358,10 +3416,10 @@ function ShellLayout_Conditional_9_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_18_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 130);
+    \u0275\u0275elementStart(0, "a", 133);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(1, "svg", 10);
-    \u0275\u0275element(2, "path", 64);
+    \u0275\u0275element(2, "path", 65);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
@@ -3378,10 +3436,10 @@ function ShellLayout_Conditional_18_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_19_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 131)(1, "span", 132);
+    \u0275\u0275elementStart(0, "a", 134)(1, "span", 135);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(2, "svg", 133);
-    \u0275\u0275element(3, "path", 134);
+    \u0275\u0275elementStart(2, "svg", 136);
+    \u0275\u0275element(3, "path", 137);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(4, "span");
@@ -3398,7 +3456,7 @@ function ShellLayout_Conditional_19_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_20_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 137);
+    \u0275\u0275elementStart(0, "span", 140);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3410,17 +3468,17 @@ function ShellLayout_Conditional_20_Conditional_6_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_20_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 135);
+    \u0275\u0275elementStart(0, "a", 138);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(1, "svg", 10);
-    \u0275\u0275element(2, "path", 136);
+    \u0275\u0275element(2, "path", 139);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
     \u0275\u0275text(4);
     \u0275\u0275pipe(5, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_20_Conditional_6_Template, 2, 1, "span", 137);
+    \u0275\u0275conditionalCreate(6, ShellLayout_Conditional_20_Conditional_6_Template, 2, 1, "span", 140);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -3434,10 +3492,10 @@ function ShellLayout_Conditional_20_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_21_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 138);
+    \u0275\u0275elementStart(0, "a", 141);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 139);
-    \u0275\u0275element(2, "path", 140);
+    \u0275\u0275elementStart(1, "svg", 142);
+    \u0275\u0275element(2, "path", 143);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "span");
@@ -3454,10 +3512,10 @@ function ShellLayout_Conditional_21_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_22_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 141);
+    \u0275\u0275elementStart(0, "a", 144);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 139);
-    \u0275\u0275element(2, "path", 142)(3, "path", 143)(4, "path", 144);
+    \u0275\u0275elementStart(1, "svg", 142);
+    \u0275\u0275element(2, "path", 145)(3, "path", 146)(4, "path", 147);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(5, "span");
@@ -3474,7 +3532,7 @@ function ShellLayout_Conditional_22_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_23_Conditional_19_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 153);
+    \u0275\u0275elementStart(0, "div", 156);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3486,7 +3544,7 @@ function ShellLayout_Conditional_23_Conditional_19_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_23_Conditional_20_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 154);
+    \u0275\u0275elementStart(0, "div", 157);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3499,49 +3557,49 @@ function ShellLayout_Conditional_23_Conditional_20_Template(rf, ctx) {
 function ShellLayout_Conditional_23_Template(rf, ctx) {
   if (rf & 1) {
     const _r24 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 18)(1, "div", 145);
+    \u0275\u0275elementStart(0, "div", 18)(1, "div", 148);
     \u0275\u0275listener("click", function ShellLayout_Conditional_23_Template_div_click_1_listener() {
       \u0275\u0275restoreView(_r24);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.closeChangePassword());
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(2, "div", 146)(3, "div", 147);
+    \u0275\u0275elementStart(2, "div", 149)(3, "div", 150);
     \u0275\u0275listener("click", function ShellLayout_Conditional_23_Template_div_click_3_listener($event) {
       \u0275\u0275restoreView(_r24);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(4, "div", 148);
+    \u0275\u0275elementStart(4, "div", 151);
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(7, "div", 149);
+    \u0275\u0275elementStart(7, "div", 152);
     \u0275\u0275text(8);
     \u0275\u0275pipe(9, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(10, "div", 150)(11, "label", 151);
+    \u0275\u0275elementStart(10, "div", 153)(11, "label", 154);
     \u0275\u0275text(12);
     \u0275\u0275pipe(13, "translate");
-    \u0275\u0275elementStart(14, "input", 152);
+    \u0275\u0275elementStart(14, "input", 155);
     \u0275\u0275listener("input", function ShellLayout_Conditional_23_Template_input_input_14_listener($event) {
       \u0275\u0275restoreView(_r24);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.changePasswordCurrent.set($event.target.value));
     });
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(15, "label", 151);
+    \u0275\u0275elementStart(15, "label", 154);
     \u0275\u0275text(16);
     \u0275\u0275pipe(17, "translate");
-    \u0275\u0275elementStart(18, "input", 152);
+    \u0275\u0275elementStart(18, "input", 155);
     \u0275\u0275listener("input", function ShellLayout_Conditional_23_Template_input_input_18_listener($event) {
       \u0275\u0275restoreView(_r24);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.changePasswordNew.set($event.target.value));
     });
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(19, ShellLayout_Conditional_23_Conditional_19_Template, 2, 1, "div", 153);
-    \u0275\u0275conditionalCreate(20, ShellLayout_Conditional_23_Conditional_20_Template, 2, 1, "div", 154);
-    \u0275\u0275elementStart(21, "div", 155)(22, "button", 156);
+    \u0275\u0275conditionalCreate(19, ShellLayout_Conditional_23_Conditional_19_Template, 2, 1, "div", 156);
+    \u0275\u0275conditionalCreate(20, ShellLayout_Conditional_23_Conditional_20_Template, 2, 1, "div", 157);
+    \u0275\u0275elementStart(21, "div", 158)(22, "button", 159);
     \u0275\u0275listener("click", function ShellLayout_Conditional_23_Template_button_click_22_listener() {
       \u0275\u0275restoreView(_r24);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -3550,7 +3608,7 @@ function ShellLayout_Conditional_23_Template(rf, ctx) {
     \u0275\u0275text(23);
     \u0275\u0275pipe(24, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(25, "button", 157);
+    \u0275\u0275elementStart(25, "button", 160);
     \u0275\u0275listener("click", function ShellLayout_Conditional_23_Template_button_click_25_listener() {
       \u0275\u0275restoreView(_r24);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -3588,7 +3646,7 @@ function ShellLayout_Conditional_23_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_24_For_19_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "option", 161);
+    \u0275\u0275elementStart(0, "option", 164);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3601,7 +3659,7 @@ function ShellLayout_Conditional_24_For_19_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_24_Conditional_24_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 153);
+    \u0275\u0275elementStart(0, "div", 156);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3613,7 +3671,7 @@ function ShellLayout_Conditional_24_Conditional_24_Template(rf, ctx) {
 }
 function ShellLayout_Conditional_24_Conditional_25_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 154);
+    \u0275\u0275elementStart(0, "div", 157);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -3626,54 +3684,54 @@ function ShellLayout_Conditional_24_Conditional_25_Template(rf, ctx) {
 function ShellLayout_Conditional_24_Template(rf, ctx) {
   if (rf & 1) {
     const _r25 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 18)(1, "div", 145);
+    \u0275\u0275elementStart(0, "div", 18)(1, "div", 148);
     \u0275\u0275listener("click", function ShellLayout_Conditional_24_Template_div_click_1_listener() {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.closeResetUserPassword());
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(2, "div", 146)(3, "div", 158);
+    \u0275\u0275elementStart(2, "div", 149)(3, "div", 161);
     \u0275\u0275listener("click", function ShellLayout_Conditional_24_Template_div_click_3_listener($event) {
       \u0275\u0275restoreView(_r25);
       return \u0275\u0275resetView($event.stopPropagation());
     });
-    \u0275\u0275elementStart(4, "div", 148);
+    \u0275\u0275elementStart(4, "div", 151);
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(7, "div", 149);
+    \u0275\u0275elementStart(7, "div", 152);
     \u0275\u0275text(8);
     \u0275\u0275pipe(9, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(10, "div", 150)(11, "label", 151);
+    \u0275\u0275elementStart(10, "div", 153)(11, "label", 154);
     \u0275\u0275text(12);
     \u0275\u0275pipe(13, "translate");
-    \u0275\u0275elementStart(14, "select", 159);
+    \u0275\u0275elementStart(14, "select", 162);
     \u0275\u0275listener("change", function ShellLayout_Conditional_24_Template_select_change_14_listener($event) {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.resetUserId.set($event.target.value));
     });
-    \u0275\u0275elementStart(15, "option", 160);
+    \u0275\u0275elementStart(15, "option", 163);
     \u0275\u0275text(16);
     \u0275\u0275pipe(17, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275repeaterCreate(18, ShellLayout_Conditional_24_For_19_Template, 2, 3, "option", 161, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275repeaterCreate(18, ShellLayout_Conditional_24_For_19_Template, 2, 3, "option", 164, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(20, "label", 151);
+    \u0275\u0275elementStart(20, "label", 154);
     \u0275\u0275text(21);
     \u0275\u0275pipe(22, "translate");
-    \u0275\u0275elementStart(23, "input", 152);
+    \u0275\u0275elementStart(23, "input", 155);
     \u0275\u0275listener("input", function ShellLayout_Conditional_24_Template_input_input_23_listener($event) {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.resetNewPassword.set($event.target.value));
     });
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(24, ShellLayout_Conditional_24_Conditional_24_Template, 2, 1, "div", 153);
-    \u0275\u0275conditionalCreate(25, ShellLayout_Conditional_24_Conditional_25_Template, 2, 1, "div", 154);
-    \u0275\u0275elementStart(26, "div", 155)(27, "button", 156);
+    \u0275\u0275conditionalCreate(24, ShellLayout_Conditional_24_Conditional_24_Template, 2, 1, "div", 156);
+    \u0275\u0275conditionalCreate(25, ShellLayout_Conditional_24_Conditional_25_Template, 2, 1, "div", 157);
+    \u0275\u0275elementStart(26, "div", 158)(27, "button", 159);
     \u0275\u0275listener("click", function ShellLayout_Conditional_24_Template_button_click_27_listener() {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -3682,7 +3740,7 @@ function ShellLayout_Conditional_24_Template(rf, ctx) {
     \u0275\u0275text(28);
     \u0275\u0275pipe(29, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(30, "button", 157);
+    \u0275\u0275elementStart(30, "button", 160);
     \u0275\u0275listener("click", function ShellLayout_Conditional_24_Template_button_click_30_listener() {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -3726,22 +3784,22 @@ function ShellLayout_Conditional_25_Template(rf, ctx) {
   if (rf & 1) {
     const _r27 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "div", 19);
-    \u0275\u0275element(1, "div", 162);
-    \u0275\u0275elementStart(2, "div", 146)(3, "div", 163)(4, "div", 164);
+    \u0275\u0275element(1, "div", 165);
+    \u0275\u0275elementStart(2, "div", 149)(3, "div", 166)(4, "div", 167);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(5, "svg", 165);
-    \u0275\u0275element(6, "circle", 166)(7, "path", 167);
+    \u0275\u0275elementStart(5, "svg", 168);
+    \u0275\u0275element(6, "circle", 169)(7, "path", 170);
     \u0275\u0275elementEnd()();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(8, "div", 168);
+    \u0275\u0275elementStart(8, "div", 171);
     \u0275\u0275text(9);
     \u0275\u0275pipe(10, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(11, "div", 169);
+    \u0275\u0275elementStart(11, "div", 172);
     \u0275\u0275text(12);
     \u0275\u0275pipe(13, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(14, "button", 170);
+    \u0275\u0275elementStart(14, "button", 173);
     \u0275\u0275listener("click", function ShellLayout_Conditional_25_Template_button_click_14_listener() {
       \u0275\u0275restoreView(_r27);
       const ctx_r1 = \u0275\u0275nextContext();
@@ -3807,6 +3865,7 @@ var ShellLayout = class _ShellLayout {
   calendar = inject(CalendarService);
   pendingReceiving = inject(PendingReceivingService);
   branchCtx = inject(BranchContext);
+  branding = inject(BrandingService);
   pendingReceivingCount = this.pendingReceiving.count;
   langMenuOpen = signal(false, ...ngDevMode ? [{ debugName: "langMenuOpen" }] : []);
   branchMenuOpen = signal(false, ...ngDevMode ? [{ debugName: "branchMenuOpen" }] : []);
@@ -3861,6 +3920,11 @@ var ShellLayout = class _ShellLayout {
       this.loadPendingReceiving();
       this.refreshNotifications();
       this.branchCtx.load();
+      effect(() => {
+        if (this.branchCtx.loaded()) {
+          this.branding.apply(this.branchCtx.effective());
+        }
+      });
     }
   }
   loadMe() {
@@ -4092,11 +4156,11 @@ var ShellLayout = class _ShellLayout {
         return ctx.onEscape();
       }, \u0275\u0275resolveDocument);
     }
-  }, features: [\u0275\u0275ProvidersFeature([CalendarService]), \u0275\u0275HostDirectivesFeature([ResponsiveTablesDirective])], decls: 26, vars: 31, consts: [[1, "min-h-screen", "bg-slate-50", "dark:bg-slate-900"], [1, "grid", "min-h-screen", "grid-cols-1", 3, "ngClass"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "cdkTrapFocus", "cdkTrapFocusAutoCapture", "cis-sidebar-open", "ngClass"], [1, "cis-system", "flex", "min-h-screen", "flex-col", "p-4", "lg:p-6", "dark:bg-slate-900", 3, "click"], [3, "toggleSidebar", "toggleNotifications", "toggleUserMenu", "toggleLangMenu", "toggleBranchMenu", "closeMenus", "logout", "changePassword", "resetUserPassword", "user", "isAuthed", "showSidebarToggle", "sidebarOpen", "notificationsCount", "canViewAlerts", "notificationsOpen", "userMenuOpen", "langMenuOpen", "branchMenuOpen"], [1, "flex-1"], [1, "mt-8", "text-center", "text-xs", "text-slate-500", "dark:text-slate-400"], ["aria-label", "Mobile navigation", 1, "cis-bottom-nav"], ["routerLink", "/home", "routerLinkActive", "cis-bottom-active", "ariaCurrentWhenActive", "page", "aria-label", "Home", 1, "cis-tab-home", 3, "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["d", "m3 10 9-7 9 7v10H3V10Z"], ["d", "M9 20v-7h6v7"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter", 3, "cis-bottom-active"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab", 3, "cis-bottom-active"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory", 3, "cis-bottom-active"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-[70]"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden", 3, "click"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "mouseenter", "mouseleave", "cdkTrapFocus", "cdkTrapFocusAutoCapture", "ngClass"], ["aria-hidden", "true", 1, "mx-auto", "mb-1", "mt-2", "h-1.5", "w-10", "shrink-0", "rounded-full", "bg-white/30", "lg:hidden"], ["type", "button", "aria-label", "Close navigation", "cdkFocusInitial", "", 1, "mb-2", "ml-auto", "flex", "h-11", "w-11", "items-center", "justify-center", "rounded-xl", "hover:bg-white/15", "lg:hidden", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-5", "w-5"], ["d", "m6 6 12 12M6 18 18 6"], [1, "cis-brand", "flex", "flex-col", "items-center", "justify-center", "gap-1.5", "py-5"], ["routerLink", "/home", 1, "block"], ["alt", "NABOO", 1, "h-9", "w-auto", "object-contain", 3, "src"], [1, "text-[11px]", "font-medium", "text-white/70"], [1, "mx-1", "border-0", "border-t", "border-white/20"], [1, "mt-4", "grid", "gap-1"], ["routerLink", "/dashboard", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 11l9-8 9 8v10a2 2 0 01-2 2H5a2 2 0 01-2-2V11z"], ["routerLink", "/counter", "routerLinkActive", "cis-nav-active", "ariaCurrentWhenActive", "page", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15"], [1, "relative"], [1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", "cursor-pointer", 3, "keydown.enter", "click", "routerLink", "ngClass"], [1, "relative", "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform", "duration-200", 3, "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 5l7 7-7 7"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden"], ["routerLink", "/inventory", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/stock-movements", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/transfers", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/purchasing", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click", "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["aria-hidden", "true", "viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform"], ["d", "m9 5 7 7-7 7"], ["routerLink", "/returns", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/reports", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/branches", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "mt-auto", "pt-6"], [1, "text-center", "text-[11px]", "text-purple-100/90"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-4", "w-4"], ["d", "M5 3h14v12H5zM8 6h8M8 10h2m4 0h2M3 15h18v6H3zM9 18h6"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block", 3, "click"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden", 3, "click"], [1, "border-b", "border-slate-100", "dark:border-slate-700", "px-4", "py-3"], [1, "text-xs", "font-bold", "uppercase", "tracking-wider", "text-slate-400", "dark:text-slate-500"], [1, "grid", "gap-0.5", "p-2"], ["routerLink", "/product-dashboard", 1, "rounded-lg", "px-3", "py-2", "text-sm", "font-semibold", "text-primary-700", "dark:text-primary-200"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-purple-600", "dark:text-purple-400"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600", "dark:text-emerald-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-rose-600", "dark:text-rose-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l6-6m-5.5-.5h.01M14.5 13.5h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-amber-600", "dark:text-amber-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], [1, "absolute", "-right-1", "-top-1", "grid", "h-4", "min-w-4", "place-items-center", "rounded-full", "bg-red-500", "px-0.5", "text-[9px]", "font-bold", "leading-none", "text-white", "ring-2", "ring-primary-500"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "grid", "w-56", "gap-0.5", "rounded-xl", "bg-white", "p-2", "text-sm", "text-slate-700", "shadow-xl", "ring-1", "ring-slate-200", "dark:bg-slate-800", "dark:text-slate-300", "dark:ring-slate-700"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["routerLink", "/calendar", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"], ["routerLink", "/users", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-pink-600", "dark:text-pink-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"], ["routerLink", "/roles", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-violet-600", "dark:text-violet-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9l1.5-5h15L21 9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9h18M9 21v-7h6v7"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab"], [1, "cis-fab-circle"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory"], ["d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], [1, "cis-bottom-badge"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], ["type", "password", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "input", "value"], [1, "text-sm", "text-red-700", "dark:text-red-400"], [1, "text-sm", "text-emerald-700", "dark:text-emerald-400"], [1, "mt-1", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-purple-600", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "change", "value"], ["value", ""], [3, "value"], [1, "absolute", "inset-0", "bg-slate-900/50"], ["role", "alertdialog", "aria-modal", "true", 1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-6", "text-center", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "mx-auto", "flex", "h-12", "w-12", "items-center", "justify-center", "rounded-full", "bg-amber-100", "text-amber-600", "dark:bg-amber-500/15", "dark:text-amber-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", 1, "h-6", "w-6"], ["cx", "12", "cy", "12", "r", "10"], ["d", "M12 6v6l4 2"], [1, "mt-3", "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-sm", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "mt-5", "w-full", "rounded-xl", "bg-purple-600", "px-4", "py-2.5", "text-sm", "font-semibold", "text-white", "hover:bg-purple-700", 3, "click"]], template: function ShellLayout_Template(rf, ctx) {
+  }, features: [\u0275\u0275ProvidersFeature([CalendarService]), \u0275\u0275HostDirectivesFeature([ResponsiveTablesDirective])], decls: 26, vars: 31, consts: [[1, "min-h-screen", "bg-slate-50", "dark:bg-slate-900"], [1, "grid", "min-h-screen", "grid-cols-1", 3, "ngClass"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "cdkTrapFocus", "cdkTrapFocusAutoCapture", "cis-sidebar-open", "ngClass"], [1, "cis-system", "flex", "min-h-screen", "flex-col", "p-4", "lg:p-6", "dark:bg-slate-900", 3, "click"], [3, "toggleSidebar", "toggleNotifications", "toggleUserMenu", "toggleLangMenu", "toggleBranchMenu", "closeMenus", "logout", "changePassword", "resetUserPassword", "user", "isAuthed", "showSidebarToggle", "sidebarOpen", "notificationsCount", "canViewAlerts", "notificationsOpen", "userMenuOpen", "langMenuOpen", "branchMenuOpen"], [1, "flex-1"], [1, "mt-8", "text-center", "text-xs", "text-slate-500", "dark:text-slate-400"], ["aria-label", "Mobile navigation", 1, "cis-bottom-nav"], ["routerLink", "/home", "routerLinkActive", "cis-bottom-active", "ariaCurrentWhenActive", "page", "aria-label", "Home", 1, "cis-tab-home", 3, "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["d", "m3 10 9-7 9 7v10H3V10Z"], ["d", "M9 20v-7h6v7"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter", 3, "cis-bottom-active"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab", 3, "cis-bottom-active"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory", 3, "cis-bottom-active"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-[70]"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden", 3, "click"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "mouseenter", "mouseleave", "cdkTrapFocus", "cdkTrapFocusAutoCapture", "ngClass"], ["aria-hidden", "true", 1, "mx-auto", "mb-1", "mt-2", "h-1.5", "w-10", "shrink-0", "rounded-full", "bg-white/30", "lg:hidden"], ["type", "button", "aria-label", "Close navigation", "cdkFocusInitial", "", 1, "mb-2", "ml-auto", "flex", "h-11", "w-11", "items-center", "justify-center", "rounded-xl", "hover:bg-white/15", "lg:hidden", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-5", "w-5"], ["d", "m6 6 12 12M6 18 18 6"], [1, "cis-brand", "flex", "flex-col", "items-center", "justify-center", "gap-1.5", "py-5"], ["routerLink", "/home", 1, "block"], ["alt", "NABOO", 1, "h-9", "w-auto", "object-contain", 3, "src"], [1, "text-[11px]", "font-medium", "text-white/70"], [1, "mx-1", "border-0", "border-t", "border-white/20"], [1, "mt-4", "grid", "gap-1"], ["routerLink", "/dashboard", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 11l9-8 9 8v10a2 2 0 01-2 2H5a2 2 0 01-2-2V11z"], ["routerLink", "/counter", "routerLinkActive", "cis-nav-active", "ariaCurrentWhenActive", "page", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15"], [1, "relative"], [1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", "cursor-pointer", 3, "keydown.enter", "click", "routerLink", "ngClass"], [1, "relative", "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform", "duration-200", 3, "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 5l7 7-7 7"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden"], ["routerLink", "/inventory", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/stock-movements", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/transfers", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/purchasing", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click", "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["aria-hidden", "true", "viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform"], ["d", "m9 5 7 7-7 7"], ["routerLink", "/returns", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/reports", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/branches", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/settings", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "mt-auto", "pt-6"], [1, "text-center", "text-[11px]", "text-purple-100/90"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-4", "w-4"], ["d", "M5 3h14v12H5zM8 6h8M8 10h2m4 0h2M3 15h18v6H3zM9 18h6"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block", 3, "click"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden", 3, "click"], [1, "border-b", "border-slate-100", "dark:border-slate-700", "px-4", "py-3"], [1, "text-xs", "font-bold", "uppercase", "tracking-wider", "text-slate-400", "dark:text-slate-500"], [1, "grid", "gap-0.5", "p-2"], ["routerLink", "/product-dashboard", 1, "rounded-lg", "px-3", "py-2", "text-sm", "font-semibold", "text-primary-700", "dark:text-primary-200"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-purple-600", "dark:text-purple-400"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600", "dark:text-emerald-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-rose-600", "dark:text-rose-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l6-6m-5.5-.5h.01M14.5 13.5h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-amber-600", "dark:text-amber-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], [1, "absolute", "-right-1", "-top-1", "grid", "h-4", "min-w-4", "place-items-center", "rounded-full", "bg-red-500", "px-0.5", "text-[9px]", "font-bold", "leading-none", "text-white", "ring-2", "ring-primary-500"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "grid", "w-56", "gap-0.5", "rounded-xl", "bg-white", "p-2", "text-sm", "text-slate-700", "shadow-xl", "ring-1", "ring-slate-200", "dark:bg-slate-800", "dark:text-slate-300", "dark:ring-slate-700"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["routerLink", "/calendar", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"], ["routerLink", "/users", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-pink-600", "dark:text-pink-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"], ["routerLink", "/roles", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-violet-600", "dark:text-violet-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9l1.5-5h15L21 9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9h18M9 21v-7h6v7"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab"], [1, "cis-fab-circle"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory"], ["d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], [1, "cis-bottom-badge"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], ["type", "password", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "input", "value"], [1, "text-sm", "text-red-700", "dark:text-red-400"], [1, "text-sm", "text-emerald-700", "dark:text-emerald-400"], [1, "mt-1", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-purple-600", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "change", "value"], ["value", ""], [3, "value"], [1, "absolute", "inset-0", "bg-slate-900/50"], ["role", "alertdialog", "aria-modal", "true", 1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-6", "text-center", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "mx-auto", "flex", "h-12", "w-12", "items-center", "justify-center", "rounded-full", "bg-amber-100", "text-amber-600", "dark:bg-amber-500/15", "dark:text-amber-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", 1, "h-6", "w-6"], ["cx", "12", "cy", "12", "r", "10"], ["d", "M12 6v6l4 2"], [1, "mt-3", "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-sm", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "mt-5", "w-full", "rounded-xl", "bg-purple-600", "px-4", "py-2.5", "text-sm", "font-semibold", "text-white", "hover:bg-purple-700", 3, "click"]], template: function ShellLayout_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 0)(1, "div", 1);
       \u0275\u0275conditionalCreate(2, ShellLayout_Conditional_2_Template, 1, 0, "div", 2);
-      \u0275\u0275conditionalCreate(3, ShellLayout_Conditional_3_Template, 85, 83, "aside", 3);
+      \u0275\u0275conditionalCreate(3, ShellLayout_Conditional_3_Template, 86, 84, "aside", 3);
       \u0275\u0275elementStart(4, "main", 4);
       \u0275\u0275listener("click", function ShellLayout_Template_main_click_4_listener() {
         return ctx.closeMenus();
@@ -4716,6 +4780,21 @@ var ShellLayout = class _ShellLayout {
               <span>{{ 'nav.branches' | translate }}</span>
             </a>
           }
+          @if (canView('SETTINGS')) {
+            <a
+              routerLink="/settings"
+              routerLinkActive="cis-nav-active"
+              [routerLinkActiveOptions]="{ exact: true }"
+              class="grid grid-cols-[44px_1fr] items-center rounded-xl px-3 py-2 text-sm text-white/90 hover:bg-white/15">
+              <span class="grid h-8 w-8 place-items-center rounded-lg bg-white/5 ring-1 ring-white/10">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="h-4 w-4">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </span>
+              <span>{{ 'nav.settings' | translate }}</span>
+            </a>
+          }
         </nav>
         <!-- <button
         *ngIf="isAuthed()"
@@ -4952,7 +5031,7 @@ var ShellLayout = class _ShellLayout {
   }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ShellLayout, { className: "ShellLayout", filePath: "app/features/shell/shell.layout.ts", lineNumber: 65 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ShellLayout, { className: "ShellLayout", filePath: "app/features/shell/shell.layout.ts", lineNumber: 66 });
 })();
 
 // src/app/features/dashboard/dashboard.page.ts
@@ -21203,44 +21282,44 @@ var routes = [
     canActivate: [authGuard],
     children: [
       { path: "home", component: HomePage },
-      { path: "calendar", loadComponent: () => import("./chunk-JUVTJ3HW.js").then((m) => m.CalendarPage) },
+      { path: "calendar", loadComponent: () => import("./chunk-6K5D6FMJ.js").then((m) => m.CalendarPage) },
       {
         path: "counter",
-        loadComponent: () => import("./chunk-QLN6KHPM.js").then((m) => m.CounterPage),
+        loadComponent: () => import("./chunk-VRH4I3BW.js").then((m) => m.CounterPage),
         canDeactivate: [(component) => component.canDeactivate()]
       },
       { path: "dashboard", component: DashboardPage },
       {
         path: "product-dashboard",
-        loadComponent: () => import("./chunk-MC4GVSDL.js").then((m) => m.ProductDashboardPage)
+        loadComponent: () => import("./chunk-YN4HOZRR.js").then((m) => m.ProductDashboardPage)
       },
       { path: "products", component: ProductsPage },
       { path: "categories", component: CategoriesPage },
       {
         path: "discounts",
-        loadComponent: () => import("./chunk-BIXS35ZB.js").then((m) => m.DiscountsPage)
+        loadComponent: () => import("./chunk-3KGHSTGC.js").then((m) => m.DiscountsPage)
       },
       {
         path: "inventory",
-        loadComponent: () => import("./chunk-J7CYVS3D.js").then((m) => m.InventoryPage)
+        loadComponent: () => import("./chunk-QK4EQKA3.js").then((m) => m.InventoryPage)
       },
       {
         path: "inventory/analytics",
-        loadComponent: () => import("./chunk-QVO6NHYD.js").then((m) => m.InventoryAnalyticsPage)
+        loadComponent: () => import("./chunk-R4G3PMNO.js").then((m) => m.InventoryAnalyticsPage)
       },
       { path: "stock-movements", component: StockMovementsPage },
       {
         path: "purchasing",
-        loadComponent: () => import("./chunk-RQLHZ3CT.js").then((m) => m.PurchasingPage)
+        loadComponent: () => import("./chunk-ZCZKTFW2.js").then((m) => m.PurchasingPage)
       },
       { path: "sales", component: SalesPage },
       {
         path: "customers",
-        loadComponent: () => import("./chunk-TBAUUXIX.js").then((m) => m.CustomersPage)
+        loadComponent: () => import("./chunk-ATOXEJW2.js").then((m) => m.CustomersPage)
       },
       {
         path: "returns",
-        loadComponent: () => import("./chunk-PXSJ5FPS.js").then((m) => m.ReturnsPage)
+        loadComponent: () => import("./chunk-YTL45DC5.js").then((m) => m.ReturnsPage)
       },
       { path: "my-sales", component: MySalesPage },
       { path: "my-sales-report", component: MySalesReportPage },
@@ -21251,19 +21330,23 @@ var routes = [
       { path: "profit-management", component: ProfitManagementPage },
       {
         path: "users",
-        loadComponent: () => import("./chunk-NI4RCSZY.js").then((m) => m.UsersPage)
+        loadComponent: () => import("./chunk-G5PZL6F3.js").then((m) => m.UsersPage)
       },
       {
         path: "roles",
-        loadComponent: () => import("./chunk-DFIMLWYT.js").then((m) => m.RolesPage)
+        loadComponent: () => import("./chunk-3Q7PNOFN.js").then((m) => m.RolesPage)
       },
       {
         path: "branches",
-        loadComponent: () => import("./chunk-HJ3DMTPQ.js").then((m) => m.BranchesPage)
+        loadComponent: () => import("./chunk-XW6RE5TI.js").then((m) => m.BranchesPage)
+      },
+      {
+        path: "settings",
+        loadComponent: () => import("./chunk-6K3VULO5.js").then((m) => m.SettingsPage)
       },
       {
         path: "transfers",
-        loadComponent: () => import("./chunk-GNKHGDBU.js").then((m) => m.TransfersPage)
+        loadComponent: () => import("./chunk-QTYHI7QN.js").then((m) => m.TransfersPage)
       }
     ]
   },

@@ -87,6 +87,10 @@ export const routes: Routes = [
         loadComponent: () => import('./features/branches/branches.page').then(m => m.BranchesPage)
       },
       {
+        path: 'settings',
+        loadComponent: () => import('./features/settings/settings.page').then(m => m.SettingsPage)
+      },
+      {
         path: 'transfers',
         loadComponent: () => import('./features/transfers/transfers.page').then(m => m.TransfersPage)
       }

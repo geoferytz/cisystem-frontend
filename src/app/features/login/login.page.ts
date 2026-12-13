@@ -9,6 +9,7 @@ import { GraphqlService } from '../../core/graphql/graphql.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { TranslationService } from '../../core/i18n/translation.service';
 import { ThemeService } from '../../core/theme/theme.service';
+import { BrandingService } from '../../shared/services/branding.service';
 
 // Shape of the `login` GraphQL mutation response.
 // Only the access token is needed here; the backend issues it after validating credentials.
@@ -45,6 +46,8 @@ export class LoginPage {
   private readonly translationService = inject(TranslationService); // EN/SW language switching
   private readonly themeService = inject(ThemeService);      // dark/light mode (follows OS unless user toggles)
   private readonly destroyRef = inject(DestroyRef);          // auto-unsubscribes observables when the page is destroyed
+  readonly brandingService = inject(BrandingService);    // logo/title/contacts from system settings
+  readonly branding = this.brandingService.current;
 
   // Template refs (#emailInput / #passwordInput) used to move focus and select text.
   private readonly emailInput = viewChild<ElementRef<HTMLInputElement>>('emailInput');
@@ -54,6 +57,11 @@ export class LoginPage {
   currentLang = computed(() => this.translationService.currentLang());
   // Dark-mode flag exposed for the theme toggle icon (sun vs moon).
   isDark = this.themeService.isDark;
+
+  /** tel: link with whitespace stripped for the contact phone. */
+  telHref(): string {
+    return 'tel:' + this.branding().contactPhone.replace(/\s+/g, '');
+  }
 
   /** Switch between dark and light theme; ThemeService persists the choice in localStorage. */
   toggleTheme(): void {
@@ -101,6 +109,9 @@ export class LoginPage {
     this.form.valueChanges.pipe(takeUntilDestroyed()).subscribe(() => {
       if (this.error()) this.error.set(null);
     });
+
+    // Login is pre-branch-selection, so it always uses the global branding scope.
+    this.brandingService.apply(null);
 
     // Focus the first empty/invalid field once the view renders.
     afterNextRender(() => this.focusFirstField());

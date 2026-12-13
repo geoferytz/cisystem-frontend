@@ -6,10 +6,10 @@ import {
 } from "./chunk-HQY3GGCP.js";
 import {
   PagerComponent
-} from "./chunk-ETABC4SX.js";
+} from "./chunk-QRFEW5QB.js";
 import {
   TranslatePipe
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   BranchContext,
   CommonModule,
@@ -638,8 +638,10 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
         soldMap.set(line.productId, entry);
       }
     }
+    const branchMode = this.branchCtx.effective() != null;
+    const relevant = /* @__PURE__ */ new Set([...qtyMap.keys(), ...soldMap.keys()]);
     const rows = [];
-    for (const p of this.products().filter((x) => x.active)) {
+    for (const p of this.products().filter((x) => x.active && (!branchMode || relevant.has(x.id)))) {
       const qtyOnHand = qtyMap.get(p.id) ?? 0;
       const sold = soldMap.get(p.id);
       const soldQty = sold?.qty ?? 0;
@@ -868,14 +870,14 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
     const qProducts = `query { products { id sku name category buyingPrice sellingPrice active } }`;
     const qInventory = `query Inv($branch: String) { inventory(filter: { includeZero: true, branch: $branch }) { productId sku productName batchId batchNumber expiryDate location qtyOnHand } }`;
     const qSales = `query Sales($branch: String) { salesOrders(branch: $branch) { id soldAt lines { productId productName quantity unitPrice } } }`;
-    const qMovements = `query { stockMovements(filter: { type: "IN" }) { id batchId batchNumber productId createdAt quantity } }`;
+    const qMovements = `query Mov($branch: String) { stockMovements(filter: { type: "IN", branch: $branch }) { id batchId batchNumber productId createdAt quantity } }`;
     const qValuation = `query Val($branch: String) { inventoryValuation(branch: $branch) { totalStockValue } }`;
     forkJoin({
       products: this.gql.request(qProducts),
       inventory: this.gql.request(qInventory, { branch: this.branchCtx.effective() }),
       sales: this.gql.request(qSales, { branch: this.branchCtx.effective() }),
-      movements: this.gql.request(qMovements),
-      valuation: this.gql.request(qValuation)
+      movements: this.gql.request(qMovements, { branch: this.branchCtx.effective() }),
+      valuation: this.gql.request(qValuation, { branch: this.branchCtx.effective() })
     }).subscribe({
       next: ({ products, inventory, sales, movements, valuation }) => {
         this.products.set(products.products);
@@ -976,13 +978,13 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.error() ? 17 : -1);
       \u0275\u0275advance(2);
-      \u0275\u0275classProp("bg-[#5d4bbf]", ctx.tab() === "overview")("text-white", ctx.tab() === "overview")("text-slate-600", ctx.tab() !== "overview")("dark:text-slate-300", ctx.tab() !== "overview")("hover:bg-slate-100", ctx.tab() !== "overview")("dark:hover:bg-slate-700", ctx.tab() !== "overview");
+      \u0275\u0275classProp("bg-primary-500", ctx.tab() === "overview")("text-white", ctx.tab() === "overview")("text-slate-600", ctx.tab() !== "overview")("dark:text-slate-300", ctx.tab() !== "overview")("hover:bg-slate-100", ctx.tab() !== "overview")("dark:hover:bg-slate-700", ctx.tab() !== "overview");
       \u0275\u0275advance(2);
-      \u0275\u0275classProp("bg-[#5d4bbf]", ctx.tab() === "classification")("text-white", ctx.tab() === "classification")("text-slate-600", ctx.tab() !== "classification")("dark:text-slate-300", ctx.tab() !== "classification")("hover:bg-slate-100", ctx.tab() !== "classification")("dark:hover:bg-slate-700", ctx.tab() !== "classification");
+      \u0275\u0275classProp("bg-primary-500", ctx.tab() === "classification")("text-white", ctx.tab() === "classification")("text-slate-600", ctx.tab() !== "classification")("dark:text-slate-300", ctx.tab() !== "classification")("hover:bg-slate-100", ctx.tab() !== "classification")("dark:hover:bg-slate-700", ctx.tab() !== "classification");
       \u0275\u0275advance(2);
-      \u0275\u0275classProp("bg-[#5d4bbf]", ctx.tab() === "aging")("text-white", ctx.tab() === "aging")("text-slate-600", ctx.tab() !== "aging")("dark:text-slate-300", ctx.tab() !== "aging")("hover:bg-slate-100", ctx.tab() !== "aging")("dark:hover:bg-slate-700", ctx.tab() !== "aging");
+      \u0275\u0275classProp("bg-primary-500", ctx.tab() === "aging")("text-white", ctx.tab() === "aging")("text-slate-600", ctx.tab() !== "aging")("dark:text-slate-300", ctx.tab() !== "aging")("hover:bg-slate-100", ctx.tab() !== "aging")("dark:hover:bg-slate-700", ctx.tab() !== "aging");
       \u0275\u0275advance(2);
-      \u0275\u0275classProp("bg-[#5d4bbf]", ctx.tab() === "recommendations")("text-white", ctx.tab() === "recommendations")("text-slate-600", ctx.tab() !== "recommendations")("dark:text-slate-300", ctx.tab() !== "recommendations")("hover:bg-slate-100", ctx.tab() !== "recommendations")("dark:hover:bg-slate-700", ctx.tab() !== "recommendations");
+      \u0275\u0275classProp("bg-primary-500", ctx.tab() === "recommendations")("text-white", ctx.tab() === "recommendations")("text-slate-600", ctx.tab() !== "recommendations")("dark:text-slate-300", ctx.tab() !== "recommendations")("hover:bg-slate-100", ctx.tab() !== "recommendations")("dark:hover:bg-slate-700", ctx.tab() !== "recommendations");
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.loading() ? 27 : -1);
       \u0275\u0275advance();
@@ -1022,10 +1024,10 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
 }
 
 <div class="mt-4 flex flex-wrap gap-2 border-b border-slate-200 pb-2 dark:border-slate-700">
-  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-[#5d4bbf]]="tab() === 'overview'" [class.text-white]="tab() === 'overview'" [class.text-slate-600]="tab() !== 'overview'" [class.dark:text-slate-300]="tab() !== 'overview'" [class.hover:bg-slate-100]="tab() !== 'overview'" [class.dark:hover:bg-slate-700]="tab() !== 'overview'" (click)="setTab('overview')">Overview</button>
-  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-[#5d4bbf]]="tab() === 'classification'" [class.text-white]="tab() === 'classification'" [class.text-slate-600]="tab() !== 'classification'" [class.dark:text-slate-300]="tab() !== 'classification'" [class.hover:bg-slate-100]="tab() !== 'classification'" [class.dark:hover:bg-slate-700]="tab() !== 'classification'" (click)="setTab('classification')">Classification</button>
-  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-[#5d4bbf]]="tab() === 'aging'" [class.text-white]="tab() === 'aging'" [class.text-slate-600]="tab() !== 'aging'" [class.dark:text-slate-300]="tab() !== 'aging'" [class.hover:bg-slate-100]="tab() !== 'aging'" [class.dark:hover:bg-slate-700]="tab() !== 'aging'" (click)="setTab('aging')">Stock Aging</button>
-  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-[#5d4bbf]]="tab() === 'recommendations'" [class.text-white]="tab() === 'recommendations'" [class.text-slate-600]="tab() !== 'recommendations'" [class.dark:text-slate-300]="tab() !== 'recommendations'" [class.hover:bg-slate-100]="tab() !== 'recommendations'" [class.dark:hover:bg-slate-700]="tab() !== 'recommendations'" (click)="setTab('recommendations')">Strategic Recommendations</button>
+  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-primary-500]="tab() === 'overview'" [class.text-white]="tab() === 'overview'" [class.text-slate-600]="tab() !== 'overview'" [class.dark:text-slate-300]="tab() !== 'overview'" [class.hover:bg-slate-100]="tab() !== 'overview'" [class.dark:hover:bg-slate-700]="tab() !== 'overview'" (click)="setTab('overview')">Overview</button>
+  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-primary-500]="tab() === 'classification'" [class.text-white]="tab() === 'classification'" [class.text-slate-600]="tab() !== 'classification'" [class.dark:text-slate-300]="tab() !== 'classification'" [class.hover:bg-slate-100]="tab() !== 'classification'" [class.dark:hover:bg-slate-700]="tab() !== 'classification'" (click)="setTab('classification')">Classification</button>
+  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-primary-500]="tab() === 'aging'" [class.text-white]="tab() === 'aging'" [class.text-slate-600]="tab() !== 'aging'" [class.dark:text-slate-300]="tab() !== 'aging'" [class.hover:bg-slate-100]="tab() !== 'aging'" [class.dark:hover:bg-slate-700]="tab() !== 'aging'" (click)="setTab('aging')">Stock Aging</button>
+  <button type="button" class="rounded-xl px-3 py-2 text-sm font-semibold" [class.bg-primary-500]="tab() === 'recommendations'" [class.text-white]="tab() === 'recommendations'" [class.text-slate-600]="tab() !== 'recommendations'" [class.dark:text-slate-300]="tab() !== 'recommendations'" [class.hover:bg-slate-100]="tab() !== 'recommendations'" [class.dark:hover:bg-slate-700]="tab() !== 'recommendations'" (click)="setTab('recommendations')">Strategic Recommendations</button>
 </div>
 
 @if (loading()) {
@@ -1217,4 +1219,4 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
 export {
   InventoryAnalyticsPage
 };
-//# sourceMappingURL=chunk-QVO6NHYD.js.map
+//# sourceMappingURL=chunk-R4G3PMNO.js.map

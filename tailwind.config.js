@@ -1,15 +1,19 @@
+// Primary shades resolve through CSS variables so the runtime branding
+// (per-branch system color) can restyle the whole app without a rebuild.
+// Default values live in styles.scss; BrandingService overrides them.
+const pv = (shade) => `rgb(var(--p-${shade}) / <alpha-value>)`;
 const primary = {
-  50: '#f1effb',
-  100: '#e3dff6',
-  200: '#cbc5ed',
-  300: '#ada3e0',
-  400: '#8476d0',
-  500: '#5d4bbf',
-  600: '#4d3da4',
-  700: '#403384',
-  800: '#332965',
-  900: '#251f47',
-  950: '#19152d'
+  50: pv(50),
+  100: pv(100),
+  200: pv(200),
+  300: pv(300),
+  400: pv(400),
+  500: pv(500),
+  600: pv(600),
+  700: pv(700),
+  800: pv(800),
+  900: pv(900),
+  950: pv(950)
 };
 
 /** @type {import('tailwindcss').Config} */

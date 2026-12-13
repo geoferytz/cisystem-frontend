@@ -23,10 +23,10 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-ETABC4SX.js";
+} from "./chunk-QRFEW5QB.js";
 import {
   TranslatePipe
-} from "./chunk-5XY6HXEM.js";
+} from "./chunk-2ZWBHDLM.js";
 import {
   BranchContext,
   CommonModule,
@@ -1169,4 +1169,4 @@ var DiscountsPage = class _DiscountsPage {
 export {
   DiscountsPage
 };
-//# sourceMappingURL=chunk-BIXS35ZB.js.map
+//# sourceMappingURL=chunk-3KGHSTGC.js.map
