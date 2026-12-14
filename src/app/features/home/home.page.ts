@@ -1,11 +1,12 @@
 
-import { Component, computed, signal } from '@angular/core';
+import { Component, computed, inject, signal } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
 
 import { AuthService } from '../../core/auth/auth.service';
 import { SessionService } from '../../core/auth/session.service';
 import { GraphqlService } from '../../core/graphql/graphql.service';
 import { TranslationService } from '../../core/i18n/translation.service';
+import { BranchContext } from '../../shared/services/branch-context.service';
 import { TranslatePipe } from '../../core/i18n/translate.pipe';
 
 type MeQueryResult = {
@@ -65,7 +66,27 @@ export class HomePage {
   me = signal<MeQueryResult['me']>(null);
   myPermissions = signal<MyPermission[]>([]);
 
+  private readonly branchCtx = inject(BranchContext);
+
   isAdmin = computed(() => (this.me()?.roles ?? []).includes('ADMIN'));
+
+  /** Mobile-only: grid shows at most 9 tiles until expanded. */
+  showAllModules = signal(false);
+
+  /** Modules actually rendered (permission-filtered) — decides if 'View all' is needed. */
+  visibleModuleCount = computed(() => this.cards().filter((c) => !c.hidden).length);
+
+  toggleShowAllModules(): void {
+    this.showAllModules.set(!this.showAllModules());
+  }
+
+  /** Branch shown on the hero chip: effective branch name, or null for the all-branches view. */
+  branchLabel = computed(() => {
+    const code = this.branchCtx.effective();
+    if (!code) return null;
+    const opt = this.branchCtx.options().find((b) => b.code === code);
+    return opt ? opt.name : code;
+  });
 
   // Date line in the mobile hero, formatted in the current UI language.
   today = computed(() =>

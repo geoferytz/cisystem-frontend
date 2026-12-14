@@ -1,6 +1,7 @@
 import { Component, inject, signal } from '@angular/core';
 import { PwaService } from './core/pwa.service';
 import { SessionService } from './core/auth/session.service';
+import { BrandingService } from './shared/services/branding.service';
 import { RouterOutlet } from '@angular/router';
 
 @Component({
@@ -52,6 +53,9 @@ export class App {
   splashHiding = signal(false);
 
   constructor() {
+    // Restore the last-used branch palette synchronously so the splash below
+    // already renders in the branch color on first paint.
+    inject(BrandingService).applyCached();
     inject(SessionService).start();
     setTimeout(() => this.splashHiding.set(true), 1550);
     setTimeout(() => this.splashVisible.set(false), 1950);

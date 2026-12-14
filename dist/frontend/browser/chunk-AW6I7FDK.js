@@ -18,10 +18,10 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-QRFEW5QB.js";
+} from "./chunk-D5GELTHH.js";
 import {
   TranslatePipe
-} from "./chunk-2ZWBHDLM.js";
+} from "./chunk-22UEQOMD.js";
 import {
   BranchContext,
   CommonModule,
@@ -1027,4 +1027,4 @@ var ReturnsPage = class _ReturnsPage {
 export {
   ReturnsPage
 };
-//# sourceMappingURL=chunk-YTL45DC5.js.map
+//# sourceMappingURL=chunk-AW6I7FDK.js.map

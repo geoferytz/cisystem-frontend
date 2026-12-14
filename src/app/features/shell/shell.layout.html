@@ -553,7 +553,7 @@
         >
         Logout
       </button> -->
-      <div class="mt-auto pt-6">
+      <div class="mt-auto pt-6 hidden lg:block">
         <div class="text-center text-[11px] text-purple-100/90">
           © {{ currentYear }} {{ 'common.footer' | translate }}
         </div>
@@ -590,7 +590,7 @@
     </div>
 
     @if (isHome()) {
-      <footer class="mt-8 text-center text-xs text-slate-500 dark:text-slate-400">
+      <footer class="mt-8 hidden text-center text-xs text-slate-500 dark:text-slate-400 lg:block">
         © {{ currentYear }} {{ 'common.footer' | translate }}
       </footer>
     }

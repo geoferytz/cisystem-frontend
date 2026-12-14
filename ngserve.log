@@ -1079,3 +1079,1341 @@ Application bundle generation complete. [0.549 seconds] - 2026-12-13T08:21:10.39
 
 [39m[22m
 Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m       [2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m        [2m | [22m  [36m1.29 MB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m       [2m | [22m [1mRaw size[22m
+[32mchunk-DMA4R7MR.js[39m  [2m | [22m[2mcounter-page[22m[2m | [22m[36m189.01 kB[39m[2m | [22m
+
+Application bundle generation complete. [2.766 seconds] - 2026-12-14T06:27:45.948Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.29 MB[39m[2m | [22m
+
+Application bundle generation complete. [2.486 seconds] - 2026-12-14T06:56:10.306Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m [36m1.29 MB[39m[2m | [22m
+[32mstyles.css[39m         [2m | [22m[2mstyles[22m       [2m | [22m[36m76.82 kB[39m[2m | [22m
+[32mchunk-CYLYKJRD.js[39m  [2m | [22m[2m-[22m            [2m | [22m [36m3.92 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m        [2m | [22m[1mRaw size[22m
+[32mchunk-7FTD7S7Q.js[39m  [2m | [22m[2msettings-page[22m[2m | [22m[36m30.69 kB[39m[2m | [22m
+
+Application bundle generation complete. [1.564 seconds] - 2026-12-14T06:56:44.413Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.29 MB[39m[2m | [22m
+
+Application bundle generation complete. [3.328 seconds] - 2026-12-14T08:30:39.899Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [1.752 seconds] - 2026-12-14T08:44:26.477Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [1.023 seconds] - 2026-12-14T08:45:43.061Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [2.063 seconds] - 2026-12-14T08:51:41.906Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [2.149 seconds] - 2026-12-14T08:57:49.697Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [1.759 seconds] - 2026-12-14T09:13:45.080Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Component update sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m        [2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m         [2m | [22m [36m1.30 MB[39m[2m | [22m
+[32mchunk-6V6ODT7W.js[39m  [2m | [22m[2m-[22m            [2m | [22m [36m4.74 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m        [2m | [22m[1mRaw size[22m
+[32mchunk-IORYCDY2.js[39m  [2m | [22m[2msettings-page[22m[2m | [22m[36m30.69 kB[39m[2m | [22m
+
+Application bundle generation complete. [1.796 seconds] - 2026-12-14T09:20:05.267Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m[2m | [22m[1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m [2m | [22m [36m1.30 MB[39m[2m | [22m
+
+Application bundle generation complete. [1.208 seconds] - 2026-12-14T09:20:27.948Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).
+[33m❯[39m Changes detected. Rebuilding...
+[32m✔[39m Changes detected. Rebuilding...
+[1mInitial chunk files[22m[2m | [22m[1mNames[22m                   [2m | [22m [1mRaw size[22m
+[32mmain.js[39m            [2m | [22m[2mmain[22m                    [2m | [22m  [36m1.30 MB[39m[2m | [22m
+[32mchunk-ZWH47MLZ.js[39m  [2m | [22m[2m-[22m                       [2m | [22m[36m123.71 kB[39m[2m | [22m
+[32mchunk-23JQXXGL.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m67.26 kB[39m[2m | [22m
+[32mchunk-TOJACC6K.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m30.00 kB[39m[2m | [22m
+[32mchunk-FL25Y5CH.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m28.36 kB[39m[2m | [22m
+[32mchunk-VD6S667W.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m12.75 kB[39m[2m | [22m
+[32mchunk-XW6H7CQQ.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m12.08 kB[39m[2m | [22m
+[32mchunk-NYMMKQU3.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m8.68 kB[39m[2m | [22m
+[32mchunk-747GOO4L.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m4.74 kB[39m[2m | [22m
+[32mchunk-EH5QQHIB.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m4.08 kB[39m[2m | [22m
+[32mchunk-JWZCBNZB.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m2.86 kB[39m[2m | [22m
+[32mchunk-GSI4IENJ.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m2.01 kB[39m[2m | [22m
+[32mchunk-LQX2ETPU.js[39m  [2m | [22m[2m-[22m                       [2m | [22m  [36m1.40 kB[39m[2m | [22m
+
+[1mLazy chunk files[22m   [2m | [22m[1mNames[22m                   [2m | [22m [1mRaw size[22m
+[32mchunk-F63H2QE3.js[39m  [2m | [22m[2mcounter-page[22m            [2m | [22m[36m189.01 kB[39m[2m | [22m
+[32mchunk-Q5Z2T2ZO.js[39m  [2m | [22m[2mpurchasing-page[22m         [2m | [22m[36m110.66 kB[39m[2m | [22m
+[32mchunk-YYQW3A4B.js[39m  [2m | [22m[2musers-page[22m              [2m | [22m[36m102.97 kB[39m[2m | [22m
+[32mchunk-2POCW6FU.js[39m  [2m | [22m[2mcustomers-page[22m          [2m | [22m [36m92.89 kB[39m[2m | [22m
+[32mchunk-EQQWZBWO.js[39m  [2m | [22m[2mtransfers-page[22m          [2m | [22m [36m86.23 kB[39m[2m | [22m
+[32mchunk-ELIKVR7Z.js[39m  [2m | [22m[2minventory-analytics-page[22m[2m | [22m [36m77.58 kB[39m[2m | [22m
+[32mchunk-3BDWR7XB.js[39m  [2m | [22m[2mcalendar-page[22m           [2m | [22m [36m67.74 kB[39m[2m | [22m
+[32mchunk-65CCIHHB.js[39m  [2m | [22m[2mproduct-dashboard-page[22m  [2m | [22m [36m64.41 kB[39m[2m | [22m
+[32mchunk-EBIDXYNX.js[39m  [2m | [22m[2mdiscounts-page[22m          [2m | [22m [36m63.47 kB[39m[2m | [22m
+[32mchunk-SWOY3UTK.js[39m  [2m | [22m[2minventory-page[22m          [2m | [22m [36m59.03 kB[39m[2m | [22m
+[32mchunk-E6PMUOEK.js[39m  [2m | [22m[2mreturns-page[22m            [2m | [22m [36m57.02 kB[39m[2m | [22m
+[32mchunk-ZS33KSGY.js[39m  [2m | [22m[2mroles-page[22m              [2m | [22m [36m45.59 kB[39m[2m | [22m
+[32mchunk-CKIS4PRC.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m36.72 kB[39m[2m | [22m
+[32mchunk-G2KGVCCN.js[39m  [2m | [22m[2m-[22m                       [2m | [22m [36m31.66 kB[39m[2m | [22m
+[32mchunk-6NOT3DFY.js[39m  [2m | [22m[2mbranches-page[22m           [2m | [22m [36m31.43 kB[39m[2m | [22m
+[2m...and 1 more lazy chunks files. Use "--verbose" to show all the files.[22m
+
+Application bundle generation complete. [1.911 seconds] - 2026-12-14T09:28:15.359Z
+
+[1m[33m[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/expenses/expenses.page.html:206:110:
+[37m      206 │ ...slate-900 dark:text-slate-300">{{ e.category?.[32mname[37m || '-' }}</td>
+          ╵                                                  [32m~~~~[0m
+
+  Warning occurs in the template of component ExpensesPage.
+
+    src/app/features/expenses/expenses.page.ts:55:15:
+[37m      55 │   templateUrl: [32m'./expenses.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of MySalesReportPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/my-sales-report/my-sales-report.page.ts:35:56:
+[37m      35 │ ..., RouterLink, MoneyPipe, [32mTranslatePipe[37m, PagerComponent, CIS_FOR...
+         ╵                             [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: BaseChartDirective is not used within the template of ProductDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/product-dashboard/product-dashboard.page.ts:76:38:
+[37m      76 │ ...monModule, RouterLink, [32mBaseChartDirective[37m, MoneyPipe, Translate...
+         ╵                           [32m~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/products/products.page.html:304:29:
+[37m      304 │                     [value]="[32mregisterQty()[p.id] ?? 1[37m"
+          ╵                              [32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component ProductsPage.
+
+    src/app/features/products/products.page.ts:66:15:
+[37m      66 │   templateUrl: [32m'./products.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: MoneyPipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:67:
+[37m      59 │ ...odule, BaseChartDirective, [32mMoneyPipe[37m, TranslatePipe, CIS_FORM_I...
+         ╵                               [32m~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: TranslatePipe is not used within the template of ProfitDashboardPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/profit-dashboard/profit-dashboard.page.ts:59:78:
+[37m      59 │ ..., BaseChartDirective, MoneyPipe, [32mTranslatePipe[37m, CIS_FORM_IMPORTS],
+         ╵                                     [32m~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8113: RouterLink is not used within the template of PurchasingPage[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/purchasing/purchasing.page.ts:87:33:
+[37m      87 │ ...rts: [ReactiveFormsModule, [32mRouterLink[37m, ConfirmDialogComponent, ...
+         ╵                               [32m~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8102: The left side of this nullish coalescing operation does not include 'null' or 'undefined' in its type, therefore the '??' operator can be safely removed.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/sales/sales.page.html:286:132:
+[37m      286 │ ...0">{{ saleNetValue(o) | money}}@if (([32mo.returnedValue ?? 0[37m) > 0) {
+          ╵                                         [32m~~~~~~~~~~~~~~~~~~~~[0m
+
+  Warning occurs in the template of component SalesPage.
+
+    src/app/features/sales/sales.page.ts:93:15:
+[37m      93 │   templateUrl: [32m'./sales.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:147:125:
+[37m      147 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mNG8107: The left side of this optional chain operation does not include 'null' or 'undefined' in its type, therefore the '?.' operator can be replaced with the '.' operator.[0m [1m[35m[plugin angular-compiler][0m
+
+    src/app/features/users/users.page.html:195:123:
+[37m      195 │ ...g font-bold text-white">{{ u.name?.[32mcharAt[37m(0) | uppercase }}</div>
+          ╵                                       [32m~~~~~~[0m
+
+  Warning occurs in the template of component UsersPage.
+
+    src/app/features/users/users.page.ts:60:15:
+[37m      60 │   templateUrl: [32m'./users.page.html'[37m,
+         ╵                [32m~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m
+Page reload sent to client(s).

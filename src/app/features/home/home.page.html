@@ -5,13 +5,23 @@
 
 <!-- Mobile-only hero (hidden on desktop via home.page.scss): greeting, date and tagline. -->
 <section class="cis-home-hero" aria-label="Welcome">
+  @if (branchLabel(); as branch) {
+    <span class="cis-home-hero-branch">{{ branch }}</span>
+  }
   <span class="cis-home-hero-date">{{ today() }}</span>
   <h1>{{ 'login.hi' | translate }}@if (me()?.name) {, <span>{{ me()!.name }}</span>}</h1>
   <p>{{ 'home.heroTagline' | translate }}</p>
 </section>
-<div class="cis-home-section-label">{{ 'home.modules' | translate }}</div>
+<div class="cis-home-section-label">
+  <span>{{ 'home.modules' | translate }}</span>
+  @if (visibleModuleCount() > 9) {
+    <button type="button" class="cis-home-viewall" (click)="toggleShowAllModules()">
+      {{ (showAllModules() ? 'home.showLess' : 'home.viewAll') | translate }}
+    </button>
+  }
+</div>
 
-<div class="cis-home-grid">
+<div class="cis-home-grid" [class.cis-show-all]="showAllModules()">
   @for (c of cards(); track c) {
     @if (!c.hidden) {
       <a

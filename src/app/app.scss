@@ -51,7 +51,7 @@
     place-content: center;
     justify-items: center;
     gap: 0;
-    background: linear-gradient(150deg, #332965 0%, #4d3da4 45%, #5d4bbf 78%, #8476d0 100%);
+    background: linear-gradient(150deg, rgb(var(--p-800)) 0%, rgb(var(--p-600)) 45%, rgb(var(--p-500)) 78%, rgb(var(--p-400)) 100%);
     color: #ffffff;
     transition: opacity 350ms ease, visibility 350ms ease;
   }

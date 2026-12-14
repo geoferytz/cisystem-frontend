@@ -1,6 +1,6 @@
 import {
   BrandingService
-} from "./chunk-KB4COYEN.js";
+} from "./chunk-3NLV6NAM.js";
 import {
   PermissionService
 } from "./chunk-XHETWVNB.js";
@@ -18,7 +18,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-2ZWBHDLM.js";
+} from "./chunk-22UEQOMD.js";
 import {
   BranchContext,
   CommonModule,
@@ -577,4 +577,4 @@ var SettingsPage = class _SettingsPage {
 export {
   SettingsPage
 };
-//# sourceMappingURL=chunk-6K3VULO5.js.map
+//# sourceMappingURL=chunk-OXBHSQSJ.js.map

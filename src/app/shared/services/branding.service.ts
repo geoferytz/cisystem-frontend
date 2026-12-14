@@ -64,9 +64,25 @@ export class BrandingService {
     if (b.primaryColor && b.primaryColor !== this.appliedColor) {
       this.applyPalette(b.primaryColor);
       this.appliedColor = b.primaryColor;
+      try { localStorage.setItem(COLOR_CACHE_KEY, b.primaryColor); } catch { /* ignore */ }
     }
     try {
       document.title = b.title ? `${b.title} — Sales & Management` : 'Sales & Management';
+    } catch { /* ignore */ }
+  }
+
+  /**
+   * Boot-time fast path: re-apply the last used palette from localStorage synchronously,
+   * so the splash screen and first paint already wear the branch color before the
+   * network fetch completes. Called once by the root component.
+   */
+  applyCached(): void {
+    try {
+      const hex = localStorage.getItem(COLOR_CACHE_KEY);
+      if (hex && hex !== this.appliedColor) {
+        this.applyPalette(hex);
+        this.appliedColor = hex;
+      }
     } catch { /* ignore */ }
   }
 
@@ -86,9 +102,21 @@ export class BrandingService {
     for (const [shade, ratio] of Object.entries(dark)) {
       root.setProperty(`--p-${shade}`, rgbStr(mix(base, [0, 0, 0], ratio)));
     }
+    // Comma-triplet variants for rgba() alpha compositing in component styles.
+    const c500 = rgbStr(base).split(' ').join(', ');
+    const c700 = rgbStr(mix(base, [0, 0, 0], dark[700])).split(' ').join(', ');
+    root.setProperty('--p-500-rgb', c500);
+    root.setProperty('--p-700-rgb', c700);
     root.setProperty('--cis-primary-rgb', base.join(', '));
+    // Phone status bar / PWA chrome tint.
+    try {
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute('content', hex.startsWith('#') ? hex : `#${hex}`);
+    } catch { /* ignore */ }
   }
 }
+
+const COLOR_CACHE_KEY = 'cisystem.branding.color';
 
 function parseHex(hex: string): [number, number, number] | null {
   const m = /^#?([0-9a-fA-F]{6})$/.exec(hex.trim());

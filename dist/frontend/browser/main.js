@@ -1,9 +1,9 @@
 import {
   BrandingService
-} from "./chunk-KB4COYEN.js";
+} from "./chunk-3NLV6NAM.js";
 import {
   ProductEditDialogComponent
-} from "./chunk-QW54OYNR.js";
+} from "./chunk-IXBQ5LRC.js";
 import {
   PendingReceivingService
 } from "./chunk-EYCA7UZJ.js";
@@ -12,13 +12,13 @@ import {
   CisCellDirective,
   CisDataTableComponent,
   ResponsiveTablesDirective
-} from "./chunk-YB6W7VY3.js";
+} from "./chunk-BHPNLYV3.js";
 import {
   CIS_FORM_IMPORTS,
   CisFieldTplDirective,
   CisFormFieldComponent,
   CisFormFieldsComponent
-} from "./chunk-RFWMBQIT.js";
+} from "./chunk-ARY6RH53.js";
 import {
   CalendarService,
   calendarDate
@@ -29,7 +29,7 @@ import {
   ReceiptDialogComponent,
   ReturnDialogComponent,
   provideServiceWorker
-} from "./chunk-DTKIAWL7.js";
+} from "./chunk-6ZJKKMKR.js";
 import "./chunk-S5QBJLZ2.js";
 import "./chunk-2ASZAHQT.js";
 import {
@@ -90,11 +90,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-QRFEW5QB.js";
+} from "./chunk-D5GELTHH.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-2ZWBHDLM.js";
+} from "./chunk-22UEQOMD.js";
 import {
   AuthService,
   BranchContext,
@@ -285,7 +285,7 @@ function LoginPage_Conditional_10_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 66);
+    \u0275\u0275element(1, "path", 65);
     \u0275\u0275elementEnd();
   }
 }
@@ -293,13 +293,13 @@ function LoginPage_Conditional_11_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 67);
+    \u0275\u0275element(1, "path", 66);
     \u0275\u0275elementEnd();
   }
 }
-function LoginPage_Conditional_94_Template(rf, ctx) {
+function LoginPage_Conditional_92_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "p", 45);
+    \u0275\u0275elementStart(0, "p", 44);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -308,9 +308,9 @@ function LoginPage_Conditional_94_Template(rf, ctx) {
     \u0275\u0275textInterpolate(ctx);
   }
 }
-function LoginPage_Conditional_96_Conditional_8_Template(rf, ctx) {
+function LoginPage_Conditional_94_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 71);
+    \u0275\u0275elementStart(0, "div", 70);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -321,19 +321,19 @@ function LoginPage_Conditional_96_Conditional_8_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, ctx_r1.form.controls.email.hasError("required") ? "login.emailRequired" : "login.emailInvalid"), " ");
   }
 }
-function LoginPage_Conditional_96_Template(rf, ctx) {
+function LoginPage_Conditional_94_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 47)(1, "div", 68);
+    \u0275\u0275elementStart(0, "div", 46)(1, "div", 67);
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(2, "svg", 12);
-    \u0275\u0275element(3, "path", 69);
+    \u0275\u0275element(3, "path", 68);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275element(4, "input", 70, 1);
+    \u0275\u0275element(4, "input", 69, 1);
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275pipe(7, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(8, LoginPage_Conditional_96_Conditional_8_Template, 3, 3, "div", 71);
+    \u0275\u0275conditionalCreate(8, LoginPage_Conditional_94_Conditional_8_Template, 3, 3, "div", 70);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -345,25 +345,25 @@ function LoginPage_Conditional_96_Template(rf, ctx) {
     \u0275\u0275conditional(ctx_r1.showError("email") ? 8 : -1);
   }
 }
+function LoginPage_Conditional_105_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 52);
+    \u0275\u0275element(1, "path", 71)(2, "path", 72);
+    \u0275\u0275elementEnd();
+  }
+}
+function LoginPage_Conditional_106_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 52);
+    \u0275\u0275element(1, "path", 73)(2, "path", 74)(3, "path", 75)(4, "path", 76);
+    \u0275\u0275elementEnd();
+  }
+}
 function LoginPage_Conditional_107_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 53);
-    \u0275\u0275element(1, "path", 72)(2, "path", 73);
-    \u0275\u0275elementEnd();
-  }
-}
-function LoginPage_Conditional_108_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 53);
-    \u0275\u0275element(1, "path", 74)(2, "path", 75)(3, "path", 76)(4, "path", 77);
-    \u0275\u0275elementEnd();
-  }
-}
-function LoginPage_Conditional_109_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 54);
+    \u0275\u0275elementStart(0, "div", 53);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -373,9 +373,9 @@ function LoginPage_Conditional_109_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.passwordRequired"));
   }
 }
-function LoginPage_Conditional_110_Template(rf, ctx) {
+function LoginPage_Conditional_108_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 55);
+    \u0275\u0275elementStart(0, "div", 54);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -385,9 +385,9 @@ function LoginPage_Conditional_110_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.capsLock"));
   }
 }
-function LoginPage_Conditional_119_Template(rf, ctx) {
+function LoginPage_Conditional_117_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 58);
+    \u0275\u0275elementStart(0, "div", 57);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -397,11 +397,11 @@ function LoginPage_Conditional_119_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "login.forgotHint"));
   }
 }
-function LoginPage_Conditional_120_Template(rf, ctx) {
+function LoginPage_Conditional_118_Template(rf, ctx) {
   if (rf & 1) {
     const _r3 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 78);
-    \u0275\u0275listener("click", function LoginPage_Conditional_120_Template_button_click_0_listener() {
+    \u0275\u0275elementStart(0, "button", 77);
+    \u0275\u0275listener("click", function LoginPage_Conditional_118_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r3);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.useDifferentAccount());
@@ -415,9 +415,9 @@ function LoginPage_Conditional_120_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, "login.differentAccount"), " ");
   }
 }
-function LoginPage_Conditional_121_Template(rf, ctx) {
+function LoginPage_Conditional_119_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 58);
+    \u0275\u0275elementStart(0, "div", 57);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -428,9 +428,9 @@ function LoginPage_Conditional_121_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, ctx_r1.lockedEmail() ? "login.sessionLocked" : "login.sessionExpired"), " ");
   }
 }
-function LoginPage_Conditional_122_Template(rf, ctx) {
+function LoginPage_Conditional_120_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 60);
+    \u0275\u0275elementStart(0, "div", 59);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -618,7 +618,7 @@ var LoginPage = class _LoginPage {
     if (rf & 2) {
       \u0275\u0275queryAdvance(2);
     }
-  }, decls: 133, vars: 96, consts: [["passwordInput", ""], ["emailInput", ""], [1, "cis-login-shell"], ["aria-hidden", "true", 1, "cis-bg-shapes"], [1, "cis-shape", "cis-shape-circle"], [1, "cis-shape", "cis-shape-circle-2"], [1, "cis-shape", "cis-shape-blob"], [1, "cis-shape", "cis-shape-blob-2"], [1, "cis-shape", "cis-shape-ring"], [1, "cis-shape", "cis-shape-dot"], [1, "cis-top-actions"], ["type", "button", 1, "cis-theme-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["role", "group", "aria-label", "Language", 1, "cis-lang-toggle"], ["type", "button", 3, "click"], [1, "cis-login-split"], [1, "cis-brand-side"], [1, "cis-brand-inner"], [1, "cis-brand-logo", 3, "src", "alt"], [1, "cis-brand-eyebrow"], [1, "cis-brand-title"], [1, "cis-brand-desc"], ["role", "list", 1, "cis-modules"], ["role", "listitem", 1, "cis-module"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "aria-hidden", "true"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6"], ["cx", "10", "cy", "21", "r", "1"], ["cx", "18", "cy", "21", "r", "1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], [1, "cis-contact"], [1, "cis-contact-label"], [1, "cis-contact-link", 3, "href"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"], ["aria-hidden", "true", 1, "cis-divider"], [1, "cis-form-side"], [1, "cis-form-content"], [1, "cis-form-mobile-logo", 3, "src", "alt"], [1, "cis-form-heading"], [1, "cis-locked-email"], ["novalidate", "", 1, "cis-login-form", 3, "ngSubmit", "formGroup"], [1, "cis-field"], [1, "cis-password-field"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "cis-field-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], ["formControlName", "password", "autocomplete", "current-password", 3, "keydown", "keyup", "blur", "type", "placeholder"], ["type", "button", 1, "cis-password-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["id", "login-password-error", 1, "cis-field-error"], ["role", "status", 1, "cis-field-hint"], [1, "cis-form-actions"], ["type", "checkbox", "formControlName", "remember"], ["role", "status", 1, "cis-session-notice"], ["type", "button", 1, "cis-switch-account"], ["role", "alert", 1, "cis-error"], ["type", "submit", 1, "cis-submit", 3, "disabled"], ["aria-hidden", "true", 1, "cis-submit-arrow"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 12h14m-6-6 6 6-6 6"], [1, "cis-form-note"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], [1, "cis-input-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-3.5 7.1"], ["type", "email", "inputmode", "email", "autocapitalize", "none", "spellcheck", "false", "formControlName", "email", "autocomplete", "username", 3, "placeholder"], ["id", "login-email-error", 1, "cis-field-error"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3l18 18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.477 10.48a3 3 0 104.243 4.243"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6.228 6.228C4.407 7.5 3.089 9.487 2.458 12c1.274 4.057 5.064 7 9.542 7 1.505 0 2.94-.332 4.228-.928"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9.88 4.24A9.952 9.952 0 0112 5c4.478 0 8.268 2.943 9.542 7a9.967 9.967 0 01-3.274 4.504"], ["type", "button", 1, "cis-switch-account", 3, "click"]], template: function LoginPage_Template(rf, ctx) {
+  }, decls: 131, vars: 95, consts: [["passwordInput", ""], ["emailInput", ""], [1, "cis-login-shell"], ["aria-hidden", "true", 1, "cis-bg-shapes"], [1, "cis-shape", "cis-shape-circle"], [1, "cis-shape", "cis-shape-circle-2"], [1, "cis-shape", "cis-shape-blob"], [1, "cis-shape", "cis-shape-blob-2"], [1, "cis-shape", "cis-shape-ring"], [1, "cis-shape", "cis-shape-dot"], [1, "cis-top-actions"], ["type", "button", 1, "cis-theme-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["role", "group", "aria-label", "Language", 1, "cis-lang-toggle"], ["type", "button", 3, "click"], [1, "cis-login-split"], [1, "cis-brand-side"], [1, "cis-brand-inner"], [1, "cis-brand-logo", 3, "src", "alt"], [1, "cis-brand-title"], [1, "cis-brand-desc"], ["role", "list", 1, "cis-modules"], ["role", "listitem", 1, "cis-module"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "aria-hidden", "true"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l2.4 12.4a2 2 0 002 1.6h7.7a2 2 0 002-1.6L21 8H6"], ["cx", "10", "cy", "21", "r", "1"], ["cx", "18", "cy", "21", "r", "1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 2m6-2a9 9 0 11-18 0 9 9 0 0118 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], [1, "cis-contact"], [1, "cis-contact-label"], [1, "cis-contact-link", 3, "href"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"], ["aria-hidden", "true", 1, "cis-divider"], [1, "cis-form-side"], [1, "cis-form-content"], [1, "cis-form-mobile-logo", 3, "src", "alt"], [1, "cis-form-heading"], [1, "cis-locked-email"], ["novalidate", "", 1, "cis-login-form", 3, "ngSubmit", "formGroup"], [1, "cis-field"], [1, "cis-password-field"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "cis-field-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], ["formControlName", "password", "autocomplete", "current-password", 3, "keydown", "keyup", "blur", "type", "placeholder"], ["type", "button", 1, "cis-password-toggle", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["id", "login-password-error", 1, "cis-field-error"], ["role", "status", 1, "cis-field-hint"], [1, "cis-form-actions"], ["type", "checkbox", "formControlName", "remember"], ["role", "status", 1, "cis-session-notice"], ["type", "button", 1, "cis-switch-account"], ["role", "alert", 1, "cis-error"], ["type", "submit", 1, "cis-submit", 3, "disabled"], ["aria-hidden", "true", 1, "cis-submit-arrow"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M5 12h14m-6-6 6 6-6 6"], [1, "cis-form-note"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"], [1, "cis-input-icon"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 12a4 4 0 10-8 0 4 4 0 008 0zm0 0v1.5a2.5 2.5 0 005 0V12a9 9 0 10-3.5 7.1"], ["type", "email", "inputmode", "email", "autocapitalize", "none", "spellcheck", "false", "formControlName", "email", "autocomplete", "username", 3, "placeholder"], ["id", "login-email-error", 1, "cis-field-error"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3l18 18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.477 10.48a3 3 0 104.243 4.243"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6.228 6.228C4.407 7.5 3.089 9.487 2.458 12c1.274 4.057 5.064 7 9.542 7 1.505 0 2.94-.332 4.228-.928"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9.88 4.24A9.952 9.952 0 0112 5c4.478 0 8.268 2.943 9.542 7a9.967 9.967 0 01-3.274 4.504"], ["type", "button", 1, "cis-switch-account", 3, "click"]], template: function LoginPage_Template(rf, ctx) {
     if (rf & 1) {
       const _r1 = \u0275\u0275getCurrentView();
       \u0275\u0275elementStart(0, "div", 2)(1, "div", 3);
@@ -648,193 +648,190 @@ var LoginPage = class _LoginPage {
       \u0275\u0275elementEnd()()();
       \u0275\u0275elementStart(17, "div", 15)(18, "section", 16)(19, "div", 17);
       \u0275\u0275element(20, "img", 18);
-      \u0275\u0275elementStart(21, "p", 19);
-      \u0275\u0275text(22);
+      \u0275\u0275elementStart(21, "h2", 19);
+      \u0275\u0275text(22, "Sales & Management System");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(23, "h2", 20);
-      \u0275\u0275text(24, "Sales & Management System");
+      \u0275\u0275elementStart(23, "p", 20);
+      \u0275\u0275text(24);
+      \u0275\u0275pipe(25, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(25, "p", 21);
-      \u0275\u0275text(26);
-      \u0275\u0275pipe(27, "translate");
-      \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(28, "div", 22)(29, "span", 23);
+      \u0275\u0275elementStart(26, "div", 21)(27, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(30, "svg", 24);
-      \u0275\u0275element(31, "path", 25)(32, "circle", 26)(33, "circle", 27);
+      \u0275\u0275elementStart(28, "svg", 23);
+      \u0275\u0275element(29, "path", 24)(30, "circle", 25)(31, "circle", 26);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(34);
-      \u0275\u0275pipe(35, "translate");
+      \u0275\u0275text(32);
+      \u0275\u0275pipe(33, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(36, "span", 23);
+      \u0275\u0275elementStart(34, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(37, "svg", 24);
-      \u0275\u0275element(38, "path", 28);
+      \u0275\u0275elementStart(35, "svg", 23);
+      \u0275\u0275element(36, "path", 27);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(39);
-      \u0275\u0275pipe(40, "translate");
+      \u0275\u0275text(37);
+      \u0275\u0275pipe(38, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(41, "span", 23);
+      \u0275\u0275elementStart(39, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(42, "svg", 24);
-      \u0275\u0275element(43, "path", 29);
+      \u0275\u0275elementStart(40, "svg", 23);
+      \u0275\u0275element(41, "path", 28);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(44);
-      \u0275\u0275pipe(45, "translate");
+      \u0275\u0275text(42);
+      \u0275\u0275pipe(43, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(46, "span", 23);
+      \u0275\u0275elementStart(44, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(47, "svg", 24);
-      \u0275\u0275element(48, "path", 30);
+      \u0275\u0275elementStart(45, "svg", 23);
+      \u0275\u0275element(46, "path", 29);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(49);
-      \u0275\u0275pipe(50, "translate");
+      \u0275\u0275text(47);
+      \u0275\u0275pipe(48, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(51, "span", 23);
+      \u0275\u0275elementStart(49, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(52, "svg", 24);
-      \u0275\u0275element(53, "path", 31);
+      \u0275\u0275elementStart(50, "svg", 23);
+      \u0275\u0275element(51, "path", 30);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(54);
-      \u0275\u0275pipe(55, "translate");
+      \u0275\u0275text(52);
+      \u0275\u0275pipe(53, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(56, "span", 23);
+      \u0275\u0275elementStart(54, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(57, "svg", 24);
-      \u0275\u0275element(58, "path", 32);
+      \u0275\u0275elementStart(55, "svg", 23);
+      \u0275\u0275element(56, "path", 31);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(59);
-      \u0275\u0275pipe(60, "translate");
+      \u0275\u0275text(57);
+      \u0275\u0275pipe(58, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(61, "span", 23);
+      \u0275\u0275elementStart(59, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(62, "svg", 24);
-      \u0275\u0275element(63, "path", 33);
+      \u0275\u0275elementStart(60, "svg", 23);
+      \u0275\u0275element(61, "path", 32);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(64);
-      \u0275\u0275pipe(65, "translate");
+      \u0275\u0275text(62);
+      \u0275\u0275pipe(63, "translate");
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(66, "span", 23);
+      \u0275\u0275elementStart(64, "span", 22);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(67, "svg", 24);
-      \u0275\u0275element(68, "path", 34);
+      \u0275\u0275elementStart(65, "svg", 23);
+      \u0275\u0275element(66, "path", 33);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(69);
-      \u0275\u0275pipe(70, "translate");
+      \u0275\u0275text(67);
+      \u0275\u0275pipe(68, "translate");
       \u0275\u0275elementEnd()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(71, "div", 35)(72, "span", 36);
-      \u0275\u0275text(73);
-      \u0275\u0275pipe(74, "translate");
+      \u0275\u0275elementStart(69, "div", 34)(70, "span", 35);
+      \u0275\u0275text(71);
+      \u0275\u0275pipe(72, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(75, "a", 37);
+      \u0275\u0275elementStart(73, "a", 36);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(76, "svg", 12);
-      \u0275\u0275element(77, "path", 38);
+      \u0275\u0275elementStart(74, "svg", 12);
+      \u0275\u0275element(75, "path", 37);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(78);
+      \u0275\u0275text(76);
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(79, "a", 37);
+      \u0275\u0275elementStart(77, "a", 36);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(80, "svg", 12);
-      \u0275\u0275element(81, "path", 39);
+      \u0275\u0275elementStart(78, "svg", 12);
+      \u0275\u0275element(79, "path", 38);
       \u0275\u0275elementEnd();
-      \u0275\u0275text(82);
+      \u0275\u0275text(80);
       \u0275\u0275elementEnd()()()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275element(83, "div", 40);
-      \u0275\u0275elementStart(84, "section", 41)(85, "div", 42);
-      \u0275\u0275element(86, "img", 43);
-      \u0275\u0275elementStart(87, "div", 44)(88, "h1");
-      \u0275\u0275text(89);
-      \u0275\u0275pipe(90, "translate");
+      \u0275\u0275element(81, "div", 39);
+      \u0275\u0275elementStart(82, "section", 40)(83, "div", 41);
+      \u0275\u0275element(84, "img", 42);
+      \u0275\u0275elementStart(85, "div", 43)(86, "h1");
+      \u0275\u0275text(87);
+      \u0275\u0275pipe(88, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(91, "p");
-      \u0275\u0275text(92);
-      \u0275\u0275pipe(93, "translate");
+      \u0275\u0275elementStart(89, "p");
+      \u0275\u0275text(90);
+      \u0275\u0275pipe(91, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275conditionalCreate(94, LoginPage_Conditional_94_Template, 2, 1, "p", 45);
+      \u0275\u0275conditionalCreate(92, LoginPage_Conditional_92_Template, 2, 1, "p", 44);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(95, "form", 46);
-      \u0275\u0275listener("ngSubmit", function LoginPage_Template_form_ngSubmit_95_listener() {
+      \u0275\u0275elementStart(93, "form", 45);
+      \u0275\u0275listener("ngSubmit", function LoginPage_Template_form_ngSubmit_93_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.onSubmit());
       });
-      \u0275\u0275conditionalCreate(96, LoginPage_Conditional_96_Template, 9, 10, "div", 47);
-      \u0275\u0275elementStart(97, "div", 47)(98, "div", 48);
+      \u0275\u0275conditionalCreate(94, LoginPage_Conditional_94_Template, 9, 10, "div", 46);
+      \u0275\u0275elementStart(95, "div", 46)(96, "div", 47);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(99, "svg", 49);
-      \u0275\u0275element(100, "path", 50);
+      \u0275\u0275elementStart(97, "svg", 48);
+      \u0275\u0275element(98, "path", 49);
       \u0275\u0275elementEnd();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(101, "input", 51, 0);
-      \u0275\u0275pipe(103, "translate");
-      \u0275\u0275pipe(104, "translate");
-      \u0275\u0275listener("keydown", function LoginPage_Template_input_keydown_101_listener($event) {
+      \u0275\u0275elementStart(99, "input", 50, 0);
+      \u0275\u0275pipe(101, "translate");
+      \u0275\u0275pipe(102, "translate");
+      \u0275\u0275listener("keydown", function LoginPage_Template_input_keydown_99_listener($event) {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.checkCapsLock($event));
-      })("keyup", function LoginPage_Template_input_keyup_101_listener($event) {
+      })("keyup", function LoginPage_Template_input_keyup_99_listener($event) {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.checkCapsLock($event));
-      })("blur", function LoginPage_Template_input_blur_101_listener() {
+      })("blur", function LoginPage_Template_input_blur_99_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.capsLock.set(false));
       });
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(105, "button", 52);
-      \u0275\u0275pipe(106, "translate");
-      \u0275\u0275listener("click", function LoginPage_Template_button_click_105_listener() {
+      \u0275\u0275elementStart(103, "button", 51);
+      \u0275\u0275pipe(104, "translate");
+      \u0275\u0275listener("click", function LoginPage_Template_button_click_103_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.togglePasswordVisibility());
       });
-      \u0275\u0275conditionalCreate(107, LoginPage_Conditional_107_Template, 3, 0, ":svg:svg", 53);
-      \u0275\u0275conditionalCreate(108, LoginPage_Conditional_108_Template, 5, 0, ":svg:svg", 53);
+      \u0275\u0275conditionalCreate(105, LoginPage_Conditional_105_Template, 3, 0, ":svg:svg", 52);
+      \u0275\u0275conditionalCreate(106, LoginPage_Conditional_106_Template, 5, 0, ":svg:svg", 52);
       \u0275\u0275elementEnd()();
-      \u0275\u0275conditionalCreate(109, LoginPage_Conditional_109_Template, 3, 3, "div", 54);
-      \u0275\u0275conditionalCreate(110, LoginPage_Conditional_110_Template, 3, 3, "div", 55);
+      \u0275\u0275conditionalCreate(107, LoginPage_Conditional_107_Template, 3, 3, "div", 53);
+      \u0275\u0275conditionalCreate(108, LoginPage_Conditional_108_Template, 3, 3, "div", 54);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(111, "div", 56)(112, "label");
-      \u0275\u0275element(113, "input", 57);
-      \u0275\u0275text(114);
-      \u0275\u0275pipe(115, "translate");
+      \u0275\u0275elementStart(109, "div", 55)(110, "label");
+      \u0275\u0275element(111, "input", 56);
+      \u0275\u0275text(112);
+      \u0275\u0275pipe(113, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(116, "button", 14);
-      \u0275\u0275listener("click", function LoginPage_Template_button_click_116_listener() {
+      \u0275\u0275elementStart(114, "button", 14);
+      \u0275\u0275listener("click", function LoginPage_Template_button_click_114_listener() {
         \u0275\u0275restoreView(_r1);
         return \u0275\u0275resetView(ctx.showForgotHint.set(!ctx.showForgotHint()));
       });
-      \u0275\u0275text(117);
-      \u0275\u0275pipe(118, "translate");
+      \u0275\u0275text(115);
+      \u0275\u0275pipe(116, "translate");
       \u0275\u0275elementEnd()();
-      \u0275\u0275conditionalCreate(119, LoginPage_Conditional_119_Template, 3, 3, "div", 58);
-      \u0275\u0275conditionalCreate(120, LoginPage_Conditional_120_Template, 3, 3, "button", 59);
-      \u0275\u0275conditionalCreate(121, LoginPage_Conditional_121_Template, 3, 3, "div", 58);
-      \u0275\u0275conditionalCreate(122, LoginPage_Conditional_122_Template, 3, 3, "div", 60);
-      \u0275\u0275elementStart(123, "button", 61);
-      \u0275\u0275text(124);
-      \u0275\u0275pipe(125, "translate");
-      \u0275\u0275pipe(126, "translate");
-      \u0275\u0275elementStart(127, "span", 62);
+      \u0275\u0275conditionalCreate(117, LoginPage_Conditional_117_Template, 3, 3, "div", 57);
+      \u0275\u0275conditionalCreate(118, LoginPage_Conditional_118_Template, 3, 3, "button", 58);
+      \u0275\u0275conditionalCreate(119, LoginPage_Conditional_119_Template, 3, 3, "div", 57);
+      \u0275\u0275conditionalCreate(120, LoginPage_Conditional_120_Template, 3, 3, "div", 59);
+      \u0275\u0275elementStart(121, "button", 60);
+      \u0275\u0275text(122);
+      \u0275\u0275pipe(123, "translate");
+      \u0275\u0275pipe(124, "translate");
+      \u0275\u0275elementStart(125, "span", 61);
       \u0275\u0275namespaceSVG();
-      \u0275\u0275elementStart(128, "svg", 63);
-      \u0275\u0275element(129, "path", 64);
+      \u0275\u0275elementStart(126, "svg", 62);
+      \u0275\u0275element(127, "path", 63);
       \u0275\u0275elementEnd()()()();
       \u0275\u0275namespaceHTML();
-      \u0275\u0275elementStart(130, "p", 65);
-      \u0275\u0275text(131);
-      \u0275\u0275pipe(132, "translate");
+      \u0275\u0275elementStart(128, "p", 64);
+      \u0275\u0275text(129);
+      \u0275\u0275pipe(130, "translate");
       \u0275\u0275elementEnd()()()()();
     }
     if (rf & 2) {
-      let tmp_29_0;
+      let tmp_28_0;
       \u0275\u0275advance(9);
       \u0275\u0275attribute("aria-label", ctx.isDark() ? "Switch to light mode" : "Switch to dark mode");
       \u0275\u0275advance();
@@ -849,28 +846,26 @@ var LoginPage = class _LoginPage {
       \u0275\u0275attribute("aria-pressed", ctx.currentLang() === "sw");
       \u0275\u0275advance(5);
       \u0275\u0275property("src", ctx.branding().logoData ?? "/NABO.png", \u0275\u0275sanitizeUrl)("alt", ctx.branding().title);
-      \u0275\u0275advance(2);
-      \u0275\u0275textInterpolate(ctx.branding().title);
       \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 56, "login.brandDesc"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(25, 55, "login.brandDesc"));
       \u0275\u0275advance(8);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(35, 58, "nav.counter"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(33, 57, "nav.counter"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(40, 60, "nav.products"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(38, 59, "nav.products"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(45, 62, "nav.inventory"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(43, 61, "nav.inventory"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(50, 64, "nav.sales"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(48, 63, "nav.sales"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(55, 66, "nav.customers"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(53, 65, "nav.customers"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(60, 68, "nav.transfers"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(58, 67, "nav.transfers"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(65, 70, "nav.reports"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(63, 69, "nav.reports"), " ");
       \u0275\u0275advance(5);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(70, 72, "nav.calendar"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(68, 71, "nav.calendar"), " ");
       \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(74, 74, "login.contactUs"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(72, 73, "login.contactUs"));
       \u0275\u0275advance(2);
       \u0275\u0275property("href", "mailto:" + ctx.branding().contactEmail, \u0275\u0275sanitizeUrl);
       \u0275\u0275advance(3);
@@ -882,49 +877,49 @@ var LoginPage = class _LoginPage {
       \u0275\u0275advance(4);
       \u0275\u0275property("src", ctx.branding().logoData ?? "/icona.png", \u0275\u0275sanitizeUrl)("alt", ctx.branding().title);
       \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(90, 76, "login.hi"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(88, 75, "login.hi"));
       \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(93, 78, "login.welcome"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(91, 77, "login.welcome"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional((tmp_29_0 = ctx.lockedEmail()) ? 94 : -1, tmp_29_0);
+      \u0275\u0275conditional((tmp_28_0 = ctx.lockedEmail()) ? 92 : -1, tmp_28_0);
       \u0275\u0275advance();
       \u0275\u0275property("formGroup", ctx.form);
       \u0275\u0275advance();
-      \u0275\u0275conditional(!ctx.lockedEmail() ? 96 : -1);
+      \u0275\u0275conditional(!ctx.lockedEmail() ? 94 : -1);
       \u0275\u0275advance(5);
-      \u0275\u0275property("placeholder", \u0275\u0275interpolate(\u0275\u0275pipeBind1(103, 80, "common.password")))("type", ctx.showPassword() ? "text" : "password");
-      \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(104, 82, "common.password"))("aria-invalid", ctx.showError("password"))("aria-describedby", ctx.showError("password") ? "login-password-error" : null);
+      \u0275\u0275property("placeholder", \u0275\u0275interpolate(\u0275\u0275pipeBind1(101, 79, "common.password")))("type", ctx.showPassword() ? "text" : "password");
+      \u0275\u0275attribute("aria-label", \u0275\u0275pipeBind1(102, 81, "common.password"))("aria-invalid", ctx.showError("password"))("aria-describedby", ctx.showError("password") ? "login-password-error" : null);
       \u0275\u0275advance(4);
-      \u0275\u0275attribute("aria-pressed", ctx.showPassword())("aria-label", \u0275\u0275pipeBind1(106, 84, ctx.showPassword() ? "login.hidePassword" : "login.showPassword"));
+      \u0275\u0275attribute("aria-pressed", ctx.showPassword())("aria-label", \u0275\u0275pipeBind1(104, 83, ctx.showPassword() ? "login.hidePassword" : "login.showPassword"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional(!ctx.showPassword() ? 107 : -1);
+      \u0275\u0275conditional(!ctx.showPassword() ? 105 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.showPassword() ? 108 : -1);
+      \u0275\u0275conditional(ctx.showPassword() ? 106 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.showError("password") ? 109 : -1);
+      \u0275\u0275conditional(ctx.showError("password") ? 107 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.capsLock() ? 110 : -1);
+      \u0275\u0275conditional(ctx.capsLock() ? 108 : -1);
       \u0275\u0275advance(4);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(115, 86, "login.remember"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(113, 85, "login.remember"), " ");
       \u0275\u0275advance(2);
       \u0275\u0275attribute("aria-expanded", ctx.showForgotHint());
       \u0275\u0275advance();
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(118, 88, "login.forgot"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(116, 87, "login.forgot"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional(ctx.showForgotHint() ? 119 : -1);
+      \u0275\u0275conditional(ctx.showForgotHint() ? 117 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.lockedEmail() ? 120 : -1);
+      \u0275\u0275conditional(ctx.lockedEmail() ? 118 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.sessionExpired() ? 121 : -1);
+      \u0275\u0275conditional(ctx.sessionExpired() ? 119 : -1);
       \u0275\u0275advance();
-      \u0275\u0275conditional(ctx.error() ? 122 : -1);
+      \u0275\u0275conditional(ctx.error() ? 120 : -1);
       \u0275\u0275advance();
       \u0275\u0275property("disabled", ctx.loading());
       \u0275\u0275attribute("aria-busy", ctx.loading());
       \u0275\u0275advance();
-      \u0275\u0275textInterpolate1(" ", ctx.loading() ? \u0275\u0275pipeBind1(125, 90, "login.wait") : \u0275\u0275pipeBind1(126, 92, "login.submit"), " ");
+      \u0275\u0275textInterpolate1(" ", ctx.loading() ? \u0275\u0275pipeBind1(123, 89, "login.wait") : \u0275\u0275pipeBind1(124, 91, "login.submit"), " ");
       \u0275\u0275advance(7);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(132, 94, "login.secure"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(130, 93, "login.secure"));
     }
   }, dependencies: [ReactiveFormsModule, \u0275NgNoValidate, DefaultValueAccessor, CheckboxControlValueAccessor, NgControlStatus, NgControlStatusGroup, FormGroupDirective, FormControlName, TranslatePipe], styles: ['\n\n[_nghost-%COMP%] {\n  display: block;\n}\n.cis-login-shell[_ngcontent-%COMP%] {\n  position: relative;\n  min-height: 100vh;\n  width: 100vw;\n  display: grid;\n  place-items: center;\n  overflow: hidden;\n  padding: 32px;\n  background:\n    linear-gradient(\n      135deg,\n      #332965 0%,\n      #4d3da4 45%,\n      #8476d0 100%);\n}\n.cis-login-shell[_ngcontent-%COMP%]::before {\n  content: "";\n  position: absolute;\n  inset: -15%;\n  background:\n    radial-gradient(\n      45% 45% at 20% 15%,\n      rgba(255, 255, 255, 0.1),\n      transparent 65%);\n  animation: _ngcontent-%COMP%_cis-bgDrift 22s ease-in-out infinite alternate;\n  pointer-events: none;\n}\n@keyframes _ngcontent-%COMP%_cis-bgDrift {\n  0% {\n    transform: translate3d(-2%, -1%, 0) scale(1);\n  }\n  100% {\n    transform: translate3d(2%, 2%, 0) scale(1.06);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-rise {\n  from {\n    opacity: 0;\n    transform: translateY(18px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n.cis-bg-shapes[_ngcontent-%COMP%] {\n  position: absolute;\n  inset: 0;\n  overflow: hidden;\n  pointer-events: none;\n}\n.cis-shape[_ngcontent-%COMP%] {\n  position: absolute;\n  display: block;\n}\n.cis-shape-circle[_ngcontent-%COMP%] {\n  width: 420px;\n  height: 420px;\n  top: -140px;\n  left: -120px;\n  border-radius: 50%;\n  background:\n    radial-gradient(\n      circle at 35% 35%,\n      rgba(201, 127, 96, 0.35),\n      rgba(201, 127, 96, 0.06) 68%);\n  animation: _ngcontent-%COMP%_cis-float 12s ease-in-out infinite;\n}\n.cis-shape-circle-2[_ngcontent-%COMP%] {\n  width: 320px;\n  height: 320px;\n  bottom: -110px;\n  right: -90px;\n  border-radius: 50%;\n  background:\n    radial-gradient(\n      circle at 60% 40%,\n      rgba(245, 218, 191, 0.28),\n      rgba(245, 218, 191, 0.05) 70%);\n  animation: _ngcontent-%COMP%_cis-float 14s ease-in-out infinite reverse;\n}\n.cis-shape-blob[_ngcontent-%COMP%] {\n  width: 260px;\n  height: 260px;\n  top: 12%;\n  right: 8%;\n  border-radius: 42% 58% 62% 38%/46% 42% 58% 54%;\n  background: rgba(255, 255, 255, 0.08);\n  animation: _ngcontent-%COMP%_cis-morph 16s ease-in-out infinite;\n}\n.cis-shape-blob-2[_ngcontent-%COMP%] {\n  width: 200px;\n  height: 200px;\n  bottom: 14%;\n  left: 6%;\n  border-radius: 58% 42% 40% 60%/50% 58% 42% 50%;\n  border: 2px solid rgba(245, 218, 191, 0.28);\n  animation: _ngcontent-%COMP%_cis-morph 18s ease-in-out infinite reverse, _ngcontent-%COMP%_cis-float 11s ease-in-out infinite;\n}\n.cis-shape-ring[_ngcontent-%COMP%] {\n  width: 120px;\n  height: 120px;\n  top: 58%;\n  left: 44%;\n  border-radius: 50%;\n  border: 14px solid rgba(255, 255, 255, 0.07);\n  animation: _ngcontent-%COMP%_cis-spin 24s linear infinite;\n}\n.cis-shape-dot[_ngcontent-%COMP%] {\n  width: 16px;\n  height: 16px;\n  top: 26%;\n  left: 38%;\n  border-radius: 50%;\n  background: rgba(245, 218, 191, 0.55);\n  box-shadow:\n    60px 90px 0 -4px rgba(255, 255, 255, 0.3),\n    140px -60px 0 -6px rgba(245, 218, 191, 0.4),\n    -80px 160px 0 -5px rgba(245, 218, 191, 0.35);\n  animation: _ngcontent-%COMP%_cis-float 9s ease-in-out infinite;\n}\n@keyframes _ngcontent-%COMP%_cis-float {\n  0%, 100% {\n    transform: translate(0, 0);\n  }\n  50% {\n    transform: translate(18px, -24px);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-morph {\n  0%, 100% {\n    border-radius: 42% 58% 62% 38%/46% 42% 58% 54%;\n    transform: rotate(0deg);\n  }\n  50% {\n    border-radius: 58% 42% 40% 60%/54% 58% 42% 46%;\n    transform: rotate(14deg);\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-spin {\n  to {\n    transform: rotate(360deg);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-shape[_ngcontent-%COMP%], \n   .cis-login-shell[_ngcontent-%COMP%]::before, \n   .cis-form-content[_ngcontent-%COMP%], \n   .cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%], \n   .cis-module[_ngcontent-%COMP%], \n   .cis-brand-eyebrow[_ngcontent-%COMP%], \n   .cis-brand-title[_ngcontent-%COMP%], \n   .cis-brand-desc[_ngcontent-%COMP%], \n   .cis-brand-logo[_ngcontent-%COMP%] {\n    animation: none !important;\n  }\n}\n.cis-top-actions[_ngcontent-%COMP%] {\n  position: fixed;\n  top: max(20px, env(safe-area-inset-top));\n  right: max(20px, env(safe-area-inset-right));\n  z-index: 10;\n  display: flex;\n  align-items: center;\n  gap: 8px;\n}\n.cis-lang-toggle[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 4px;\n  border: 1px solid rgba(255, 255, 255, 0.25);\n  border-radius: 999px;\n  padding: 4px;\n  background: rgba(26, 5, 8, 0.35);\n  -webkit-backdrop-filter: blur(8px);\n  backdrop-filter: blur(8px);\n}\n.cis-lang-toggle[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  min-width: 44px;\n  min-height: 32px;\n  border: 0;\n  border-radius: 999px;\n  background: transparent;\n  color: rgba(255, 255, 255, 0.72);\n  font-size: 12px;\n  font-weight: 800;\n  letter-spacing: 0.04em;\n}\n.cis-lang-toggle[_ngcontent-%COMP%]   button.active[_ngcontent-%COMP%] {\n  background: #ffffff;\n  color: #4d3da4;\n}\n.cis-theme-toggle[_ngcontent-%COMP%] {\n  display: grid;\n  place-items: center;\n  width: 42px;\n  height: 42px;\n  border: 1px solid rgba(255, 255, 255, 0.25);\n  border-radius: 50%;\n  background: rgba(26, 5, 8, 0.35);\n  -webkit-backdrop-filter: blur(8px);\n  backdrop-filter: blur(8px);\n  color: #ffffff;\n  transition: background 160ms ease, transform 160ms ease;\n}\n.cis-theme-toggle[_ngcontent-%COMP%]:hover {\n  background: rgba(26, 5, 8, 0.55);\n  transform: translateY(-1px);\n}\n.cis-theme-toggle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 19px;\n  height: 19px;\n}\n.cis-login-split[_ngcontent-%COMP%] {\n  position: relative;\n  z-index: 1;\n  display: grid;\n  grid-template-columns: 1fr auto 1fr;\n  align-items: stretch;\n  width: min(1080px, 100%);\n  min-height: 560px;\n}\n.cis-divider[_ngcontent-%COMP%] {\n  width: 1px;\n  margin: 0 8px;\n  background:\n    linear-gradient(\n      180deg,\n      transparent,\n      rgba(255, 255, 255, 0.4) 20%,\n      rgba(255, 255, 255, 0.4) 80%,\n      transparent);\n}\n.cis-form-side[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 48px 56px;\n}\n.cis-form-content[_ngcontent-%COMP%] {\n  width: 100%;\n  max-width: 380px;\n  padding: 34px 32px 26px;\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 22px;\n  background: rgba(255, 255, 255, 0.07);\n  -webkit-backdrop-filter: blur(16px);\n  backdrop-filter: blur(16px);\n  box-shadow: 0 24px 60px rgba(24, 12, 48, 0.28);\n  animation: _ngcontent-%COMP%_cis-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%] {\n  animation: _ngcontent-%COMP%_cis-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(2), \n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(3) {\n  animation-delay: 0.07s;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(4), \n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(5) {\n  animation-delay: 0.14s;\n}\n.cis-login-form[_ngcontent-%COMP%]    > *[_ngcontent-%COMP%]:nth-child(n+6) {\n  animation-delay: 0.21s;\n}\n.cis-form-heading[_ngcontent-%COMP%] {\n  margin-bottom: 30px;\n}\n.cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n  margin: 0;\n  color: #ffffff;\n  font-size: clamp(36px, 4vw, 50px);\n  font-weight: 900;\n  letter-spacing: -0.04em;\n  line-height: 1.05;\n}\n.cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 10px 0 0;\n  color: rgba(255, 255, 255, 0.78);\n  font-size: 14px;\n  font-weight: 600;\n}\n.cis-login-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 14px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 100%;\n  height: 68px;\n  border: 1px solid rgba(255, 255, 255, 0.28);\n  border-radius: 22px;\n  padding: 0 16px;\n  background: rgba(255, 255, 255, 0.1);\n  color: #ffffff;\n  font-size: 14px;\n  outline: none;\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  transition:\n    border-color 160ms ease,\n    box-shadow 160ms ease,\n    background 160ms ease;\n}\n.cis-input-icon[_ngcontent-%COMP%] {\n  position: relative;\n  display: block;\n}\n.cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n.cis-field-icon[_ngcontent-%COMP%] {\n  position: absolute;\n  left: 15px;\n  top: 50%;\n  width: 17px;\n  height: 17px;\n  transform: translateY(-50%);\n  color: rgba(255, 255, 255, 0.55);\n  pointer-events: none;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.cis-input-icon[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  padding-left: 44px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n  color: rgba(255, 255, 255, 0.6);\n}\n.cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n  border-color: rgba(255, 255, 255, 0.75);\n  background: rgba(255, 255, 255, 0.16);\n  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.12);\n}\n.cis-field[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n}\n.cis-login-form[_ngcontent-%COMP%]   input[aria-invalid=true][_ngcontent-%COMP%] {\n  border-color: rgba(254, 202, 202, 0.85);\n}\n.cis-field-error[_ngcontent-%COMP%], \n.cis-field-hint[_ngcontent-%COMP%] {\n  padding-left: 4px;\n  font-size: 12px;\n  font-weight: 600;\n}\n.cis-field-error[_ngcontent-%COMP%] {\n  color: #fecaca;\n}\n.cis-field-hint[_ngcontent-%COMP%] {\n  color: #fde68a;\n}\n.cis-locked-email[_ngcontent-%COMP%] {\n  overflow: hidden;\n  color: #ffffff !important;\n  font-weight: 700 !important;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n}\n.cis-password-field[_ngcontent-%COMP%] {\n  position: relative;\n}\n.cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  padding-right: 48px;\n}\n.cis-password-toggle[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 50%;\n  right: 14px;\n  display: grid;\n  place-items: center;\n  width: 26px;\n  height: 26px;\n  border: 0;\n  background: transparent;\n  color: rgba(255, 255, 255, 0.72);\n  transform: translateY(-50%);\n}\n.cis-password-toggle[_ngcontent-%COMP%]:hover {\n  color: #ffffff;\n}\n.cis-password-toggle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 17px;\n  height: 17px;\n}\n.cis-form-actions[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  color: rgba(255, 255, 255, 0.78);\n  font-size: 12px;\n}\n.cis-form-actions[_ngcontent-%COMP%]   label[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n}\n.cis-form-actions[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%] {\n  accent-color: #e3dff6;\n}\n.cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  border: 0;\n  background: transparent;\n  color: #e3dff6;\n  font-weight: 700;\n}\n.cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%]:hover {\n  text-decoration: underline;\n}\n.cis-switch-account[_ngcontent-%COMP%] {\n  border: 0;\n  background: transparent;\n  color: #e3dff6;\n  font-size: 12px;\n  font-weight: 700;\n  text-align: center;\n}\n.cis-switch-account[_ngcontent-%COMP%]:hover {\n  text-decoration: underline;\n}\n.cis-error[_ngcontent-%COMP%] {\n  padding: 10px 14px;\n  border-radius: 12px;\n  background: rgba(254, 202, 202, 0.16);\n  border: 1px solid rgba(254, 202, 202, 0.35);\n  color: #fecaca;\n  font-size: 13px;\n  font-weight: 600;\n}\n.cis-session-notice[_ngcontent-%COMP%] {\n  padding: 10px 14px;\n  border-radius: 12px;\n  background: rgba(254, 243, 199, 0.16);\n  border: 1px solid rgba(254, 243, 199, 0.35);\n  color: #fde68a;\n  font-size: 13px;\n  font-weight: 600;\n}\n.cis-submit[_ngcontent-%COMP%] {\n  position: relative;\n  overflow: hidden;\n  height: 50px;\n  border: 0;\n  border-radius: 999px;\n  background:\n    linear-gradient(\n      135deg,\n      #8476d0 0%,\n      #5d4bbf 100%);\n  color: #ffffff;\n  font-size: 14px;\n  font-weight: 900;\n  box-shadow: 0 15px 30px rgba(26, 5, 8, 0.35);\n  transition:\n    transform 160ms ease,\n    box-shadow 160ms ease,\n    filter 160ms ease;\n}\n.cis-submit[_ngcontent-%COMP%]::after {\n  content: "";\n  position: absolute;\n  top: 0;\n  left: -80%;\n  width: 50%;\n  height: 100%;\n  background:\n    linear-gradient(\n      100deg,\n      transparent,\n      rgba(255, 255, 255, 0.35),\n      transparent);\n  transform: skewX(-20deg);\n  transition: left 0.6s ease;\n}\n.cis-submit[_ngcontent-%COMP%]:hover:not(:disabled) {\n  filter: brightness(1.06);\n  transform: translateY(-2px);\n}\n.cis-submit[_ngcontent-%COMP%]:hover:not(:disabled)::after {\n  left: 130%;\n}\n.cis-submit[_ngcontent-%COMP%]:disabled {\n  cursor: not-allowed;\n  opacity: 0.6;\n}\n.cis-form-note[_ngcontent-%COMP%] {\n  margin-top: 20px;\n  color: rgba(255, 255, 255, 0.62);\n  font-size: 12px;\n  text-align: center;\n}\n.cis-brand-side[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  padding: 48px 56px;\n}\n.cis-brand-inner[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  align-items: center;\n  gap: 14px;\n  text-align: center;\n}\n.cis-brand-logo[_ngcontent-%COMP%] {\n  display: block;\n  height: 84px;\n  width: auto;\n  max-width: 100%;\n  object-fit: contain;\n  filter: drop-shadow(0 10px 24px rgba(26, 5, 8, 0.4));\n}\n.cis-brand-eyebrow[_ngcontent-%COMP%], \n.cis-brand-title[_ngcontent-%COMP%], \n.cis-brand-desc[_ngcontent-%COMP%] {\n  animation: _ngcontent-%COMP%_cis-rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;\n}\n.cis-brand-eyebrow[_ngcontent-%COMP%] {\n  margin: 0;\n  color: rgba(245, 218, 191, 0.85);\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.28em;\n  text-transform: uppercase;\n}\n.cis-brand-title[_ngcontent-%COMP%] {\n  margin: 0;\n  color: #fff;\n  font-size: clamp(18px, 2vw, 24px);\n  font-weight: 800;\n  animation-delay: 0.06s;\n}\n.cis-brand-desc[_ngcontent-%COMP%] {\n  margin: 12px 0 0;\n  color: rgba(255, 255, 255, 0.72);\n  font-size: 13.5px;\n  font-weight: 500;\n  line-height: 1.6;\n  animation-delay: 0.12s;\n}\n.cis-modules[_ngcontent-%COMP%] {\n  margin-top: 26px;\n  display: flex;\n  flex-wrap: wrap;\n  justify-content: center;\n  gap: 9px;\n}\n.cis-module[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  padding: 7px 13px;\n  border: 1px solid rgba(255, 255, 255, 0.16);\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.08);\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  color: rgba(255, 255, 255, 0.88);\n  font-size: 12px;\n  font-weight: 700;\n  animation: _ngcontent-%COMP%_cis-rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;\n  transition: all 160ms ease;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(2), \n.cis-module[_ngcontent-%COMP%]:nth-child(3) {\n  animation-delay: 0.15s;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(4), \n.cis-module[_ngcontent-%COMP%]:nth-child(5) {\n  animation-delay: 0.22s;\n}\n.cis-module[_ngcontent-%COMP%]:nth-child(n+6) {\n  animation-delay: 0.29s;\n}\n.cis-module[_ngcontent-%COMP%]:hover {\n  background: rgba(255, 255, 255, 0.16);\n  border-color: rgba(255, 255, 255, 0.32);\n  transform: translateY(-2px);\n}\n.cis-module[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 15px;\n  height: 15px;\n  flex-shrink: 0;\n  color: #f5dabf;\n}\n.cis-contact[_ngcontent-%COMP%] {\n  margin-top: 28px;\n  display: grid;\n  gap: 10px;\n  justify-items: center;\n}\n.cis-contact-label[_ngcontent-%COMP%] {\n  color: #e3dff6;\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.16em;\n  text-transform: uppercase;\n}\n.cis-contact-link[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  color: #ffffff;\n  font-size: 13px;\n  font-weight: 600;\n  text-decoration: none;\n  opacity: 0.92;\n}\n.cis-contact-link[_ngcontent-%COMP%]:hover {\n  opacity: 1;\n  text-decoration: underline;\n}\n.cis-contact-link[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 16px;\n  height: 16px;\n  flex-shrink: 0;\n}\n.dark[_nghost-%COMP%]   .cis-login-shell[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-shell[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      135deg,\n      #17123a 0%,\n      #2a2160 45%,\n      #3d2a7a 100%);\n}\n.dark[_nghost-%COMP%]   .cis-form-content[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-content[_ngcontent-%COMP%] {\n  background: rgba(12, 10, 28, 0.55);\n  border-color: rgba(255, 255, 255, 0.12);\n  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);\n}\n.dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n.dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  background: rgba(255, 255, 255, 0.06);\n  border-color: rgba(255, 255, 255, 0.18);\n}\n.dark[_nghost-%COMP%]   .cis-module[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-module[_ngcontent-%COMP%] {\n  background: rgba(255, 255, 255, 0.05);\n  border-color: rgba(255, 255, 255, 0.12);\n}\n.dark[_nghost-%COMP%]   .cis-lang-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-lang-toggle[_ngcontent-%COMP%], \n.dark[_nghost-%COMP%]   .cis-theme-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-theme-toggle[_ngcontent-%COMP%] {\n  background: rgba(0, 0, 0, 0.4);\n}\n@media (max-width: 860px) {\n  .cis-login-shell[_ngcontent-%COMP%] {\n    padding: 18px;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    font-size: 16px;\n  }\n  .cis-login-split[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n    min-height: auto;\n    gap: 0;\n  }\n  .cis-divider[_ngcontent-%COMP%] {\n    width: auto;\n    height: 1px;\n    margin: 8px 0;\n    background:\n      linear-gradient(\n        90deg,\n        transparent,\n        rgba(255, 255, 255, 0.4) 20%,\n        rgba(255, 255, 255, 0.4) 80%,\n        transparent);\n  }\n  .cis-form-side[_ngcontent-%COMP%] {\n    padding: 40px 28px 30px;\n    order: 1;\n  }\n  .cis-brand-side[_ngcontent-%COMP%] {\n    padding: 30px 28px 40px;\n    order: 2;\n  }\n  .cis-brand-logo[_ngcontent-%COMP%] {\n    height: 60px;\n  }\n  .cis-form-content[_ngcontent-%COMP%] {\n    padding: 26px 20px 20px;\n    max-width: 100%;\n  }\n}\n.cis-form-mobile-logo[_ngcontent-%COMP%], \n.cis-submit-arrow[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-brand-side[_ngcontent-%COMP%], \n   .cis-divider[_ngcontent-%COMP%], \n   .cis-top-actions[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-login-shell[_ngcontent-%COMP%] {\n    padding: 26px 20px;\n    background:\n      linear-gradient(\n        160deg,\n        #f7faff 0%,\n        #eef4ff 55%,\n        #e9f0fd 100%);\n  }\n  .cis-shape-circle[_ngcontent-%COMP%] {\n    background:\n      radial-gradient(\n        circle at 35% 35%,\n        rgba(93, 75, 191, 0.14),\n        rgba(93, 75, 191, 0.03) 68%);\n  }\n  .cis-shape-circle-2[_ngcontent-%COMP%] {\n    background:\n      radial-gradient(\n        circle at 60% 40%,\n        rgba(132, 118, 208, 0.16),\n        rgba(132, 118, 208, 0.03) 70%);\n  }\n  .cis-shape-blob[_ngcontent-%COMP%] {\n    background: rgba(93, 75, 191, 0.05);\n  }\n  .cis-shape-blob-2[_ngcontent-%COMP%] {\n    border-color: rgba(93, 75, 191, 0.18);\n  }\n  .cis-shape-ring[_ngcontent-%COMP%] {\n    border-color: rgba(93, 75, 191, 0.09);\n  }\n  .cis-shape-dot[_ngcontent-%COMP%] {\n    background: rgba(93, 75, 191, 0.35);\n    box-shadow:\n      60px 90px 0 -4px rgba(93, 75, 191, 0.22),\n      140px -60px 0 -6px rgba(93, 75, 191, 0.28),\n      -80px 160px 0 -5px rgba(93, 75, 191, 0.2);\n  }\n  .cis-login-split[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .cis-form-side[_ngcontent-%COMP%] {\n    padding: 0;\n  }\n  .cis-form-content[_ngcontent-%COMP%] {\n    margin-inline: auto;\n    padding: 0 4px;\n    border: 0;\n    background: transparent;\n    box-shadow: none;\n    -webkit-backdrop-filter: none;\n    backdrop-filter: none;\n    animation: cis-pop 0.6s cubic-bezier(0.22, 1.2, 0.36, 1) both;\n  }\n  @keyframes cis-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.92) translateY(18px);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1) translateY(0);\n    }\n  }\n  .cis-form-mobile-logo[_ngcontent-%COMP%] {\n    display: block;\n    box-sizing: border-box;\n    width: 96px;\n    height: 96px;\n    margin: 0 auto 20px;\n    padding: 20px;\n    border-radius: 30px;\n    background: #ffffff;\n    box-shadow: 0 18px 40px rgba(93, 75, 191, 0.2), 0 2px 8px rgba(15, 23, 42, 0.06);\n  }\n  .cis-form-heading[_ngcontent-%COMP%] {\n    margin-bottom: 26px;\n    text-align: center;\n  }\n  .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    color: #17203a;\n    font-size: 30px;\n  }\n  .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    color: #64748b;\n    font-size: 12.5px;\n    letter-spacing: 0.1em;\n  }\n  .cis-locked-email[_ngcontent-%COMP%] {\n    color: #17203a !important;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    height: 62px;\n    border-color: rgba(255, 255, 255, 0.9);\n    border-radius: 22px;\n    background: #f7faff;\n    color: #17203a;\n    box-shadow:\n      7px 7px 14px rgba(163, 177, 198, 0.4),\n      -7px -7px 14px rgba(255, 255, 255, 0.95),\n      inset 0 1px 0 rgba(255, 255, 255, 0.8);\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n    color: #8ca3c0;\n  }\n  .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n    border-color: #8fb6ff;\n    background: #f7faff;\n    box-shadow:\n      7px 7px 14px rgba(163, 177, 198, 0.4),\n      -7px -7px 14px rgba(255, 255, 255, 0.95),\n      0 0 0 4px rgba(124, 156, 255, 0.22);\n  }\n  .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n   .cis-field-icon[_ngcontent-%COMP%] {\n    color: #7c93b0;\n  }\n  .cis-password-toggle[_ngcontent-%COMP%] {\n    color: #7d8aa0;\n  }\n  .cis-password-toggle[_ngcontent-%COMP%]:hover {\n    color: #5d4bbf;\n  }\n  .cis-form-actions[_ngcontent-%COMP%] {\n    color: #475569;\n  }\n  .cis-form-actions[_ngcontent-%COMP%]   input[type=checkbox][_ngcontent-%COMP%] {\n    accent-color: #5d4bbf;\n  }\n  .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .cis-switch-account[_ngcontent-%COMP%] {\n    color: #5d4bbf;\n  }\n  .cis-field[_ngcontent-%COMP%] {\n    position: relative;\n    padding-bottom: 18px;\n  }\n  .cis-field-error[_ngcontent-%COMP%] {\n    position: absolute;\n    top: calc(100% - 18px);\n    left: 14px;\n    color: #dc2626;\n  }\n  .cis-field-hint[_ngcontent-%COMP%] {\n    color: #b45309;\n  }\n  .cis-error[_ngcontent-%COMP%] {\n    border-color: #fecaca;\n    background: #fef2f2;\n    color: #dc2626;\n  }\n  .cis-session-notice[_ngcontent-%COMP%] {\n    border-color: #fde68a;\n    background: #fffbeb;\n    color: #b45309;\n  }\n  .cis-login-form[_ngcontent-%COMP%] {\n    gap: 8px;\n  }\n  .cis-submit[_ngcontent-%COMP%] {\n    height: 54px;\n    box-shadow: none;\n  }\n  .cis-submit-arrow[_ngcontent-%COMP%] {\n    position: absolute;\n    top: 50%;\n    right: 7px;\n    display: grid;\n    place-items: center;\n    width: 38px;\n    height: 38px;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.22);\n    transform: translateY(-50%);\n  }\n  .cis-submit-arrow[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 18px;\n    height: 18px;\n  }\n  .cis-form-note[_ngcontent-%COMP%] {\n    color: #8b98ad;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    color: #ffffff;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.78);\n  }\n  .dark[_nghost-%COMP%]   .cis-locked-email[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-locked-email[_ngcontent-%COMP%] {\n    color: #ffffff !important;\n  }\n  .dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[type=email][_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n    color: #ffffff;\n    border-color: rgba(255, 255, 255, 0.1);\n    background: rgba(255, 255, 255, 0.05);\n    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.35), -4px -4px 10px rgba(255, 255, 255, 0.04);\n  }\n  .dark[_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, .dark   [_nghost-%COMP%]   .cis-login-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, \n   .dark[_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder, .dark   [_nghost-%COMP%]   .cis-password-field[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::placeholder {\n    color: rgba(255, 255, 255, 0.6);\n  }\n  .dark[_nghost-%COMP%]   .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-input-icon[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-field-icon[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-icon[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.55);\n  }\n  .dark[_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.72);\n  }\n  .dark[_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%]:hover, .dark   [_nghost-%COMP%]   .cis-password-toggle[_ngcontent-%COMP%]:hover {\n    color: #ffffff;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.78);\n  }\n  .dark[_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-actions[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .dark[_nghost-%COMP%]   .cis-switch-account[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-switch-account[_ngcontent-%COMP%] {\n    color: #e3dff6;\n  }\n  .dark[_nghost-%COMP%]   .cis-field-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-error[_ngcontent-%COMP%] {\n    color: #fecaca;\n  }\n  .dark[_nghost-%COMP%]   .cis-field-hint[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-field-hint[_ngcontent-%COMP%] {\n    color: #fde68a;\n  }\n  .dark[_nghost-%COMP%]   .cis-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-error[_ngcontent-%COMP%] {\n    border-color: rgba(254, 202, 202, 0.35);\n    background: rgba(254, 202, 202, 0.16);\n    color: #fecaca;\n  }\n  .dark[_nghost-%COMP%]   .cis-session-notice[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-session-notice[_ngcontent-%COMP%] {\n    border-color: rgba(254, 243, 199, 0.35);\n    background: rgba(254, 243, 199, 0.16);\n    color: #fde68a;\n  }\n  .dark[_nghost-%COMP%]   .cis-form-note[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-note[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.62);\n  }\n  .dark[_nghost-%COMP%]   .cis-form-mobile-logo[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-form-mobile-logo[_ngcontent-%COMP%] {\n    background: rgba(255, 255, 255, 0.1);\n    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);\n  }\n}\n/*# sourceMappingURL=login.page.css.map */'] });
 };
@@ -979,7 +974,6 @@ var LoginPage = class _LoginPage {
     <section class="cis-brand-side">
       <div class="cis-brand-inner">
         <img [src]="branding().logoData ?? '/NABO.png'" [alt]="branding().title" class="cis-brand-logo" />
-        <p class="cis-brand-eyebrow">{{ branding().title }}</p>
         <h2 class="cis-brand-title">Sales &amp; Management System</h2>
         <p class="cis-brand-desc">{{ 'login.brandDesc' | translate }}</p>
 
@@ -4156,7 +4150,7 @@ var ShellLayout = class _ShellLayout {
         return ctx.onEscape();
       }, \u0275\u0275resolveDocument);
     }
-  }, features: [\u0275\u0275ProvidersFeature([CalendarService]), \u0275\u0275HostDirectivesFeature([ResponsiveTablesDirective])], decls: 26, vars: 31, consts: [[1, "min-h-screen", "bg-slate-50", "dark:bg-slate-900"], [1, "grid", "min-h-screen", "grid-cols-1", 3, "ngClass"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "cdkTrapFocus", "cdkTrapFocusAutoCapture", "cis-sidebar-open", "ngClass"], [1, "cis-system", "flex", "min-h-screen", "flex-col", "p-4", "lg:p-6", "dark:bg-slate-900", 3, "click"], [3, "toggleSidebar", "toggleNotifications", "toggleUserMenu", "toggleLangMenu", "toggleBranchMenu", "closeMenus", "logout", "changePassword", "resetUserPassword", "user", "isAuthed", "showSidebarToggle", "sidebarOpen", "notificationsCount", "canViewAlerts", "notificationsOpen", "userMenuOpen", "langMenuOpen", "branchMenuOpen"], [1, "flex-1"], [1, "mt-8", "text-center", "text-xs", "text-slate-500", "dark:text-slate-400"], ["aria-label", "Mobile navigation", 1, "cis-bottom-nav"], ["routerLink", "/home", "routerLinkActive", "cis-bottom-active", "ariaCurrentWhenActive", "page", "aria-label", "Home", 1, "cis-tab-home", 3, "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["d", "m3 10 9-7 9 7v10H3V10Z"], ["d", "M9 20v-7h6v7"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter", 3, "cis-bottom-active"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab", 3, "cis-bottom-active"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory", 3, "cis-bottom-active"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-[70]"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden", 3, "click"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "mouseenter", "mouseleave", "cdkTrapFocus", "cdkTrapFocusAutoCapture", "ngClass"], ["aria-hidden", "true", 1, "mx-auto", "mb-1", "mt-2", "h-1.5", "w-10", "shrink-0", "rounded-full", "bg-white/30", "lg:hidden"], ["type", "button", "aria-label", "Close navigation", "cdkFocusInitial", "", 1, "mb-2", "ml-auto", "flex", "h-11", "w-11", "items-center", "justify-center", "rounded-xl", "hover:bg-white/15", "lg:hidden", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-5", "w-5"], ["d", "m6 6 12 12M6 18 18 6"], [1, "cis-brand", "flex", "flex-col", "items-center", "justify-center", "gap-1.5", "py-5"], ["routerLink", "/home", 1, "block"], ["alt", "NABOO", 1, "h-9", "w-auto", "object-contain", 3, "src"], [1, "text-[11px]", "font-medium", "text-white/70"], [1, "mx-1", "border-0", "border-t", "border-white/20"], [1, "mt-4", "grid", "gap-1"], ["routerLink", "/dashboard", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 11l9-8 9 8v10a2 2 0 01-2 2H5a2 2 0 01-2-2V11z"], ["routerLink", "/counter", "routerLinkActive", "cis-nav-active", "ariaCurrentWhenActive", "page", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15"], [1, "relative"], [1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", "cursor-pointer", 3, "keydown.enter", "click", "routerLink", "ngClass"], [1, "relative", "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform", "duration-200", 3, "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 5l7 7-7 7"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden"], ["routerLink", "/inventory", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/stock-movements", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/transfers", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/purchasing", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click", "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["aria-hidden", "true", "viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform"], ["d", "m9 5 7 7-7 7"], ["routerLink", "/returns", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/reports", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/branches", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/settings", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "mt-auto", "pt-6"], [1, "text-center", "text-[11px]", "text-purple-100/90"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-4", "w-4"], ["d", "M5 3h14v12H5zM8 6h8M8 10h2m4 0h2M3 15h18v6H3zM9 18h6"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block", 3, "click"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden", 3, "click"], [1, "border-b", "border-slate-100", "dark:border-slate-700", "px-4", "py-3"], [1, "text-xs", "font-bold", "uppercase", "tracking-wider", "text-slate-400", "dark:text-slate-500"], [1, "grid", "gap-0.5", "p-2"], ["routerLink", "/product-dashboard", 1, "rounded-lg", "px-3", "py-2", "text-sm", "font-semibold", "text-primary-700", "dark:text-primary-200"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-purple-600", "dark:text-purple-400"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600", "dark:text-emerald-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-rose-600", "dark:text-rose-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l6-6m-5.5-.5h.01M14.5 13.5h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-amber-600", "dark:text-amber-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], [1, "absolute", "-right-1", "-top-1", "grid", "h-4", "min-w-4", "place-items-center", "rounded-full", "bg-red-500", "px-0.5", "text-[9px]", "font-bold", "leading-none", "text-white", "ring-2", "ring-primary-500"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "grid", "w-56", "gap-0.5", "rounded-xl", "bg-white", "p-2", "text-sm", "text-slate-700", "shadow-xl", "ring-1", "ring-slate-200", "dark:bg-slate-800", "dark:text-slate-300", "dark:ring-slate-700"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["routerLink", "/calendar", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"], ["routerLink", "/users", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-pink-600", "dark:text-pink-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"], ["routerLink", "/roles", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-violet-600", "dark:text-violet-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9l1.5-5h15L21 9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9h18M9 21v-7h6v7"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab"], [1, "cis-fab-circle"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory"], ["d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], [1, "cis-bottom-badge"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], ["type", "password", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "input", "value"], [1, "text-sm", "text-red-700", "dark:text-red-400"], [1, "text-sm", "text-emerald-700", "dark:text-emerald-400"], [1, "mt-1", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-purple-600", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "change", "value"], ["value", ""], [3, "value"], [1, "absolute", "inset-0", "bg-slate-900/50"], ["role", "alertdialog", "aria-modal", "true", 1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-6", "text-center", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "mx-auto", "flex", "h-12", "w-12", "items-center", "justify-center", "rounded-full", "bg-amber-100", "text-amber-600", "dark:bg-amber-500/15", "dark:text-amber-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", 1, "h-6", "w-6"], ["cx", "12", "cy", "12", "r", "10"], ["d", "M12 6v6l4 2"], [1, "mt-3", "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-sm", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "mt-5", "w-full", "rounded-xl", "bg-purple-600", "px-4", "py-2.5", "text-sm", "font-semibold", "text-white", "hover:bg-purple-700", 3, "click"]], template: function ShellLayout_Template(rf, ctx) {
+  }, features: [\u0275\u0275ProvidersFeature([CalendarService]), \u0275\u0275HostDirectivesFeature([ResponsiveTablesDirective])], decls: 26, vars: 31, consts: [[1, "min-h-screen", "bg-slate-50", "dark:bg-slate-900"], [1, "grid", "min-h-screen", "grid-cols-1", 3, "ngClass"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "cdkTrapFocus", "cdkTrapFocusAutoCapture", "cis-sidebar-open", "ngClass"], [1, "cis-system", "flex", "min-h-screen", "flex-col", "p-4", "lg:p-6", "dark:bg-slate-900", 3, "click"], [3, "toggleSidebar", "toggleNotifications", "toggleUserMenu", "toggleLangMenu", "toggleBranchMenu", "closeMenus", "logout", "changePassword", "resetUserPassword", "user", "isAuthed", "showSidebarToggle", "sidebarOpen", "notificationsCount", "canViewAlerts", "notificationsOpen", "userMenuOpen", "langMenuOpen", "branchMenuOpen"], [1, "flex-1"], [1, "mt-8", "hidden", "text-center", "text-xs", "text-slate-500", "dark:text-slate-400", "lg:block"], ["aria-label", "Mobile navigation", 1, "cis-bottom-nav"], ["routerLink", "/home", "routerLinkActive", "cis-bottom-active", "ariaCurrentWhenActive", "page", "aria-label", "Home", 1, "cis-tab-home", 3, "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["d", "m3 10 9-7 9 7v10H3V10Z"], ["d", "M9 20v-7h6v7"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter", 3, "cis-bottom-active"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab", 3, "cis-bottom-active"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory", 3, "cis-bottom-active"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu", 3, "cis-bottom-active"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-50"], [1, "cis-modal-overlay", "fixed", "inset-0", "z-[70]"], [1, "fixed", "inset-0", "z-40", "bg-slate-900/40", "lg:hidden", 3, "click"], ["id", "main-sidebar", "aria-label", "Main navigation", 1, "cis-sidebar", "z-50", "flex", "flex-col", "bg-primary-500", "dark:bg-primary-900", "text-white", "p-4", 3, "mouseenter", "mouseleave", "cdkTrapFocus", "cdkTrapFocusAutoCapture", "ngClass"], ["aria-hidden", "true", 1, "mx-auto", "mb-1", "mt-2", "h-1.5", "w-10", "shrink-0", "rounded-full", "bg-white/30", "lg:hidden"], ["type", "button", "aria-label", "Close navigation", "cdkFocusInitial", "", 1, "mb-2", "ml-auto", "flex", "h-11", "w-11", "items-center", "justify-center", "rounded-xl", "hover:bg-white/15", "lg:hidden", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-5", "w-5"], ["d", "m6 6 12 12M6 18 18 6"], [1, "cis-brand", "flex", "flex-col", "items-center", "justify-center", "gap-1.5", "py-5"], ["routerLink", "/home", 1, "block"], ["alt", "NABOO", 1, "h-9", "w-auto", "object-contain", 3, "src"], [1, "text-[11px]", "font-medium", "text-white/70"], [1, "mx-1", "border-0", "border-t", "border-white/20"], [1, "mt-4", "grid", "gap-1"], ["routerLink", "/dashboard", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 11l9-8 9 8v10a2 2 0 01-2 2H5a2 2 0 01-2-2V11z"], ["routerLink", "/counter", "routerLinkActive", "cis-nav-active", "ariaCurrentWhenActive", "page", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15"], [1, "relative"], [1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", "cursor-pointer", 3, "keydown.enter", "click", "routerLink", "ngClass"], [1, "relative", "grid", "h-8", "w-8", "place-items-center", "rounded-lg", "bg-white/5", "ring-1", "ring-white/10"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform", "duration-200", 3, "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 5l7 7-7 7"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden"], ["routerLink", "/inventory", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/stock-movements", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/transfers", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/purchasing", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click", "ngClass"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "grid", "w-full", "grid-cols-[44px_1fr_auto]", "items-center", "rounded-xl", "px-3", "py-2", "text-left", "text-sm", "text-white/90", "hover:bg-white/15", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["aria-hidden", "true", "viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "transition-transform"], ["d", "m9 5 7 7-7 7"], ["routerLink", "/returns", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/reports", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/branches", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], ["routerLink", "/settings", "routerLinkActive", "cis-nav-active", 1, "grid", "grid-cols-[44px_1fr]", "items-center", "rounded-xl", "px-3", "py-2", "text-sm", "text-white/90", "hover:bg-white/15", 3, "routerLinkActiveOptions"], [1, "mt-auto", "pt-6", "hidden", "lg:block"], [1, "text-center", "text-[11px]", "text-purple-100/90"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-4", "w-4"], ["d", "M5 3h14v12H5zM8 6h8M8 10h2m4 0h2M3 15h18v6H3zM9 18h6"], [1, "fixed", "inset-0", "z-[60]", "hidden", "lg:block", 3, "click"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "w-56", "rounded-xl", "bg-white", "dark:bg-slate-800", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", "overflow-hidden", 3, "click"], [1, "border-b", "border-slate-100", "dark:border-slate-700", "px-4", "py-3"], [1, "text-xs", "font-bold", "uppercase", "tracking-wider", "text-slate-400", "dark:text-slate-500"], [1, "grid", "gap-0.5", "p-2"], ["routerLink", "/product-dashboard", 1, "rounded-lg", "px-3", "py-2", "text-sm", "font-semibold", "text-primary-700", "dark:text-primary-200"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/products", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-purple-600", "dark:text-purple-400"], ["routerLink", "/categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-emerald-600", "dark:text-emerald-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 6h16M4 12h16M4 18h16"], ["routerLink", "/discounts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-rose-600", "dark:text-rose-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l6-6m-5.5-.5h.01M14.5 13.5h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"], ["routerLink", "/expiry-alerts", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-amber-600", "dark:text-amber-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], [1, "absolute", "-right-1", "-top-1", "grid", "h-4", "min-w-4", "place-items-center", "rounded-full", "bg-red-500", "px-0.5", "text-[9px]", "font-bold", "leading-none", "text-white", "ring-2", "ring-primary-500"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/my-sales", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], [1, "cis-sidebar-flyout", "absolute", "left-full", "top-0", "z-[61]", "ml-2", "grid", "w-56", "gap-0.5", "rounded-xl", "bg-white", "p-2", "text-sm", "text-slate-700", "shadow-xl", "ring-1", "ring-slate-200", "dark:bg-slate-800", "dark:text-slate-300", "dark:ring-slate-700"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700"], ["routerLink", "/calendar", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["routerLink", "/customers", "routerLinkActive", "font-semibold text-primary-600", "ariaCurrentWhenActive", "page", 1, "rounded-lg", "px-3", "py-2", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "routerLinkActiveOptions"], ["routerLink", "/expenses", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/expense-categories", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["routerLink", "/profit-management", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"], ["routerLink", "/users", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-pink-600", "dark:text-pink-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.5 20.25a7.5 7.5 0 0115 0"], ["routerLink", "/roles", "routerLinkActive", "bg-pink-50 dark:bg-pink-900/30 text-pink-900 dark:text-pink-300 font-semibold", 1, "flex", "items-center", "gap-3", "rounded-lg", "px-3", "py-2", "text-sm", "text-slate-700", "dark:text-slate-300", "hover:bg-slate-50", "dark:hover:bg-slate-700", 3, "click", "routerLinkActiveOptions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "text-violet-600", "dark:text-violet-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9l1.5-5h15L21 9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9v11a1 1 0 001 1h16a1 1 0 001-1V9"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 9h18M9 21v-7h6v7"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M15 12a3 3 0 11-6 0 3 3 0 016 0z"], ["routerLink", "/counter", "ariaCurrentWhenActive", "page", 1, "cis-tab-counter"], ["routerLink", "/products", "ariaCurrentWhenActive", "page", 1, "cis-bottom-fab"], [1, "cis-fab-circle"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.8", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"], ["routerLink", "/inventory", "ariaCurrentWhenActive", "page", 1, "cis-tab-inventory"], ["d", "M5 8h14v11a1 1 0 01-1 1H6a1 1 0 01-1-1V8zm3 0V5a4 4 0 018 0v3"], [1, "cis-bottom-badge"], ["routerLink", "/reports", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", "aria-hidden", "true"], ["d", "M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"], ["routerLink", "/sales", "ariaCurrentWhenActive", "page", 1, "cis-tab-menu"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "absolute", "inset-0", "bg-slate-900/40", 3, "click"], [1, "absolute", "inset-0", "flex", "items-center", "justify-center", "p-4"], [1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], ["type", "password", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "input", "value"], [1, "text-sm", "text-red-700", "dark:text-red-400"], [1, "text-sm", "text-emerald-700", "dark:text-emerald-400"], [1, "mt-1", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-purple-600", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "w-full", "max-w-md", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-5", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700", 3, "click"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "change", "value"], ["value", ""], [3, "value"], [1, "absolute", "inset-0", "bg-slate-900/50"], ["role", "alertdialog", "aria-modal", "true", 1, "w-full", "max-w-sm", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-6", "text-center", "shadow-xl", "ring-1", "ring-slate-200", "dark:ring-slate-700"], [1, "mx-auto", "flex", "h-12", "w-12", "items-center", "justify-center", "rounded-full", "bg-amber-100", "text-amber-600", "dark:bg-amber-500/15", "dark:text-amber-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "stroke-linecap", "round", "stroke-linejoin", "round", 1, "h-6", "w-6"], ["cx", "12", "cy", "12", "r", "10"], ["d", "M12 6v6l4 2"], [1, "mt-3", "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-1", "text-sm", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "mt-5", "w-full", "rounded-xl", "bg-purple-600", "px-4", "py-2.5", "text-sm", "font-semibold", "text-white", "hover:bg-purple-700", 3, "click"]], template: function ShellLayout_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 0)(1, "div", 1);
       \u0275\u0275conditionalCreate(2, ShellLayout_Conditional_2_Template, 1, 0, "div", 2);
@@ -4243,7 +4237,7 @@ var ShellLayout = class _ShellLayout {
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.session.idleExpired() ? 25 : -1);
     }
-  }, dependencies: [CommonModule, NgClass, A11yModule, CdkTrapFocus, RouterLink, RouterLinkActive, RouterOutlet, ShellHeaderComponent, ToastsComponent, TranslatePipe], styles: ['\n\n[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%] {\n  background-color: #ffffff;\n  color: var(--cis-primary);\n  font-weight: 700;\n  box-shadow: 0 6px 16px rgba(29, 26, 66, 0.18);\n}\n[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child {\n  background-color: var(--cis-primary-soft);\n  box-shadow: none;\n}\n.dark[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%] {\n  background-color: var(--cis-surface);\n  color: #ffffff;\n}\n@media (min-width: 1024px) {\n  .cis-sidebar[_ngcontent-%COMP%] {\n    box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%] {\n    position: relative;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]::after, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]::after, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    right: -14px;\n    top: 50%;\n    transform: translateY(-50%);\n    width: 4px;\n    height: 26px;\n    border-radius: 9999px;\n    background: #ffffff;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%] {\n    background-color: transparent;\n    color: #ffffff;\n    font-weight: 600;\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child {\n    background-color: rgba(255, 255, 255, 0.18);\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%] {\n    padding-top: 12px;\n    padding-bottom: 12px;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n    max-width: 40px;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .mt-auto[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    grid-template-columns: 44px;\n    justify-content: center;\n    padding-left: 0;\n    padding-right: 0;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%]:last-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%]:last-child {\n    display: none;\n  }\n}\n.cis-system[_ngcontent-%COMP%] {\n  min-width: 0;\n}\n.cis-bottom-nav[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 1023px) {\n  .cis-system[_ngcontent-%COMP%] {\n    padding: 0 12px calc(108px + env(safe-area-inset-bottom));\n  }\n  app-shell-header[_ngcontent-%COMP%] {\n    position: sticky;\n    top: 0;\n    z-index: 40;\n    display: block;\n    padding-top: env(safe-area-inset-top);\n    background: var(--cis-page);\n  }\n  .cis-sidebar[_ngcontent-%COMP%] {\n    overflow-y: auto;\n    overscroll-behavior: contain;\n    -webkit-overflow-scrolling: touch;\n  }\n  .cis-sidebar-flyout[_ngcontent-%COMP%] {\n    position: static;\n    width: 100%;\n    margin: 6px 0;\n    box-shadow: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%] {\n    position: fixed;\n    left: 50%;\n    bottom: calc(10px + env(safe-area-inset-bottom));\n    z-index: 30;\n    display: flex;\n    width: min(560px, 100% - 24px);\n    padding: 6px 8px;\n    transform: translateX(-50%);\n    filter: drop-shadow(0 6px 16px rgba(var(--cis-primary-rgb), 0.22));\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]::before {\n    content: "";\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: 22px;\n    background: var(--cis-surface);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    position: relative;\n    display: flex;\n    flex: 1;\n    min-width: 0;\n    min-height: 54px;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    gap: 4px;\n    border-radius: 12px;\n    padding: 4px;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 600;\n    text-align: center;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 22px;\n    height: 22px;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   .cis-bottom-active[_ngcontent-%COMP%] {\n    color: #5d4bbf;\n    font-weight: 800;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   .cis-bottom-active[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    filter: drop-shadow(0 3px 6px rgba(93, 75, 191, 0.45));\n  }\n  .cis-bottom-nav.cis-has-fab[_ngcontent-%COMP%] {\n    display: grid;\n    grid-template-columns: repeat(5, minmax(0, 1fr));\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-home[_ngcontent-%COMP%] {\n    grid-column: 1;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-counter[_ngcontent-%COMP%] {\n    grid-column: 2;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-bottom-fab[_ngcontent-%COMP%] {\n    grid-column: 3;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-inventory[_ngcontent-%COMP%] {\n    grid-column: 4;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-menu[_ngcontent-%COMP%] {\n    grid-column: 5;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]::before {\n    -webkit-mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n    mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > .cis-bottom-fab[_ngcontent-%COMP%] {\n    justify-content: flex-end;\n    padding-bottom: 7px;\n  }\n  .cis-fab-circle[_ngcontent-%COMP%] {\n    position: absolute;\n    top: -36px;\n    left: 50%;\n    display: grid;\n    place-items: center;\n    width: 60px;\n    height: 60px;\n    border-radius: 50%;\n    background: #5d4bbf;\n    color: #ffffff;\n    transform: translateX(-50%);\n    transition:\n      background 160ms ease,\n      color 160ms ease,\n      transform 160ms ease;\n  }\n  .cis-fab-circle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 28px;\n    height: 28px;\n  }\n  .cis-bottom-fab[_ngcontent-%COMP%]:active   .cis-fab-circle[_ngcontent-%COMP%] {\n    animation: cis-fab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    -webkit-tap-highlight-color: transparent;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]::after, \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    width: 46px;\n    height: 46px;\n    border-radius: 50%;\n    background: rgba(93, 75, 191, 0.18);\n    transform: translate(-50%, -50%) scale(0);\n    opacity: 0;\n    pointer-events: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]:active::after, \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]:active::after {\n    animation: cis-ripple 420ms ease-out;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]:active   svg[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]:active   svg[_ngcontent-%COMP%] {\n    animation: cis-tab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  @keyframes cis-ripple {\n    0% {\n      opacity: 1;\n      transform: translate(-50%, -50%) scale(0);\n    }\n    100% {\n      opacity: 0;\n      transform: translate(-50%, -50%) scale(1.5);\n    }\n  }\n  @keyframes cis-tab-pop {\n    0% {\n      transform: scale(1);\n    }\n    35% {\n      transform: scale(0.76);\n    }\n    70% {\n      transform: scale(1.14);\n    }\n    100% {\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-fab-pop {\n    0% {\n      transform: translateX(-50%) scale(1);\n    }\n    35% {\n      transform: translateX(-50%) scale(0.82);\n    }\n    70% {\n      transform: translateX(-50%) scale(1.08);\n    }\n    100% {\n      transform: translateX(-50%) scale(1);\n    }\n  }\n  .cis-bottom-badge[_ngcontent-%COMP%] {\n    position: absolute;\n    top: 2px;\n    right: calc(50% - 22px);\n    min-width: 17px;\n    height: 17px;\n    padding: 0 4px;\n    border-radius: 999px;\n    background: #dc2626;\n    color: #ffffff;\n    font-size: 10px;\n    font-weight: 800;\n    line-height: 17px;\n    text-align: center;\n    box-shadow: 0 0 0 2px var(--cis-surface);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-sidebar[_ngcontent-%COMP%] {\n    transition: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]   [_ngcontent-%COMP%]::after {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=shell.layout.css.map */'] });
+  }, dependencies: [CommonModule, NgClass, A11yModule, CdkTrapFocus, RouterLink, RouterLinkActive, RouterOutlet, ShellHeaderComponent, ToastsComponent, TranslatePipe], styles: ['\n\n[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%] {\n  background-color: #ffffff;\n  color: var(--cis-primary);\n  font-weight: 700;\n  box-shadow: 0 6px 16px rgba(29, 26, 66, 0.18);\n}\n[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child {\n  background-color: var(--cis-primary-soft);\n  box-shadow: none;\n}\n.dark[_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   aside[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]   .cis-nav-active[_ngcontent-%COMP%] {\n  background-color: var(--cis-surface);\n  color: #ffffff;\n}\n@media (min-width: 1024px) {\n  .cis-sidebar[_ngcontent-%COMP%] {\n    box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%] {\n    position: relative;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]::after, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]::after, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    right: -14px;\n    top: 50%;\n    transform: translateY(-50%);\n    width: 4px;\n    height: 26px;\n    border-radius: 9999px;\n    background: #ffffff;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%] {\n    background-color: transparent;\n    color: #ffffff;\n    font-weight: 600;\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button.cis-nav-active[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:first-child {\n    background-color: rgba(255, 255, 255, 0.18);\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%] {\n    padding-top: 12px;\n    padding-bottom: 12px;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .cis-brand[_ngcontent-%COMP%]   img[_ngcontent-%COMP%] {\n    max-width: 40px;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   .mt-auto[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    grid-template-columns: 44px;\n    justify-content: center;\n    padding-left: 0;\n    padding-right: 0;\n  }\n  .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%]:not(:first-child), \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%]:last-child, \n   .cis-sidebar.cis-mini[_ngcontent-%COMP%]   nav[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%]:last-child {\n    display: none;\n  }\n}\n.cis-system[_ngcontent-%COMP%] {\n  min-width: 0;\n}\n.cis-bottom-nav[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 1023px) {\n  .cis-system[_ngcontent-%COMP%] {\n    padding: 0 12px calc(108px + env(safe-area-inset-bottom));\n  }\n  app-shell-header[_ngcontent-%COMP%] {\n    position: sticky;\n    top: 0;\n    z-index: 40;\n    display: block;\n    padding-top: env(safe-area-inset-top);\n    background: var(--cis-page);\n  }\n  .cis-sidebar[_ngcontent-%COMP%] {\n    overflow-y: auto;\n    overscroll-behavior: contain;\n    -webkit-overflow-scrolling: touch;\n  }\n  .cis-sidebar-flyout[_ngcontent-%COMP%] {\n    position: static;\n    width: 100%;\n    margin: 6px 0;\n    box-shadow: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%] {\n    position: fixed;\n    left: 50%;\n    bottom: calc(10px + env(safe-area-inset-bottom));\n    z-index: 30;\n    display: flex;\n    width: min(560px, 100% - 24px);\n    padding: 6px 8px;\n    transform: translateX(-50%);\n    filter: drop-shadow(0 6px 16px rgba(var(--cis-primary-rgb), 0.22));\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]::before {\n    content: "";\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: 22px;\n    background: var(--cis-surface);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    position: relative;\n    display: flex;\n    flex: 1;\n    min-width: 0;\n    min-height: 54px;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    gap: 4px;\n    border-radius: 12px;\n    padding: 4px;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 600;\n    text-align: center;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 22px;\n    height: 22px;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   .cis-bottom-active[_ngcontent-%COMP%] {\n    color: rgb(var(--p-500));\n    font-weight: 800;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   .cis-bottom-active[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    filter: drop-shadow(0 3px 6px rgba(var(--p-500-rgb), 0.45));\n  }\n  .cis-bottom-nav.cis-has-fab[_ngcontent-%COMP%] {\n    display: grid;\n    grid-template-columns: repeat(5, minmax(0, 1fr));\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-home[_ngcontent-%COMP%] {\n    grid-column: 1;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-counter[_ngcontent-%COMP%] {\n    grid-column: 2;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-bottom-fab[_ngcontent-%COMP%] {\n    grid-column: 3;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-inventory[_ngcontent-%COMP%] {\n    grid-column: 4;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]    > .cis-tab-menu[_ngcontent-%COMP%] {\n    grid-column: 5;\n  }\n  .cis-has-fab[_ngcontent-%COMP%]::before {\n    -webkit-mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n    mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > .cis-bottom-fab[_ngcontent-%COMP%] {\n    justify-content: flex-end;\n    padding-bottom: 7px;\n  }\n  .cis-fab-circle[_ngcontent-%COMP%] {\n    position: absolute;\n    top: -36px;\n    left: 50%;\n    display: grid;\n    place-items: center;\n    width: 60px;\n    height: 60px;\n    border-radius: 50%;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n    color: #ffffff;\n    transform: translateX(-50%);\n    transition:\n      background 160ms ease,\n      color 160ms ease,\n      transform 160ms ease;\n  }\n  .cis-fab-circle[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 28px;\n    height: 28px;\n  }\n  .cis-bottom-fab[_ngcontent-%COMP%]:active   .cis-fab-circle[_ngcontent-%COMP%] {\n    animation: cis-fab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%] {\n    -webkit-tap-highlight-color: transparent;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]::after, \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    width: 46px;\n    height: 46px;\n    border-radius: 50%;\n    background: rgba(var(--p-500-rgb), 0.18);\n    transform: translate(-50%, -50%) scale(0);\n    opacity: 0;\n    pointer-events: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]:active::after, \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]:active::after {\n    animation: cis-ripple 420ms ease-out;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]    > a[_ngcontent-%COMP%]:active   svg[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]    > button[_ngcontent-%COMP%]:active   svg[_ngcontent-%COMP%] {\n    animation: cis-tab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  @keyframes cis-ripple {\n    0% {\n      opacity: 1;\n      transform: translate(-50%, -50%) scale(0);\n    }\n    100% {\n      opacity: 0;\n      transform: translate(-50%, -50%) scale(1.5);\n    }\n  }\n  @keyframes cis-tab-pop {\n    0% {\n      transform: scale(1);\n    }\n    35% {\n      transform: scale(0.76);\n    }\n    70% {\n      transform: scale(1.14);\n    }\n    100% {\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-fab-pop {\n    0% {\n      transform: translateX(-50%) scale(1);\n    }\n    35% {\n      transform: translateX(-50%) scale(0.82);\n    }\n    70% {\n      transform: translateX(-50%) scale(1.08);\n    }\n    100% {\n      transform: translateX(-50%) scale(1);\n    }\n  }\n  .cis-bottom-badge[_ngcontent-%COMP%] {\n    position: absolute;\n    top: 2px;\n    right: calc(50% - 22px);\n    min-width: 17px;\n    height: 17px;\n    padding: 0 4px;\n    border-radius: 999px;\n    background: #dc2626;\n    color: #ffffff;\n    font-size: 10px;\n    font-weight: 800;\n    line-height: 17px;\n    text-align: center;\n    box-shadow: 0 0 0 2px var(--cis-surface);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-sidebar[_ngcontent-%COMP%] {\n    transition: none;\n  }\n  .cis-bottom-nav[_ngcontent-%COMP%]   a[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n   .cis-bottom-nav[_ngcontent-%COMP%]   [_ngcontent-%COMP%]::after {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=shell.layout.css.map */'] });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(ShellLayout, [{
@@ -4803,7 +4797,7 @@ var ShellLayout = class _ShellLayout {
         >
         Logout
       </button> -->
-      <div class="mt-auto pt-6">
+      <div class="mt-auto pt-6 hidden lg:block">
         <div class="text-center text-[11px] text-purple-100/90">
           \xA9 {{ currentYear }} {{ 'common.footer' | translate }}
         </div>
@@ -4840,7 +4834,7 @@ var ShellLayout = class _ShellLayout {
     </div>
 
     @if (isHome()) {
-      <footer class="mt-8 text-center text-xs text-slate-500 dark:text-slate-400">
+      <footer class="mt-8 hidden text-center text-xs text-slate-500 dark:text-slate-400 lg:block">
         \xA9 {{ currentYear }} {{ 'common.footer' | translate }}
       </footer>
     }
@@ -5024,7 +5018,7 @@ var ShellLayout = class _ShellLayout {
     </div>
   </div>
 }
-`, styles: ['/* src/app/features/shell/shell.layout.scss */\n:host aside nav .cis-nav-active {\n  background-color: #ffffff;\n  color: var(--cis-primary);\n  font-weight: 700;\n  box-shadow: 0 6px 16px rgba(29, 26, 66, 0.18);\n}\n:host aside nav .cis-nav-active > span:first-child {\n  background-color: var(--cis-primary-soft);\n  box-shadow: none;\n}\n:host-context(.dark) aside nav .cis-nav-active {\n  background-color: var(--cis-surface);\n  color: #ffffff;\n}\n@media (min-width: 1024px) {\n  .cis-sidebar {\n    box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active {\n    position: relative;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active::after,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active::after,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active::after {\n    content: "";\n    position: absolute;\n    right: -14px;\n    top: 50%;\n    transform: translateY(-50%);\n    width: 4px;\n    height: 26px;\n    border-radius: 9999px;\n    background: #ffffff;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active {\n    background-color: transparent;\n    color: #ffffff;\n    font-weight: 600;\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active > span:first-child,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active > span:first-child,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active > span:first-child {\n    background-color: rgba(255, 255, 255, 0.18);\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini .cis-brand {\n    padding-top: 12px;\n    padding-bottom: 12px;\n  }\n  .cis-sidebar.cis-mini .cis-brand > span {\n    display: none;\n  }\n  .cis-sidebar.cis-mini .cis-brand img {\n    max-width: 40px;\n  }\n  .cis-sidebar.cis-mini .mt-auto {\n    display: none;\n  }\n  .cis-sidebar.cis-mini nav > a,\n  .cis-sidebar.cis-mini nav > div > a,\n  .cis-sidebar.cis-mini nav > div > button {\n    grid-template-columns: 44px;\n    justify-content: center;\n    padding-left: 0;\n    padding-right: 0;\n  }\n  .cis-sidebar.cis-mini nav > a > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > a > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > button > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > a > svg:last-child,\n  .cis-sidebar.cis-mini nav > div > button > svg:last-child {\n    display: none;\n  }\n}\n.cis-system {\n  min-width: 0;\n}\n.cis-bottom-nav {\n  display: none;\n}\n@media (max-width: 1023px) {\n  .cis-system {\n    padding: 0 12px calc(108px + env(safe-area-inset-bottom));\n  }\n  app-shell-header {\n    position: sticky;\n    top: 0;\n    z-index: 40;\n    display: block;\n    padding-top: env(safe-area-inset-top);\n    background: var(--cis-page);\n  }\n  .cis-sidebar {\n    overflow-y: auto;\n    overscroll-behavior: contain;\n    -webkit-overflow-scrolling: touch;\n  }\n  .cis-sidebar-flyout {\n    position: static;\n    width: 100%;\n    margin: 6px 0;\n    box-shadow: none;\n  }\n  .cis-bottom-nav {\n    position: fixed;\n    left: 50%;\n    bottom: calc(10px + env(safe-area-inset-bottom));\n    z-index: 30;\n    display: flex;\n    width: min(560px, 100% - 24px);\n    padding: 6px 8px;\n    transform: translateX(-50%);\n    filter: drop-shadow(0 6px 16px rgba(var(--cis-primary-rgb), 0.22));\n  }\n  .cis-bottom-nav::before {\n    content: "";\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: 22px;\n    background: var(--cis-surface);\n  }\n  .cis-bottom-nav > a,\n  .cis-bottom-nav > button {\n    position: relative;\n    display: flex;\n    flex: 1;\n    min-width: 0;\n    min-height: 54px;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    gap: 4px;\n    border-radius: 12px;\n    padding: 4px;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 600;\n    text-align: center;\n  }\n  .cis-bottom-nav svg {\n    width: 22px;\n    height: 22px;\n  }\n  .cis-bottom-nav .cis-bottom-active {\n    color: #5d4bbf;\n    font-weight: 800;\n  }\n  .cis-bottom-nav .cis-bottom-active svg {\n    filter: drop-shadow(0 3px 6px rgba(93, 75, 191, 0.45));\n  }\n  .cis-bottom-nav.cis-has-fab {\n    display: grid;\n    grid-template-columns: repeat(5, minmax(0, 1fr));\n  }\n  .cis-has-fab > .cis-tab-home {\n    grid-column: 1;\n  }\n  .cis-has-fab > .cis-tab-counter {\n    grid-column: 2;\n  }\n  .cis-has-fab > .cis-bottom-fab {\n    grid-column: 3;\n  }\n  .cis-has-fab > .cis-tab-inventory {\n    grid-column: 4;\n  }\n  .cis-has-fab > .cis-tab-menu {\n    grid-column: 5;\n  }\n  .cis-has-fab::before {\n    -webkit-mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n    mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n  }\n  .cis-bottom-nav > .cis-bottom-fab {\n    justify-content: flex-end;\n    padding-bottom: 7px;\n  }\n  .cis-fab-circle {\n    position: absolute;\n    top: -36px;\n    left: 50%;\n    display: grid;\n    place-items: center;\n    width: 60px;\n    height: 60px;\n    border-radius: 50%;\n    background: #5d4bbf;\n    color: #ffffff;\n    transform: translateX(-50%);\n    transition:\n      background 160ms ease,\n      color 160ms ease,\n      transform 160ms ease;\n  }\n  .cis-fab-circle svg {\n    width: 28px;\n    height: 28px;\n  }\n  .cis-bottom-fab:active .cis-fab-circle {\n    animation: cis-fab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  .cis-bottom-nav > a,\n  .cis-bottom-nav > button {\n    -webkit-tap-highlight-color: transparent;\n  }\n  .cis-bottom-nav > a::after,\n  .cis-bottom-nav > button::after {\n    content: "";\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    width: 46px;\n    height: 46px;\n    border-radius: 50%;\n    background: rgba(93, 75, 191, 0.18);\n    transform: translate(-50%, -50%) scale(0);\n    opacity: 0;\n    pointer-events: none;\n  }\n  .cis-bottom-nav > a:active::after,\n  .cis-bottom-nav > button:active::after {\n    animation: cis-ripple 420ms ease-out;\n  }\n  .cis-bottom-nav > a:active svg,\n  .cis-bottom-nav > button:active svg {\n    animation: cis-tab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  @keyframes cis-ripple {\n    0% {\n      opacity: 1;\n      transform: translate(-50%, -50%) scale(0);\n    }\n    100% {\n      opacity: 0;\n      transform: translate(-50%, -50%) scale(1.5);\n    }\n  }\n  @keyframes cis-tab-pop {\n    0% {\n      transform: scale(1);\n    }\n    35% {\n      transform: scale(0.76);\n    }\n    70% {\n      transform: scale(1.14);\n    }\n    100% {\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-fab-pop {\n    0% {\n      transform: translateX(-50%) scale(1);\n    }\n    35% {\n      transform: translateX(-50%) scale(0.82);\n    }\n    70% {\n      transform: translateX(-50%) scale(1.08);\n    }\n    100% {\n      transform: translateX(-50%) scale(1);\n    }\n  }\n  .cis-bottom-badge {\n    position: absolute;\n    top: 2px;\n    right: calc(50% - 22px);\n    min-width: 17px;\n    height: 17px;\n    padding: 0 4px;\n    border-radius: 999px;\n    background: #dc2626;\n    color: #ffffff;\n    font-size: 10px;\n    font-weight: 800;\n    line-height: 17px;\n    text-align: center;\n    box-shadow: 0 0 0 2px var(--cis-surface);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-sidebar {\n    transition: none;\n  }\n  .cis-bottom-nav a,\n  .cis-bottom-nav button,\n  .cis-bottom-nav ::after {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=shell.layout.css.map */\n'] }]
+`, styles: ['/* src/app/features/shell/shell.layout.scss */\n:host aside nav .cis-nav-active {\n  background-color: #ffffff;\n  color: var(--cis-primary);\n  font-weight: 700;\n  box-shadow: 0 6px 16px rgba(29, 26, 66, 0.18);\n}\n:host aside nav .cis-nav-active > span:first-child {\n  background-color: var(--cis-primary-soft);\n  box-shadow: none;\n}\n:host-context(.dark) aside nav .cis-nav-active {\n  background-color: var(--cis-surface);\n  color: #ffffff;\n}\n@media (min-width: 1024px) {\n  .cis-sidebar {\n    box-shadow: 6px 0 24px rgba(var(--cis-primary-rgb), 0.25);\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active {\n    position: relative;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active::after,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active::after,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active::after {\n    content: "";\n    position: absolute;\n    right: -14px;\n    top: 50%;\n    transform: translateY(-50%);\n    width: 4px;\n    height: 26px;\n    border-radius: 9999px;\n    background: #ffffff;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active {\n    background-color: transparent;\n    color: #ffffff;\n    font-weight: 600;\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini nav > a.cis-nav-active > span:first-child,\n  .cis-sidebar.cis-mini nav > div > a.cis-nav-active > span:first-child,\n  .cis-sidebar.cis-mini nav > div > button.cis-nav-active > span:first-child {\n    background-color: rgba(255, 255, 255, 0.18);\n    box-shadow: none;\n  }\n  .cis-sidebar.cis-mini .cis-brand {\n    padding-top: 12px;\n    padding-bottom: 12px;\n  }\n  .cis-sidebar.cis-mini .cis-brand > span {\n    display: none;\n  }\n  .cis-sidebar.cis-mini .cis-brand img {\n    max-width: 40px;\n  }\n  .cis-sidebar.cis-mini .mt-auto {\n    display: none;\n  }\n  .cis-sidebar.cis-mini nav > a,\n  .cis-sidebar.cis-mini nav > div > a,\n  .cis-sidebar.cis-mini nav > div > button {\n    grid-template-columns: 44px;\n    justify-content: center;\n    padding-left: 0;\n    padding-right: 0;\n  }\n  .cis-sidebar.cis-mini nav > a > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > a > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > button > span:not(:first-child),\n  .cis-sidebar.cis-mini nav > div > a > svg:last-child,\n  .cis-sidebar.cis-mini nav > div > button > svg:last-child {\n    display: none;\n  }\n}\n.cis-system {\n  min-width: 0;\n}\n.cis-bottom-nav {\n  display: none;\n}\n@media (max-width: 1023px) {\n  .cis-system {\n    padding: 0 12px calc(108px + env(safe-area-inset-bottom));\n  }\n  app-shell-header {\n    position: sticky;\n    top: 0;\n    z-index: 40;\n    display: block;\n    padding-top: env(safe-area-inset-top);\n    background: var(--cis-page);\n  }\n  .cis-sidebar {\n    overflow-y: auto;\n    overscroll-behavior: contain;\n    -webkit-overflow-scrolling: touch;\n  }\n  .cis-sidebar-flyout {\n    position: static;\n    width: 100%;\n    margin: 6px 0;\n    box-shadow: none;\n  }\n  .cis-bottom-nav {\n    position: fixed;\n    left: 50%;\n    bottom: calc(10px + env(safe-area-inset-bottom));\n    z-index: 30;\n    display: flex;\n    width: min(560px, 100% - 24px);\n    padding: 6px 8px;\n    transform: translateX(-50%);\n    filter: drop-shadow(0 6px 16px rgba(var(--cis-primary-rgb), 0.22));\n  }\n  .cis-bottom-nav::before {\n    content: "";\n    position: absolute;\n    inset: 0;\n    z-index: -1;\n    border-radius: 22px;\n    background: var(--cis-surface);\n  }\n  .cis-bottom-nav > a,\n  .cis-bottom-nav > button {\n    position: relative;\n    display: flex;\n    flex: 1;\n    min-width: 0;\n    min-height: 54px;\n    flex-direction: column;\n    align-items: center;\n    justify-content: center;\n    gap: 4px;\n    border-radius: 12px;\n    padding: 4px;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 600;\n    text-align: center;\n  }\n  .cis-bottom-nav svg {\n    width: 22px;\n    height: 22px;\n  }\n  .cis-bottom-nav .cis-bottom-active {\n    color: rgb(var(--p-500));\n    font-weight: 800;\n  }\n  .cis-bottom-nav .cis-bottom-active svg {\n    filter: drop-shadow(0 3px 6px rgba(var(--p-500-rgb), 0.45));\n  }\n  .cis-bottom-nav.cis-has-fab {\n    display: grid;\n    grid-template-columns: repeat(5, minmax(0, 1fr));\n  }\n  .cis-has-fab > .cis-tab-home {\n    grid-column: 1;\n  }\n  .cis-has-fab > .cis-tab-counter {\n    grid-column: 2;\n  }\n  .cis-has-fab > .cis-bottom-fab {\n    grid-column: 3;\n  }\n  .cis-has-fab > .cis-tab-inventory {\n    grid-column: 4;\n  }\n  .cis-has-fab > .cis-tab-menu {\n    grid-column: 5;\n  }\n  .cis-has-fab::before {\n    -webkit-mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n    mask:\n      radial-gradient(\n        circle at 50% 0,\n        transparent 37px,\n        #000 38px);\n  }\n  .cis-bottom-nav > .cis-bottom-fab {\n    justify-content: flex-end;\n    padding-bottom: 7px;\n  }\n  .cis-fab-circle {\n    position: absolute;\n    top: -36px;\n    left: 50%;\n    display: grid;\n    place-items: center;\n    width: 60px;\n    height: 60px;\n    border-radius: 50%;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n    color: #ffffff;\n    transform: translateX(-50%);\n    transition:\n      background 160ms ease,\n      color 160ms ease,\n      transform 160ms ease;\n  }\n  .cis-fab-circle svg {\n    width: 28px;\n    height: 28px;\n  }\n  .cis-bottom-fab:active .cis-fab-circle {\n    animation: cis-fab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  .cis-bottom-nav > a,\n  .cis-bottom-nav > button {\n    -webkit-tap-highlight-color: transparent;\n  }\n  .cis-bottom-nav > a::after,\n  .cis-bottom-nav > button::after {\n    content: "";\n    position: absolute;\n    top: 50%;\n    left: 50%;\n    width: 46px;\n    height: 46px;\n    border-radius: 50%;\n    background: rgba(var(--p-500-rgb), 0.18);\n    transform: translate(-50%, -50%) scale(0);\n    opacity: 0;\n    pointer-events: none;\n  }\n  .cis-bottom-nav > a:active::after,\n  .cis-bottom-nav > button:active::after {\n    animation: cis-ripple 420ms ease-out;\n  }\n  .cis-bottom-nav > a:active svg,\n  .cis-bottom-nav > button:active svg {\n    animation: cis-tab-pop 340ms cubic-bezier(0.22, 1.4, 0.36, 1);\n  }\n  @keyframes cis-ripple {\n    0% {\n      opacity: 1;\n      transform: translate(-50%, -50%) scale(0);\n    }\n    100% {\n      opacity: 0;\n      transform: translate(-50%, -50%) scale(1.5);\n    }\n  }\n  @keyframes cis-tab-pop {\n    0% {\n      transform: scale(1);\n    }\n    35% {\n      transform: scale(0.76);\n    }\n    70% {\n      transform: scale(1.14);\n    }\n    100% {\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-fab-pop {\n    0% {\n      transform: translateX(-50%) scale(1);\n    }\n    35% {\n      transform: translateX(-50%) scale(0.82);\n    }\n    70% {\n      transform: translateX(-50%) scale(1.08);\n    }\n    100% {\n      transform: translateX(-50%) scale(1);\n    }\n  }\n  .cis-bottom-badge {\n    position: absolute;\n    top: 2px;\n    right: calc(50% - 22px);\n    min-width: 17px;\n    height: 17px;\n    padding: 0 4px;\n    border-radius: 999px;\n    background: #dc2626;\n    color: #ffffff;\n    font-size: 10px;\n    font-weight: 800;\n    line-height: 17px;\n    text-align: center;\n    box-shadow: 0 0 0 2px var(--cis-surface);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-sidebar {\n    transition: none;\n  }\n  .cis-bottom-nav a,\n  .cis-bottom-nav button,\n  .cis-bottom-nav ::after {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=shell.layout.css.map */\n'] }]
   }], () => [{ type: AuthService }, { type: GraphqlService }, { type: Router }, { type: DestroyRef }], { onEscape: [{
     type: HostListener,
     args: ["document:keydown.escape"]
@@ -18104,7 +18098,18 @@ function HomePage_Conditional_0_Template(rf, ctx) {
     \u0275\u0275textInterpolate(ctx_r0.error());
   }
 }
-function HomePage_Conditional_7_Template(rf, ctx) {
+function HomePage_Conditional_2_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275elementStart(0, "span", 2);
+    \u0275\u0275text(1);
+    \u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    \u0275\u0275advance();
+    \u0275\u0275textInterpolate(ctx);
+  }
+}
+function HomePage_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275text(0, ", ");
     \u0275\u0275elementStart(1, "span");
@@ -18117,343 +18122,362 @@ function HomePage_Conditional_7_Template(rf, ctx) {
     \u0275\u0275textInterpolate(ctx_r0.me().name);
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_2_Template(rf, ctx) {
+function HomePage_Conditional_16_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r2 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "button", 7);
+    \u0275\u0275listener("click", function HomePage_Conditional_16_Template_button_click_0_listener() {
+      \u0275\u0275restoreView(_r2);
+      const ctx_r0 = \u0275\u0275nextContext();
+      return \u0275\u0275resetView(ctx_r0.toggleShowAllModules());
+    });
+    \u0275\u0275text(1);
+    \u0275\u0275pipe(2, "translate");
+    \u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = \u0275\u0275nextContext();
+    \u0275\u0275advance();
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, ctx_r0.showAllModules() ? "home.showLess" : "home.viewAll"), " ");
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 7);
-    \u0275\u0275element(1, "path", 16)(2, "path", 17);
+    \u0275\u0275elementStart(0, "svg", 10);
+    \u0275\u0275element(1, "path", 19)(2, "path", 20);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_3_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 18)(2, "path", 19)(3, "path", 20);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_4_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 21)(2, "path", 22);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_5_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 23);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_6_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 24);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_7_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 25)(2, "path", 26);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_8_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 27)(2, "path", 28);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_9_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30)(3, "path", 31);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_10_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 32)(2, "path", 33);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_11_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 34)(2, "path", 35);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_12_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_13_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 36)(2, "path", 37);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_14_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30)(3, "path", 36)(4, "path", 37);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_15_Template(rf, ctx) {
-  if (rf & 1) {
-    \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 8);
-    \u0275\u0275element(1, "path", 38)(2, "path", 39)(3, "path", 40)(4, "path", 41)(5, "path", 42);
-    \u0275\u0275elementEnd();
-  }
-}
-function HomePage_For_16_Conditional_0_Conditional_18_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_3_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
     \u0275\u0275elementStart(0, "svg", 11);
-    \u0275\u0275element(1, "path", 16)(2, "path", 17);
+    \u0275\u0275element(1, "path", 21)(2, "path", 22)(3, "path", 23);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_19_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_4_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 18)(2, "path", 19)(3, "path", 20);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 24)(2, "path", 25);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_20_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_5_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 21)(2, "path", 22);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 26);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_21_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 23);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 27);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_22_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_7_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 24);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 28)(2, "path", 29);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_23_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_8_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 25)(2, "path", 26);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 30)(2, "path", 31);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_24_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_9_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 32)(2, "path", 33)(3, "path", 34);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_25_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_10_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 27)(2, "path", 28);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 35)(2, "path", 36);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_26_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_11_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30)(3, "path", 31);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 37)(2, "path", 38);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_27_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_12_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
+    \u0275\u0275elementStart(0, "svg", 11);
     \u0275\u0275element(1, "path", 32)(2, "path", 33);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_28_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_13_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 34)(2, "path", 35);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 39)(2, "path", 40);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_29_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_14_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 36)(2, "path", 37);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 32)(2, "path", 33)(3, "path", 39)(4, "path", 40);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_30_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_15_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 29)(2, "path", 30)(3, "path", 36)(4, "path", 37);
+    \u0275\u0275elementStart(0, "svg", 11);
+    \u0275\u0275element(1, "path", 41)(2, "path", 42)(3, "path", 43)(4, "path", 44)(5, "path", 45);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Conditional_31_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_18_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(0, "svg", 12);
-    \u0275\u0275element(1, "path", 38)(2, "path", 39)(3, "path", 40)(4, "path", 41)(5, "path", 42);
+    \u0275\u0275elementStart(0, "svg", 14);
+    \u0275\u0275element(1, "path", 19)(2, "path", 20);
     \u0275\u0275elementEnd();
   }
 }
-function HomePage_For_16_Conditional_0_Template(rf, ctx) {
+function HomePage_For_19_Conditional_0_Conditional_19_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "a", 5)(1, "div", 6);
-    \u0275\u0275conditionalCreate(2, HomePage_For_16_Conditional_0_Conditional_2_Template, 3, 0, ":svg:svg", 7);
-    \u0275\u0275conditionalCreate(3, HomePage_For_16_Conditional_0_Conditional_3_Template, 4, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(4, HomePage_For_16_Conditional_0_Conditional_4_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(5, HomePage_For_16_Conditional_0_Conditional_5_Template, 2, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(6, HomePage_For_16_Conditional_0_Conditional_6_Template, 2, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(7, HomePage_For_16_Conditional_0_Conditional_7_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(8, HomePage_For_16_Conditional_0_Conditional_8_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(9, HomePage_For_16_Conditional_0_Conditional_9_Template, 4, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(10, HomePage_For_16_Conditional_0_Conditional_10_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(11, HomePage_For_16_Conditional_0_Conditional_11_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(12, HomePage_For_16_Conditional_0_Conditional_12_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(13, HomePage_For_16_Conditional_0_Conditional_13_Template, 3, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(14, HomePage_For_16_Conditional_0_Conditional_14_Template, 5, 0, ":svg:svg", 8);
-    \u0275\u0275conditionalCreate(15, HomePage_For_16_Conditional_0_Conditional_15_Template, 6, 0, ":svg:svg", 8);
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 21)(2, "path", 22)(3, "path", 23);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(16, "div", 9)(17, "span", 10);
-    \u0275\u0275conditionalCreate(18, HomePage_For_16_Conditional_0_Conditional_18_Template, 3, 0, ":svg:svg", 11);
-    \u0275\u0275conditionalCreate(19, HomePage_For_16_Conditional_0_Conditional_19_Template, 4, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(20, HomePage_For_16_Conditional_0_Conditional_20_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(21, HomePage_For_16_Conditional_0_Conditional_21_Template, 2, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(22, HomePage_For_16_Conditional_0_Conditional_22_Template, 2, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(23, HomePage_For_16_Conditional_0_Conditional_23_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(24, HomePage_For_16_Conditional_0_Conditional_24_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(25, HomePage_For_16_Conditional_0_Conditional_25_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(26, HomePage_For_16_Conditional_0_Conditional_26_Template, 4, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(27, HomePage_For_16_Conditional_0_Conditional_27_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(28, HomePage_For_16_Conditional_0_Conditional_28_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(29, HomePage_For_16_Conditional_0_Conditional_29_Template, 3, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(30, HomePage_For_16_Conditional_0_Conditional_30_Template, 5, 0, ":svg:svg", 12);
-    \u0275\u0275conditionalCreate(31, HomePage_For_16_Conditional_0_Conditional_31_Template, 6, 0, ":svg:svg", 12);
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_20_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 24)(2, "path", 25);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(32, "div", 13)(33, "div", 14);
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_21_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 26);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_22_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 27);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_23_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 28)(2, "path", 29);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_24_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 32)(2, "path", 33);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_25_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 30)(2, "path", 31);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_26_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 32)(2, "path", 33)(3, "path", 34);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_27_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 35)(2, "path", 36);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_28_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 37)(2, "path", 38);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_29_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 39)(2, "path", 40);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_30_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 32)(2, "path", 33)(3, "path", 39)(4, "path", 40);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Conditional_31_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(0, "svg", 15);
+    \u0275\u0275element(1, "path", 41)(2, "path", 42)(3, "path", 43)(4, "path", 44)(5, "path", 45);
+    \u0275\u0275elementEnd();
+  }
+}
+function HomePage_For_19_Conditional_0_Template(rf, ctx) {
+  if (rf & 1) {
+    \u0275\u0275elementStart(0, "a", 8)(1, "div", 9);
+    \u0275\u0275conditionalCreate(2, HomePage_For_19_Conditional_0_Conditional_2_Template, 3, 0, ":svg:svg", 10);
+    \u0275\u0275conditionalCreate(3, HomePage_For_19_Conditional_0_Conditional_3_Template, 4, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(4, HomePage_For_19_Conditional_0_Conditional_4_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(5, HomePage_For_19_Conditional_0_Conditional_5_Template, 2, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(6, HomePage_For_19_Conditional_0_Conditional_6_Template, 2, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(7, HomePage_For_19_Conditional_0_Conditional_7_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(8, HomePage_For_19_Conditional_0_Conditional_8_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(9, HomePage_For_19_Conditional_0_Conditional_9_Template, 4, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(10, HomePage_For_19_Conditional_0_Conditional_10_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(11, HomePage_For_19_Conditional_0_Conditional_11_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(12, HomePage_For_19_Conditional_0_Conditional_12_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(13, HomePage_For_19_Conditional_0_Conditional_13_Template, 3, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(14, HomePage_For_19_Conditional_0_Conditional_14_Template, 5, 0, ":svg:svg", 11);
+    \u0275\u0275conditionalCreate(15, HomePage_For_19_Conditional_0_Conditional_15_Template, 6, 0, ":svg:svg", 11);
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(16, "div", 12)(17, "span", 13);
+    \u0275\u0275conditionalCreate(18, HomePage_For_19_Conditional_0_Conditional_18_Template, 3, 0, ":svg:svg", 14);
+    \u0275\u0275conditionalCreate(19, HomePage_For_19_Conditional_0_Conditional_19_Template, 4, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(20, HomePage_For_19_Conditional_0_Conditional_20_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(21, HomePage_For_19_Conditional_0_Conditional_21_Template, 2, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(22, HomePage_For_19_Conditional_0_Conditional_22_Template, 2, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(23, HomePage_For_19_Conditional_0_Conditional_23_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(24, HomePage_For_19_Conditional_0_Conditional_24_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(25, HomePage_For_19_Conditional_0_Conditional_25_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(26, HomePage_For_19_Conditional_0_Conditional_26_Template, 4, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(27, HomePage_For_19_Conditional_0_Conditional_27_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(28, HomePage_For_19_Conditional_0_Conditional_28_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(29, HomePage_For_19_Conditional_0_Conditional_29_Template, 3, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(30, HomePage_For_19_Conditional_0_Conditional_30_Template, 5, 0, ":svg:svg", 15);
+    \u0275\u0275conditionalCreate(31, HomePage_For_19_Conditional_0_Conditional_31_Template, 6, 0, ":svg:svg", 15);
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(32, "div", 16)(33, "div", 17);
     \u0275\u0275text(34);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(35, "p", 15);
+    \u0275\u0275elementStart(35, "p", 18);
     \u0275\u0275text(36);
     \u0275\u0275elementEnd()()()();
   }
   if (rf & 2) {
-    const c_r2 = \u0275\u0275nextContext().$implicit;
-    \u0275\u0275property("routerLink", c_r2.route);
+    const c_r3 = \u0275\u0275nextContext().$implicit;
+    \u0275\u0275property("routerLink", c_r3.route);
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(c_r2.icon === "products" ? 2 : -1);
+    \u0275\u0275conditional(c_r3.icon === "products" ? 2 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "inventory" ? 3 : -1);
+    \u0275\u0275conditional(c_r3.icon === "inventory" ? 3 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "stockMovements" ? 4 : -1);
+    \u0275\u0275conditional(c_r3.icon === "stockMovements" ? 4 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "transfers" ? 5 : -1);
+    \u0275\u0275conditional(c_r3.icon === "transfers" ? 5 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "customers" ? 6 : -1);
+    \u0275\u0275conditional(c_r3.icon === "customers" ? 6 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "returns" ? 7 : -1);
+    \u0275\u0275conditional(c_r3.icon === "returns" ? 7 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "purchasing" ? 8 : -1);
+    \u0275\u0275conditional(c_r3.icon === "purchasing" ? 8 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "sales" ? 9 : -1);
+    \u0275\u0275conditional(c_r3.icon === "sales" ? 9 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "mySales" ? 10 : -1);
+    \u0275\u0275conditional(c_r3.icon === "mySales" ? 10 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "expiryAlerts" ? 11 : -1);
+    \u0275\u0275conditional(c_r3.icon === "expiryAlerts" ? 11 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "expenses" ? 12 : -1);
+    \u0275\u0275conditional(c_r3.icon === "expenses" ? 12 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "reports" ? 13 : -1);
+    \u0275\u0275conditional(c_r3.icon === "reports" ? 13 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "profitManagement" ? 14 : -1);
+    \u0275\u0275conditional(c_r3.icon === "profitManagement" ? 14 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "users" ? 15 : -1);
+    \u0275\u0275conditional(c_r3.icon === "users" ? 15 : -1);
     \u0275\u0275advance(3);
-    \u0275\u0275conditional(c_r2.icon === "products" ? 18 : -1);
+    \u0275\u0275conditional(c_r3.icon === "products" ? 18 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "inventory" ? 19 : -1);
+    \u0275\u0275conditional(c_r3.icon === "inventory" ? 19 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "stockMovements" ? 20 : -1);
+    \u0275\u0275conditional(c_r3.icon === "stockMovements" ? 20 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "transfers" ? 21 : -1);
+    \u0275\u0275conditional(c_r3.icon === "transfers" ? 21 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "customers" ? 22 : -1);
+    \u0275\u0275conditional(c_r3.icon === "customers" ? 22 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "returns" ? 23 : -1);
+    \u0275\u0275conditional(c_r3.icon === "returns" ? 23 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "expenses" ? 24 : -1);
+    \u0275\u0275conditional(c_r3.icon === "expenses" ? 24 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "purchasing" ? 25 : -1);
+    \u0275\u0275conditional(c_r3.icon === "purchasing" ? 25 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "sales" ? 26 : -1);
+    \u0275\u0275conditional(c_r3.icon === "sales" ? 26 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "mySales" ? 27 : -1);
+    \u0275\u0275conditional(c_r3.icon === "mySales" ? 27 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "expiryAlerts" ? 28 : -1);
+    \u0275\u0275conditional(c_r3.icon === "expiryAlerts" ? 28 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "reports" ? 29 : -1);
+    \u0275\u0275conditional(c_r3.icon === "reports" ? 29 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "profitManagement" ? 30 : -1);
+    \u0275\u0275conditional(c_r3.icon === "profitManagement" ? 30 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(c_r2.icon === "users" ? 31 : -1);
+    \u0275\u0275conditional(c_r3.icon === "users" ? 31 : -1);
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(c_r2.title);
+    \u0275\u0275textInterpolate(c_r3.title);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate(c_r2.description);
+    \u0275\u0275textInterpolate(c_r3.description);
   }
 }
-function HomePage_For_16_Template(rf, ctx) {
+function HomePage_For_19_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275conditionalCreate(0, HomePage_For_16_Conditional_0_Template, 37, 31, "a", 5);
+    \u0275\u0275conditionalCreate(0, HomePage_For_19_Conditional_0_Template, 37, 31, "a", 8);
   }
   if (rf & 2) {
-    const c_r2 = ctx.$implicit;
-    \u0275\u0275conditional(!c_r2.hidden ? 0 : -1);
+    const c_r3 = ctx.$implicit;
+    \u0275\u0275conditional(!c_r3.hidden ? 0 : -1);
   }
 }
 var HomePage = class _HomePage {
@@ -18466,7 +18490,23 @@ var HomePage = class _HomePage {
   error = signal(null, ...ngDevMode ? [{ debugName: "error" }] : []);
   me = signal(null, ...ngDevMode ? [{ debugName: "me" }] : []);
   myPermissions = signal([], ...ngDevMode ? [{ debugName: "myPermissions" }] : []);
+  branchCtx = inject(BranchContext);
   isAdmin = computed(() => (this.me()?.roles ?? []).includes("ADMIN"), ...ngDevMode ? [{ debugName: "isAdmin" }] : []);
+  /** Mobile-only: grid shows at most 9 tiles until expanded. */
+  showAllModules = signal(false, ...ngDevMode ? [{ debugName: "showAllModules" }] : []);
+  /** Modules actually rendered (permission-filtered) — decides if 'View all' is needed. */
+  visibleModuleCount = computed(() => this.cards().filter((c) => !c.hidden).length, ...ngDevMode ? [{ debugName: "visibleModuleCount" }] : []);
+  toggleShowAllModules() {
+    this.showAllModules.set(!this.showAllModules());
+  }
+  /** Branch shown on the hero chip: effective branch name, or null for the all-branches view. */
+  branchLabel = computed(() => {
+    const code = this.branchCtx.effective();
+    if (!code)
+      return null;
+    const opt = this.branchCtx.options().find((b) => b.code === code);
+    return opt ? opt.name : code;
+  }, ...ngDevMode ? [{ debugName: "branchLabel" }] : []);
   // Date line in the mobile hero, formatted in the current UI language.
   today = computed(() => (/* @__PURE__ */ new Date()).toLocaleDateString(this.translation.currentLang() === "sw" ? "sw-TZ" : "en-GB", { weekday: "long", day: "numeric", month: "long" }), ...ngDevMode ? [{ debugName: "today" }] : []);
   canView = (module) => {
@@ -18624,46 +18664,57 @@ var HomePage = class _HomePage {
   static \u0275fac = function HomePage_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _HomePage)(\u0275\u0275directiveInject(GraphqlService), \u0275\u0275directiveInject(AuthService), \u0275\u0275directiveInject(SessionService), \u0275\u0275directiveInject(Router), \u0275\u0275directiveInject(TranslationService));
   };
-  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _HomePage, selectors: [["cis-home-page"]], decls: 17, vars: 12, consts: [[1, "cis-home-error", "dark:text-red-400"], ["aria-label", "Welcome", 1, "cis-home-hero"], [1, "cis-home-hero-date"], [1, "cis-home-section-label"], [1, "cis-home-grid"], [1, "cis-home-tile", "group", 3, "routerLink"], [1, "cis-home-tile-watermark", "dark:text-pink-500/15"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-40", "w-40"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-40", "w-40", "dark:text-pink-500/15"], [1, "cis-home-tile-content"], [1, "cis-home-tile-icon"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-7", "w-7"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-6", "w-6"], [1, "cis-home-tile-copy"], [1, "dark:text-white"], [1, "dark:text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"]], template: function HomePage_Template(rf, ctx) {
+  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _HomePage, selectors: [["cis-home-page"]], decls: 20, vars: 16, consts: [[1, "cis-home-error", "dark:text-red-400"], ["aria-label", "Welcome", 1, "cis-home-hero"], [1, "cis-home-hero-branch"], [1, "cis-home-hero-date"], [1, "cis-home-section-label"], ["type", "button", 1, "cis-home-viewall"], [1, "cis-home-grid"], ["type", "button", 1, "cis-home-viewall", 3, "click"], [1, "cis-home-tile", "group", 3, "routerLink"], [1, "cis-home-tile-watermark", "dark:text-pink-500/15"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-40", "w-40"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-40", "w-40", "dark:text-pink-500/15"], [1, "cis-home-tile-content"], [1, "cis-home-tile-icon"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-7", "w-7"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-6", "w-6"], [1, "cis-home-tile-copy"], [1, "dark:text-white"], [1, "dark:text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 13V7a2 2 0 00-2-2H6a2 2 0 00-2 2v6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 13h16v6a2 2 0 01-2 2H6a2 2 0 01-2-2v-6z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 7l-8-4-8 4v10l8 4 8-4V7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 3v18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 7l8 4 8-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13M8 12h13M8 17h13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 7h.01M3 12h.01M3 17h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7h13m0 0l-3-3m3 3l-3 3M16 17H3m0 0l3 3m-3-3l3-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a3 3 0 00-3-3h-1m-4 5v-2a3 3 0 00-3-3H7a3 3 0 00-3 3v2h10zm-7-9a3.5 3.5 0 110-7 3.5 3.5 0 010 7z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14l2 2 4-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 3h10a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V5a2 2 0 012-2z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3v18h18"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 15l3-3 3 2 5-6"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M17 20h5v-2a4 4 0 00-4-4h-1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 20H2v-2a4 4 0 014-4h1"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M16 3.13a4 4 0 010 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 3.13a4 4 0 000 7.75"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 12a4 4 0 100-8 4 4 0 000 8z"]], template: function HomePage_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275conditionalCreate(0, HomePage_Conditional_0_Template, 2, 1, "div", 0);
-      \u0275\u0275elementStart(1, "section", 1)(2, "span", 2);
-      \u0275\u0275text(3);
+      \u0275\u0275elementStart(1, "section", 1);
+      \u0275\u0275conditionalCreate(2, HomePage_Conditional_2_Template, 2, 1, "span", 2);
+      \u0275\u0275elementStart(3, "span", 3);
+      \u0275\u0275text(4);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(4, "h1");
-      \u0275\u0275text(5);
-      \u0275\u0275pipe(6, "translate");
-      \u0275\u0275conditionalCreate(7, HomePage_Conditional_7_Template, 3, 1);
+      \u0275\u0275elementStart(5, "h1");
+      \u0275\u0275text(6);
+      \u0275\u0275pipe(7, "translate");
+      \u0275\u0275conditionalCreate(8, HomePage_Conditional_8_Template, 3, 1);
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(8, "p");
-      \u0275\u0275text(9);
-      \u0275\u0275pipe(10, "translate");
+      \u0275\u0275elementStart(9, "p");
+      \u0275\u0275text(10);
+      \u0275\u0275pipe(11, "translate");
       \u0275\u0275elementEnd()();
-      \u0275\u0275elementStart(11, "div", 3);
-      \u0275\u0275text(12);
-      \u0275\u0275pipe(13, "translate");
+      \u0275\u0275elementStart(12, "div", 4)(13, "span");
+      \u0275\u0275text(14);
+      \u0275\u0275pipe(15, "translate");
       \u0275\u0275elementEnd();
-      \u0275\u0275elementStart(14, "div", 4);
-      \u0275\u0275repeaterCreate(15, HomePage_For_16_Template, 1, 1, null, null, \u0275\u0275repeaterTrackByIdentity);
+      \u0275\u0275conditionalCreate(16, HomePage_Conditional_16_Template, 3, 3, "button", 5);
+      \u0275\u0275elementEnd();
+      \u0275\u0275elementStart(17, "div", 6);
+      \u0275\u0275repeaterCreate(18, HomePage_For_19_Template, 1, 1, null, null, \u0275\u0275repeaterTrackByIdentity);
       \u0275\u0275elementEnd();
     }
     if (rf & 2) {
-      let tmp_3_0;
+      let tmp_1_0;
+      let tmp_4_0;
       \u0275\u0275conditional(ctx.error() ? 0 : -1);
-      \u0275\u0275advance(3);
+      \u0275\u0275advance(2);
+      \u0275\u0275conditional((tmp_1_0 = ctx.branchLabel()) ? 2 : -1, tmp_1_0);
+      \u0275\u0275advance(2);
       \u0275\u0275textInterpolate(ctx.today());
       \u0275\u0275advance(2);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 6, "login.hi"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(7, 10, "login.hi"));
       \u0275\u0275advance(2);
-      \u0275\u0275conditional(((tmp_3_0 = ctx.me()) == null ? null : tmp_3_0.name) ? 7 : -1);
+      \u0275\u0275conditional(((tmp_4_0 = ctx.me()) == null ? null : tmp_4_0.name) ? 8 : -1);
       \u0275\u0275advance(2);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(10, 8, "home.heroTagline"));
-      \u0275\u0275advance(3);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(13, 10, "home.modules"));
-      \u0275\u0275advance(3);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(11, 12, "home.heroTagline"));
+      \u0275\u0275advance(4);
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(15, 14, "home.modules"));
+      \u0275\u0275advance(2);
+      \u0275\u0275conditional(ctx.visibleModuleCount() > 9 ? 16 : -1);
+      \u0275\u0275advance();
+      \u0275\u0275classProp("cis-show-all", ctx.showAllModules());
+      \u0275\u0275advance();
       \u0275\u0275repeater(ctx.cards());
     }
-  }, dependencies: [RouterLink, TranslatePipe], styles: ['\n\n[_nghost-%COMP%] {\n  display: block;\n}\n.cis-home-shell[_ngcontent-%COMP%] {\n  min-height: calc(100vh - 64px);\n  padding: 28px;\n  border-radius: 28px;\n  background:\n    radial-gradient(\n      circle at 10% 12%,\n      rgba(var(--cis-primary-rgb), 0.12),\n      transparent 28%),\n    linear-gradient(\n      135deg,\n      var(--cis-primary-soft) 0%,\n      var(--cis-surface) 42%,\n      var(--cis-page) 100%);\n}\n.cis-home-header[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.cis-home-brand[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: baseline;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.cis-home-brand-name[_ngcontent-%COMP%] {\n  color: var(--cis-primary-strong);\n  font-size: 24px;\n  font-weight: 900;\n  letter-spacing: -0.03em;\n}\n.cis-home-brand-divider[_ngcontent-%COMP%] {\n  color: var(--cis-muted);\n  font-size: 20px;\n  font-weight: 300;\n}\n.cis-home-brand-tagline[_ngcontent-%COMP%] {\n  color: var(--cis-muted);\n  font-size: 13px;\n  font-weight: 600;\n  font-style: italic;\n}\n.cis-home-header[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  margin: 0;\n  color: var(--cis-primary-strong);\n  font-size: 28px;\n  font-weight: 900;\n  letter-spacing: -0.04em;\n}\n.cis-home-header[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%]    + div[_ngcontent-%COMP%] {\n  margin-top: 6px;\n  color: var(--cis-muted);\n  font-size: 12px;\n  font-weight: 700;\n}\n.cis-home-error[_ngcontent-%COMP%] {\n  margin-top: 16px;\n  color: #b91c1c;\n  font-size: 14px;\n}\n.dark[_nghost-%COMP%]   .cis-home-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-home-error[_ngcontent-%COMP%] {\n  color: #fca5a5;\n}\n.cis-home-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(5, minmax(0, 1fr));\n  gap: 18px;\n  margin: 28px 0 0;\n}\n.cis-home-tile[_ngcontent-%COMP%] {\n  --tile:\n    93,\n    75,\n    191;\n  --tile-deep:\n    64,\n    51,\n    132;\n  position: relative;\n  display: flex;\n  min-height: 150px;\n  align-items: center;\n  justify-content: space-between;\n  overflow: hidden;\n  border: 1px solid rgba(var(--tile), 0.22);\n  border-radius: 24px;\n  background:\n    linear-gradient(\n      135deg,\n      var(--cis-surface),\n      rgba(var(--tile), 0.12));\n  padding: 22px;\n  color: inherit;\n  text-decoration: none;\n  box-shadow: 0 18px 45px rgba(var(--tile), 0.12);\n  transition:\n    transform 180ms ease,\n    border-color 180ms ease,\n    box-shadow 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+2) {\n  --tile:\n    34,\n    181,\n    115;\n  --tile-deep:\n    21,\n    128,\n    61;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+3) {\n  --tile:\n    245,\n    158,\n    11;\n  --tile-deep:\n    194,\n    65,\n    12;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+4) {\n  --tile:\n    20,\n    184,\n    196;\n  --tile-deep:\n    14,\n    116,\n    144;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+5) {\n  --tile:\n    236,\n    72,\n    153;\n  --tile-deep:\n    190,\n    24,\n    93;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+6) {\n  --tile:\n    59,\n    130,\n    246;\n  --tile-deep:\n    29,\n    78,\n    216;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover {\n  border-color: rgba(var(--tile), 0.5);\n  box-shadow: 0 24px 60px rgba(var(--tile), 0.24);\n  transform: translateY(-3px);\n}\n.cis-home-tile[_ngcontent-%COMP%]::before {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background:\n    linear-gradient(\n      135deg,\n      rgba(var(--tile), 0.06),\n      rgba(var(--tile), 0.18));\n  opacity: 0;\n  transition: opacity 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover::before {\n  opacity: 1;\n}\n.cis-home-tile-watermark[_ngcontent-%COMP%] {\n  position: absolute;\n  top: -58px;\n  right: -54px;\n  color: rgba(var(--tile), 0.14);\n  pointer-events: none;\n}\n.cis-home-tile-content[_ngcontent-%COMP%] {\n  position: relative;\n  z-index: 1;\n  display: flex;\n  min-width: 0;\n  align-items: center;\n  gap: 16px;\n}\n.cis-home-tile-icon[_ngcontent-%COMP%] {\n  display: grid;\n  width: 58px;\n  height: 58px;\n  flex-shrink: 0;\n  place-items: center;\n  border-radius: 18px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--tile)),\n      rgb(var(--tile-deep)));\n  color: #ffffff;\n  box-shadow: 0 14px 28px rgba(var(--tile), 0.3);\n}\n.cis-home-tile-copy[_ngcontent-%COMP%] {\n  min-width: 0;\n}\n.cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n  overflow: hidden;\n  color: var(--cis-text);\n  font-size: 16px;\n  font-weight: 900;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  transition: color 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover   .cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n  color: rgb(var(--tile-deep));\n}\n.cis-home-tile-copy[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 6px 0 0;\n  color: var(--cis-muted);\n  font-size: 12px;\n  line-height: 1.45;\n}\n@media (max-width: 1400px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (max-width: 1100px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n  }\n}\n@media (max-width: 820px) {\n  .cis-home-shell[_ngcontent-%COMP%] {\n    padding: 18px;\n  }\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 560px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n}\n.cis-home-hero[_ngcontent-%COMP%], \n.cis-home-section-label[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-home-hero[_ngcontent-%COMP%] {\n    position: relative;\n    display: block;\n    overflow: hidden;\n    margin-top: 8px;\n    padding: 22px 20px 24px;\n    border-radius: 26px;\n    background:\n      linear-gradient(\n        135deg,\n        #403384 0%,\n        #5d4bbf 55%,\n        #8476d0 100%);\n    color: #ffffff;\n    box-shadow: 0 18px 36px rgba(var(--cis-primary-rgb), 0.3);\n    animation: _ngcontent-%COMP%_cis-home-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::before, \n   .cis-home-hero[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    pointer-events: none;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::before {\n    top: -46px;\n    right: -34px;\n    width: 150px;\n    height: 150px;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::after {\n    right: 54px;\n    bottom: -52px;\n    width: 110px;\n    height: 110px;\n    background: rgba(255, 255, 255, 0.08);\n  }\n  .cis-home-hero-date[_ngcontent-%COMP%] {\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    opacity: 0.8;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    margin: 8px 0 0;\n    font-size: 24px;\n    font-weight: 900;\n    letter-spacing: -0.03em;\n    line-height: 1.15;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n    color: #f5dabf;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    position: relative;\n    z-index: 1;\n    margin: 8px 0 0;\n    max-width: 240px;\n    font-size: 13px;\n    line-height: 1.5;\n    opacity: 0.85;\n  }\n  .cis-home-section-label[_ngcontent-%COMP%] {\n    display: block;\n    margin: 22px 4px 0;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 800;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n  }\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 12px;\n    margin-top: 12px;\n  }\n  .cis-home-tile[_ngcontent-%COMP%] {\n    min-height: 0;\n    flex-direction: column;\n    justify-content: flex-start;\n    padding: 16px 6px 14px;\n    border-radius: 20px;\n    box-shadow: 0 8px 20px rgba(var(--tile), 0.1);\n    animation: _ngcontent-%COMP%_cis-home-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+4) {\n    animation-delay: 0.06s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+7) {\n    animation-delay: 0.12s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+10) {\n    animation-delay: 0.18s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:hover {\n    transform: none;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:active {\n    transform: scale(0.95);\n  }\n  .cis-home-tile-watermark[_ngcontent-%COMP%], \n   .cis-home-tile-copy[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-home-tile-content[_ngcontent-%COMP%] {\n    width: 100%;\n    flex-direction: column;\n    gap: 10px;\n  }\n  .cis-home-tile-icon[_ngcontent-%COMP%] {\n    width: 52px;\n    height: 52px;\n    border-radius: 16px;\n  }\n  .cis-home-tile-copy[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n    display: -webkit-box;\n    overflow: hidden;\n    font-size: 12px;\n    font-weight: 800;\n    line-height: 1.25;\n    text-align: center;\n    white-space: normal;\n    -webkit-box-orient: vertical;\n    -webkit-line-clamp: 2;\n  }\n}\n@media (max-width: 340px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-home-rise {\n  from {\n    opacity: 0;\n    transform: translateY(14px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-home-hero[_ngcontent-%COMP%], \n   .cis-home-tile[_ngcontent-%COMP%] {\n    animation: none;\n  }\n}\n/*# sourceMappingURL=home.page.css.map */'] });
+  }, dependencies: [RouterLink, TranslatePipe], styles: ['@charset "UTF-8";\n\n\n\n[_nghost-%COMP%] {\n  display: block;\n}\n.cis-home-shell[_ngcontent-%COMP%] {\n  min-height: calc(100vh - 64px);\n  padding: 28px;\n  border-radius: 28px;\n  background:\n    radial-gradient(\n      circle at 10% 12%,\n      rgba(var(--cis-primary-rgb), 0.12),\n      transparent 28%),\n    linear-gradient(\n      135deg,\n      var(--cis-primary-soft) 0%,\n      var(--cis-surface) 42%,\n      var(--cis-page) 100%);\n}\n.cis-home-header[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.cis-home-brand[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: baseline;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.cis-home-brand-name[_ngcontent-%COMP%] {\n  color: var(--cis-primary-strong);\n  font-size: 24px;\n  font-weight: 900;\n  letter-spacing: -0.03em;\n}\n.cis-home-brand-divider[_ngcontent-%COMP%] {\n  color: var(--cis-muted);\n  font-size: 20px;\n  font-weight: 300;\n}\n.cis-home-brand-tagline[_ngcontent-%COMP%] {\n  color: var(--cis-muted);\n  font-size: 13px;\n  font-weight: 600;\n  font-style: italic;\n}\n.cis-home-header[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%] {\n  margin: 0;\n  color: var(--cis-primary-strong);\n  font-size: 28px;\n  font-weight: 900;\n  letter-spacing: -0.04em;\n}\n.cis-home-header[_ngcontent-%COMP%]   h2[_ngcontent-%COMP%]    + div[_ngcontent-%COMP%] {\n  margin-top: 6px;\n  color: var(--cis-muted);\n  font-size: 12px;\n  font-weight: 700;\n}\n.cis-home-error[_ngcontent-%COMP%] {\n  margin-top: 16px;\n  color: #b91c1c;\n  font-size: 14px;\n}\n.dark[_nghost-%COMP%]   .cis-home-error[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-home-error[_ngcontent-%COMP%] {\n  color: #fca5a5;\n}\n.cis-home-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(5, minmax(0, 1fr));\n  gap: 18px;\n  margin: 28px 0 0;\n}\n.cis-home-tile[_ngcontent-%COMP%] {\n  --tile: var(--p-500-rgb, 93, 75, 191);\n  --tile-deep: var(--p-700-rgb, 64, 51, 132);\n  position: relative;\n  display: flex;\n  min-height: 150px;\n  align-items: center;\n  justify-content: space-between;\n  overflow: hidden;\n  border: 1px solid rgba(var(--tile), 0.22);\n  border-radius: 24px;\n  background:\n    linear-gradient(\n      135deg,\n      var(--cis-surface),\n      rgba(var(--tile), 0.12));\n  padding: 22px;\n  color: inherit;\n  text-decoration: none;\n  box-shadow: 0 18px 45px rgba(var(--tile), 0.12);\n  transition:\n    transform 180ms ease,\n    border-color 180ms ease,\n    box-shadow 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+2) {\n  --tile:\n    34,\n    181,\n    115;\n  --tile-deep:\n    21,\n    128,\n    61;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+3) {\n  --tile:\n    245,\n    158,\n    11;\n  --tile-deep:\n    194,\n    65,\n    12;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+4) {\n  --tile:\n    20,\n    184,\n    196;\n  --tile-deep:\n    14,\n    116,\n    144;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+5) {\n  --tile:\n    236,\n    72,\n    153;\n  --tile-deep:\n    190,\n    24,\n    93;\n}\n.cis-home-tile[_ngcontent-%COMP%]:nth-child(6n+6) {\n  --tile:\n    59,\n    130,\n    246;\n  --tile-deep:\n    29,\n    78,\n    216;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover {\n  border-color: rgba(var(--tile), 0.5);\n  box-shadow: 0 24px 60px rgba(var(--tile), 0.24);\n  transform: translateY(-3px);\n}\n.cis-home-tile[_ngcontent-%COMP%]::before {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background:\n    linear-gradient(\n      135deg,\n      rgba(var(--tile), 0.06),\n      rgba(var(--tile), 0.18));\n  opacity: 0;\n  transition: opacity 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover::before {\n  opacity: 1;\n}\n.cis-home-tile-watermark[_ngcontent-%COMP%] {\n  position: absolute;\n  top: -58px;\n  right: -54px;\n  color: rgba(var(--tile), 0.14);\n  pointer-events: none;\n}\n.cis-home-tile-content[_ngcontent-%COMP%] {\n  position: relative;\n  z-index: 1;\n  display: flex;\n  min-width: 0;\n  align-items: center;\n  gap: 16px;\n}\n.cis-home-tile-icon[_ngcontent-%COMP%] {\n  display: grid;\n  width: 58px;\n  height: 58px;\n  flex-shrink: 0;\n  place-items: center;\n  border-radius: 18px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--tile)),\n      rgb(var(--tile-deep)));\n  color: #ffffff;\n  box-shadow: 0 14px 28px rgba(var(--tile), 0.3);\n}\n.cis-home-tile-copy[_ngcontent-%COMP%] {\n  min-width: 0;\n}\n.cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n  overflow: hidden;\n  color: var(--cis-text);\n  font-size: 16px;\n  font-weight: 900;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  transition: color 180ms ease;\n}\n.cis-home-tile[_ngcontent-%COMP%]:hover   .cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n  color: rgb(var(--tile-deep));\n}\n.cis-home-tile-copy[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 6px 0 0;\n  color: var(--cis-muted);\n  font-size: 12px;\n  line-height: 1.45;\n}\n@media (max-width: 1400px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (max-width: 1100px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n  }\n}\n@media (max-width: 820px) {\n  .cis-home-shell[_ngcontent-%COMP%] {\n    padding: 18px;\n  }\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 560px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n}\n.cis-home-hero[_ngcontent-%COMP%] {\n  position: relative;\n  display: block;\n  overflow: hidden;\n  padding: 18px 24px;\n  border-radius: 20px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--p-700)) 0%,\n      rgb(var(--p-500)) 55%,\n      rgb(var(--p-400)) 100%);\n  color: #ffffff;\n  box-shadow: 0 14px 30px rgba(var(--cis-primary-rgb), 0.22);\n}\n.cis-home-hero[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n  margin: 4px 0 0;\n  font-size: 20px;\n  font-weight: 800;\n  letter-spacing: -0.01em;\n}\n.cis-home-hero[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  margin: 4px 0 0;\n  font-size: 12.5px;\n  opacity: 0.85;\n}\n.cis-home-hero-date[_ngcontent-%COMP%] {\n  font-size: 10.5px;\n  font-weight: 700;\n  letter-spacing: 0.12em;\n  text-transform: uppercase;\n  opacity: 0.75;\n}\n.cis-home-hero-branch[_ngcontent-%COMP%] {\n  position: absolute;\n  top: 14px;\n  right: 16px;\n  z-index: 1;\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  padding: 5px 12px;\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.16);\n  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.06em;\n  text-transform: uppercase;\n}\n.cis-home-hero-branch[_ngcontent-%COMP%]::before {\n  content: "";\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #ffffff;\n  box-shadow: 0 0 8px rgba(255, 255, 255, 0.9);\n}\n.cis-home-section-label[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-home-hero[_ngcontent-%COMP%] {\n    margin-top: 8px;\n    padding: 22px 20px 24px;\n    border-radius: 26px;\n    box-shadow: 0 18px 36px rgba(var(--cis-primary-rgb), 0.3);\n    animation: _ngcontent-%COMP%_cis-home-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::before, \n   .cis-home-hero[_ngcontent-%COMP%]::after {\n    content: "";\n    position: absolute;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    pointer-events: none;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::before {\n    top: -46px;\n    right: -34px;\n    width: 150px;\n    height: 150px;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]::after {\n    right: 54px;\n    bottom: -52px;\n    width: 110px;\n    height: 110px;\n    background: rgba(255, 255, 255, 0.08);\n  }\n  .cis-home-hero-date[_ngcontent-%COMP%] {\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    opacity: 0.8;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%] {\n    margin: 8px 0 0;\n    font-size: 24px;\n    font-weight: 900;\n    letter-spacing: -0.03em;\n    line-height: 1.15;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   h1[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n    color: #f5dabf;\n  }\n  .cis-home-hero[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    position: relative;\n    z-index: 1;\n    margin: 8px 0 0;\n    max-width: 240px;\n    font-size: 13px;\n    line-height: 1.5;\n    opacity: 0.85;\n  }\n  .cis-home-section-label[_ngcontent-%COMP%] {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    margin: 22px 4px 0;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 800;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n  }\n  .cis-home-viewall[_ngcontent-%COMP%] {\n    border: 0;\n    background: none;\n    padding: 2px 0;\n    color: rgb(var(--p-500));\n    font-size: 11.5px;\n    font-weight: 700;\n    letter-spacing: 0.02em;\n    text-transform: none;\n    cursor: pointer;\n  }\n  .cis-home-viewall[_ngcontent-%COMP%]:active {\n    opacity: 0.7;\n  }\n  .cis-home-grid[_ngcontent-%COMP%]:not(.cis-show-all)   .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+10) {\n    display: none;\n  }\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 12px;\n    margin-top: 12px;\n  }\n  .cis-home-tile[_ngcontent-%COMP%] {\n    min-height: 0;\n    flex-direction: column;\n    justify-content: flex-start;\n    padding: 10px 4px 8px;\n    border-color: transparent;\n    border-radius: 20px;\n    background: none;\n    box-shadow: none;\n    animation: _ngcontent-%COMP%_cis-home-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:hover {\n    border-color: transparent;\n    box-shadow: none;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]::before {\n    display: none;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+4) {\n    animation-delay: 0.06s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+7) {\n    animation-delay: 0.12s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:nth-child(n+10) {\n    animation-delay: 0.18s;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:hover {\n    transform: none;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:active {\n    transform: scale(0.95);\n  }\n  .cis-home-tile-watermark[_ngcontent-%COMP%], \n   .cis-home-tile-copy[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .cis-home-tile-content[_ngcontent-%COMP%] {\n    width: 100%;\n    flex-direction: column;\n    gap: 10px;\n  }\n  .cis-home-tile-icon[_ngcontent-%COMP%] {\n    width: 64px;\n    height: 64px;\n    border-radius: 50%;\n    background: rgba(var(--p-500-rgb), 0.13);\n    color: rgb(var(--p-700));\n    box-shadow: none;\n    transition: background 180ms ease, transform 180ms ease;\n  }\n  .cis-home-tile[_ngcontent-%COMP%]:active   .cis-home-tile-icon[_ngcontent-%COMP%] {\n    background: rgba(var(--p-500-rgb), 0.24);\n  }\n  .cis-home-tile-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n    width: 27px;\n    height: 27px;\n  }\n  .dark[_nghost-%COMP%]   .cis-home-tile-icon[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .cis-home-tile-icon[_ngcontent-%COMP%] {\n    background: rgba(var(--p-500-rgb), 0.22);\n    color: rgb(var(--p-300));\n  }\n  .cis-home-tile-copy[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .cis-home-tile-copy[_ngcontent-%COMP%]   div[_ngcontent-%COMP%] {\n    display: -webkit-box;\n    overflow: hidden;\n    font-size: 12px;\n    font-weight: 500;\n    line-height: 1.25;\n    text-align: center;\n    white-space: normal;\n    -webkit-box-orient: vertical;\n    -webkit-line-clamp: 2;\n  }\n}\n@media (max-width: 340px) {\n  .cis-home-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@keyframes _ngcontent-%COMP%_cis-home-rise {\n  from {\n    opacity: 0;\n    transform: translateY(14px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-home-hero[_ngcontent-%COMP%], \n   .cis-home-tile[_ngcontent-%COMP%] {\n    animation: none;\n  }\n}\n/*# sourceMappingURL=home.page.css.map */'] });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(HomePage, [{
@@ -18675,13 +18726,23 @@ var HomePage = class _HomePage {
 
 <!-- Mobile-only hero (hidden on desktop via home.page.scss): greeting, date and tagline. -->
 <section class="cis-home-hero" aria-label="Welcome">
+  @if (branchLabel(); as branch) {
+    <span class="cis-home-hero-branch">{{ branch }}</span>
+  }
   <span class="cis-home-hero-date">{{ today() }}</span>
   <h1>{{ 'login.hi' | translate }}@if (me()?.name) {, <span>{{ me()!.name }}</span>}</h1>
   <p>{{ 'home.heroTagline' | translate }}</p>
 </section>
-<div class="cis-home-section-label">{{ 'home.modules' | translate }}</div>
+<div class="cis-home-section-label">
+  <span>{{ 'home.modules' | translate }}</span>
+  @if (visibleModuleCount() > 9) {
+    <button type="button" class="cis-home-viewall" (click)="toggleShowAllModules()">
+      {{ (showAllModules() ? 'home.showLess' : 'home.viewAll') | translate }}
+    </button>
+  }
+</div>
 
-<div class="cis-home-grid">
+<div class="cis-home-grid" [class.cis-show-all]="showAllModules()">
   @for (c of cards(); track c) {
     @if (!c.hidden) {
       <a
@@ -19047,11 +19108,11 @@ var HomePage = class _HomePage {
   }
 </div>
 <!-- </div> -->
-`, styles: ['/* src/app/features/home/home.page.scss */\n:host {\n  display: block;\n}\n.cis-home-shell {\n  min-height: calc(100vh - 64px);\n  padding: 28px;\n  border-radius: 28px;\n  background:\n    radial-gradient(\n      circle at 10% 12%,\n      rgba(var(--cis-primary-rgb), 0.12),\n      transparent 28%),\n    linear-gradient(\n      135deg,\n      var(--cis-primary-soft) 0%,\n      var(--cis-surface) 42%,\n      var(--cis-page) 100%);\n}\n.cis-home-header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.cis-home-brand {\n  display: flex;\n  align-items: baseline;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.cis-home-brand-name {\n  color: var(--cis-primary-strong);\n  font-size: 24px;\n  font-weight: 900;\n  letter-spacing: -0.03em;\n}\n.cis-home-brand-divider {\n  color: var(--cis-muted);\n  font-size: 20px;\n  font-weight: 300;\n}\n.cis-home-brand-tagline {\n  color: var(--cis-muted);\n  font-size: 13px;\n  font-weight: 600;\n  font-style: italic;\n}\n.cis-home-header h2 {\n  margin: 0;\n  color: var(--cis-primary-strong);\n  font-size: 28px;\n  font-weight: 900;\n  letter-spacing: -0.04em;\n}\n.cis-home-header h2 + div {\n  margin-top: 6px;\n  color: var(--cis-muted);\n  font-size: 12px;\n  font-weight: 700;\n}\n.cis-home-error {\n  margin-top: 16px;\n  color: #b91c1c;\n  font-size: 14px;\n}\n:host-context(.dark) .cis-home-error {\n  color: #fca5a5;\n}\n.cis-home-grid {\n  display: grid;\n  grid-template-columns: repeat(5, minmax(0, 1fr));\n  gap: 18px;\n  margin: 28px 0 0;\n}\n.cis-home-tile {\n  --tile:\n    93,\n    75,\n    191;\n  --tile-deep:\n    64,\n    51,\n    132;\n  position: relative;\n  display: flex;\n  min-height: 150px;\n  align-items: center;\n  justify-content: space-between;\n  overflow: hidden;\n  border: 1px solid rgba(var(--tile), 0.22);\n  border-radius: 24px;\n  background:\n    linear-gradient(\n      135deg,\n      var(--cis-surface),\n      rgba(var(--tile), 0.12));\n  padding: 22px;\n  color: inherit;\n  text-decoration: none;\n  box-shadow: 0 18px 45px rgba(var(--tile), 0.12);\n  transition:\n    transform 180ms ease,\n    border-color 180ms ease,\n    box-shadow 180ms ease;\n}\n.cis-home-tile:nth-child(6n+2) {\n  --tile:\n    34,\n    181,\n    115;\n  --tile-deep:\n    21,\n    128,\n    61;\n}\n.cis-home-tile:nth-child(6n+3) {\n  --tile:\n    245,\n    158,\n    11;\n  --tile-deep:\n    194,\n    65,\n    12;\n}\n.cis-home-tile:nth-child(6n+4) {\n  --tile:\n    20,\n    184,\n    196;\n  --tile-deep:\n    14,\n    116,\n    144;\n}\n.cis-home-tile:nth-child(6n+5) {\n  --tile:\n    236,\n    72,\n    153;\n  --tile-deep:\n    190,\n    24,\n    93;\n}\n.cis-home-tile:nth-child(6n+6) {\n  --tile:\n    59,\n    130,\n    246;\n  --tile-deep:\n    29,\n    78,\n    216;\n}\n.cis-home-tile:hover {\n  border-color: rgba(var(--tile), 0.5);\n  box-shadow: 0 24px 60px rgba(var(--tile), 0.24);\n  transform: translateY(-3px);\n}\n.cis-home-tile::before {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background:\n    linear-gradient(\n      135deg,\n      rgba(var(--tile), 0.06),\n      rgba(var(--tile), 0.18));\n  opacity: 0;\n  transition: opacity 180ms ease;\n}\n.cis-home-tile:hover::before {\n  opacity: 1;\n}\n.cis-home-tile-watermark {\n  position: absolute;\n  top: -58px;\n  right: -54px;\n  color: rgba(var(--tile), 0.14);\n  pointer-events: none;\n}\n.cis-home-tile-content {\n  position: relative;\n  z-index: 1;\n  display: flex;\n  min-width: 0;\n  align-items: center;\n  gap: 16px;\n}\n.cis-home-tile-icon {\n  display: grid;\n  width: 58px;\n  height: 58px;\n  flex-shrink: 0;\n  place-items: center;\n  border-radius: 18px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--tile)),\n      rgb(var(--tile-deep)));\n  color: #ffffff;\n  box-shadow: 0 14px 28px rgba(var(--tile), 0.3);\n}\n.cis-home-tile-copy {\n  min-width: 0;\n}\n.cis-home-tile-copy div {\n  overflow: hidden;\n  color: var(--cis-text);\n  font-size: 16px;\n  font-weight: 900;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  transition: color 180ms ease;\n}\n.cis-home-tile:hover .cis-home-tile-copy div {\n  color: rgb(var(--tile-deep));\n}\n.cis-home-tile-copy p {\n  margin: 6px 0 0;\n  color: var(--cis-muted);\n  font-size: 12px;\n  line-height: 1.45;\n}\n@media (max-width: 1400px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (max-width: 1100px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n  }\n}\n@media (max-width: 820px) {\n  .cis-home-shell {\n    padding: 18px;\n  }\n  .cis-home-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 560px) {\n  .cis-home-grid {\n    grid-template-columns: 1fr;\n  }\n}\n.cis-home-hero,\n.cis-home-section-label {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-home-hero {\n    position: relative;\n    display: block;\n    overflow: hidden;\n    margin-top: 8px;\n    padding: 22px 20px 24px;\n    border-radius: 26px;\n    background:\n      linear-gradient(\n        135deg,\n        #403384 0%,\n        #5d4bbf 55%,\n        #8476d0 100%);\n    color: #ffffff;\n    box-shadow: 0 18px 36px rgba(var(--cis-primary-rgb), 0.3);\n    animation: cis-home-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-hero::before,\n  .cis-home-hero::after {\n    content: "";\n    position: absolute;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    pointer-events: none;\n  }\n  .cis-home-hero::before {\n    top: -46px;\n    right: -34px;\n    width: 150px;\n    height: 150px;\n  }\n  .cis-home-hero::after {\n    right: 54px;\n    bottom: -52px;\n    width: 110px;\n    height: 110px;\n    background: rgba(255, 255, 255, 0.08);\n  }\n  .cis-home-hero-date {\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    opacity: 0.8;\n  }\n  .cis-home-hero h1 {\n    margin: 8px 0 0;\n    font-size: 24px;\n    font-weight: 900;\n    letter-spacing: -0.03em;\n    line-height: 1.15;\n  }\n  .cis-home-hero h1 span {\n    color: #f5dabf;\n  }\n  .cis-home-hero p {\n    position: relative;\n    z-index: 1;\n    margin: 8px 0 0;\n    max-width: 240px;\n    font-size: 13px;\n    line-height: 1.5;\n    opacity: 0.85;\n  }\n  .cis-home-section-label {\n    display: block;\n    margin: 22px 4px 0;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 800;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n  }\n  .cis-home-grid {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 12px;\n    margin-top: 12px;\n  }\n  .cis-home-tile {\n    min-height: 0;\n    flex-direction: column;\n    justify-content: flex-start;\n    padding: 16px 6px 14px;\n    border-radius: 20px;\n    box-shadow: 0 8px 20px rgba(var(--tile), 0.1);\n    animation: cis-home-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-tile:nth-child(n+4) {\n    animation-delay: 0.06s;\n  }\n  .cis-home-tile:nth-child(n+7) {\n    animation-delay: 0.12s;\n  }\n  .cis-home-tile:nth-child(n+10) {\n    animation-delay: 0.18s;\n  }\n  .cis-home-tile:hover {\n    transform: none;\n  }\n  .cis-home-tile:active {\n    transform: scale(0.95);\n  }\n  .cis-home-tile-watermark,\n  .cis-home-tile-copy p {\n    display: none;\n  }\n  .cis-home-tile-content {\n    width: 100%;\n    flex-direction: column;\n    gap: 10px;\n  }\n  .cis-home-tile-icon {\n    width: 52px;\n    height: 52px;\n    border-radius: 16px;\n  }\n  .cis-home-tile-copy {\n    width: 100%;\n  }\n  .cis-home-tile-copy div {\n    display: -webkit-box;\n    overflow: hidden;\n    font-size: 12px;\n    font-weight: 800;\n    line-height: 1.25;\n    text-align: center;\n    white-space: normal;\n    -webkit-box-orient: vertical;\n    -webkit-line-clamp: 2;\n  }\n}\n@media (max-width: 340px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@keyframes cis-home-rise {\n  from {\n    opacity: 0;\n    transform: translateY(14px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-home-hero,\n  .cis-home-tile {\n    animation: none;\n  }\n}\n/*# sourceMappingURL=home.page.css.map */\n'] }]
+`, styles: ['@charset "UTF-8";\n\n/* src/app/features/home/home.page.scss */\n:host {\n  display: block;\n}\n.cis-home-shell {\n  min-height: calc(100vh - 64px);\n  padding: 28px;\n  border-radius: 28px;\n  background:\n    radial-gradient(\n      circle at 10% 12%,\n      rgba(var(--cis-primary-rgb), 0.12),\n      transparent 28%),\n    linear-gradient(\n      135deg,\n      var(--cis-primary-soft) 0%,\n      var(--cis-surface) 42%,\n      var(--cis-page) 100%);\n}\n.cis-home-header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n}\n.cis-home-brand {\n  display: flex;\n  align-items: baseline;\n  gap: 10px;\n  flex-wrap: wrap;\n}\n.cis-home-brand-name {\n  color: var(--cis-primary-strong);\n  font-size: 24px;\n  font-weight: 900;\n  letter-spacing: -0.03em;\n}\n.cis-home-brand-divider {\n  color: var(--cis-muted);\n  font-size: 20px;\n  font-weight: 300;\n}\n.cis-home-brand-tagline {\n  color: var(--cis-muted);\n  font-size: 13px;\n  font-weight: 600;\n  font-style: italic;\n}\n.cis-home-header h2 {\n  margin: 0;\n  color: var(--cis-primary-strong);\n  font-size: 28px;\n  font-weight: 900;\n  letter-spacing: -0.04em;\n}\n.cis-home-header h2 + div {\n  margin-top: 6px;\n  color: var(--cis-muted);\n  font-size: 12px;\n  font-weight: 700;\n}\n.cis-home-error {\n  margin-top: 16px;\n  color: #b91c1c;\n  font-size: 14px;\n}\n:host-context(.dark) .cis-home-error {\n  color: #fca5a5;\n}\n.cis-home-grid {\n  display: grid;\n  grid-template-columns: repeat(5, minmax(0, 1fr));\n  gap: 18px;\n  margin: 28px 0 0;\n}\n.cis-home-tile {\n  --tile: var(--p-500-rgb, 93, 75, 191);\n  --tile-deep: var(--p-700-rgb, 64, 51, 132);\n  position: relative;\n  display: flex;\n  min-height: 150px;\n  align-items: center;\n  justify-content: space-between;\n  overflow: hidden;\n  border: 1px solid rgba(var(--tile), 0.22);\n  border-radius: 24px;\n  background:\n    linear-gradient(\n      135deg,\n      var(--cis-surface),\n      rgba(var(--tile), 0.12));\n  padding: 22px;\n  color: inherit;\n  text-decoration: none;\n  box-shadow: 0 18px 45px rgba(var(--tile), 0.12);\n  transition:\n    transform 180ms ease,\n    border-color 180ms ease,\n    box-shadow 180ms ease;\n}\n.cis-home-tile:nth-child(6n+2) {\n  --tile:\n    34,\n    181,\n    115;\n  --tile-deep:\n    21,\n    128,\n    61;\n}\n.cis-home-tile:nth-child(6n+3) {\n  --tile:\n    245,\n    158,\n    11;\n  --tile-deep:\n    194,\n    65,\n    12;\n}\n.cis-home-tile:nth-child(6n+4) {\n  --tile:\n    20,\n    184,\n    196;\n  --tile-deep:\n    14,\n    116,\n    144;\n}\n.cis-home-tile:nth-child(6n+5) {\n  --tile:\n    236,\n    72,\n    153;\n  --tile-deep:\n    190,\n    24,\n    93;\n}\n.cis-home-tile:nth-child(6n+6) {\n  --tile:\n    59,\n    130,\n    246;\n  --tile-deep:\n    29,\n    78,\n    216;\n}\n.cis-home-tile:hover {\n  border-color: rgba(var(--tile), 0.5);\n  box-shadow: 0 24px 60px rgba(var(--tile), 0.24);\n  transform: translateY(-3px);\n}\n.cis-home-tile::before {\n  content: "";\n  position: absolute;\n  inset: 0;\n  background:\n    linear-gradient(\n      135deg,\n      rgba(var(--tile), 0.06),\n      rgba(var(--tile), 0.18));\n  opacity: 0;\n  transition: opacity 180ms ease;\n}\n.cis-home-tile:hover::before {\n  opacity: 1;\n}\n.cis-home-tile-watermark {\n  position: absolute;\n  top: -58px;\n  right: -54px;\n  color: rgba(var(--tile), 0.14);\n  pointer-events: none;\n}\n.cis-home-tile-content {\n  position: relative;\n  z-index: 1;\n  display: flex;\n  min-width: 0;\n  align-items: center;\n  gap: 16px;\n}\n.cis-home-tile-icon {\n  display: grid;\n  width: 58px;\n  height: 58px;\n  flex-shrink: 0;\n  place-items: center;\n  border-radius: 18px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--tile)),\n      rgb(var(--tile-deep)));\n  color: #ffffff;\n  box-shadow: 0 14px 28px rgba(var(--tile), 0.3);\n}\n.cis-home-tile-copy {\n  min-width: 0;\n}\n.cis-home-tile-copy div {\n  overflow: hidden;\n  color: var(--cis-text);\n  font-size: 16px;\n  font-weight: 900;\n  text-overflow: ellipsis;\n  white-space: nowrap;\n  transition: color 180ms ease;\n}\n.cis-home-tile:hover .cis-home-tile-copy div {\n  color: rgb(var(--tile-deep));\n}\n.cis-home-tile-copy p {\n  margin: 6px 0 0;\n  color: var(--cis-muted);\n  font-size: 12px;\n  line-height: 1.45;\n}\n@media (max-width: 1400px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(4, minmax(0, 1fr));\n  }\n}\n@media (max-width: 1100px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n  }\n}\n@media (max-width: 820px) {\n  .cis-home-shell {\n    padding: 18px;\n  }\n  .cis-home-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@media (max-width: 560px) {\n  .cis-home-grid {\n    grid-template-columns: 1fr;\n  }\n}\n.cis-home-hero {\n  position: relative;\n  display: block;\n  overflow: hidden;\n  padding: 18px 24px;\n  border-radius: 20px;\n  background:\n    linear-gradient(\n      135deg,\n      rgb(var(--p-700)) 0%,\n      rgb(var(--p-500)) 55%,\n      rgb(var(--p-400)) 100%);\n  color: #ffffff;\n  box-shadow: 0 14px 30px rgba(var(--cis-primary-rgb), 0.22);\n}\n.cis-home-hero h1 {\n  margin: 4px 0 0;\n  font-size: 20px;\n  font-weight: 800;\n  letter-spacing: -0.01em;\n}\n.cis-home-hero p {\n  margin: 4px 0 0;\n  font-size: 12.5px;\n  opacity: 0.85;\n}\n.cis-home-hero-date {\n  font-size: 10.5px;\n  font-weight: 700;\n  letter-spacing: 0.12em;\n  text-transform: uppercase;\n  opacity: 0.75;\n}\n.cis-home-hero-branch {\n  position: absolute;\n  top: 14px;\n  right: 16px;\n  z-index: 1;\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  padding: 5px 12px;\n  border-radius: 999px;\n  background: rgba(255, 255, 255, 0.16);\n  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28);\n  -webkit-backdrop-filter: blur(6px);\n  backdrop-filter: blur(6px);\n  font-size: 11px;\n  font-weight: 800;\n  letter-spacing: 0.06em;\n  text-transform: uppercase;\n}\n.cis-home-hero-branch::before {\n  content: "";\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #ffffff;\n  box-shadow: 0 0 8px rgba(255, 255, 255, 0.9);\n}\n.cis-home-section-label {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-home-hero {\n    margin-top: 8px;\n    padding: 22px 20px 24px;\n    border-radius: 26px;\n    box-shadow: 0 18px 36px rgba(var(--cis-primary-rgb), 0.3);\n    animation: cis-home-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-hero::before,\n  .cis-home-hero::after {\n    content: "";\n    position: absolute;\n    border-radius: 50%;\n    background: rgba(255, 255, 255, 0.12);\n    pointer-events: none;\n  }\n  .cis-home-hero::before {\n    top: -46px;\n    right: -34px;\n    width: 150px;\n    height: 150px;\n  }\n  .cis-home-hero::after {\n    right: 54px;\n    bottom: -52px;\n    width: 110px;\n    height: 110px;\n    background: rgba(255, 255, 255, 0.08);\n  }\n  .cis-home-hero-date {\n    font-size: 11px;\n    font-weight: 700;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    opacity: 0.8;\n  }\n  .cis-home-hero h1 {\n    margin: 8px 0 0;\n    font-size: 24px;\n    font-weight: 900;\n    letter-spacing: -0.03em;\n    line-height: 1.15;\n  }\n  .cis-home-hero h1 span {\n    color: #f5dabf;\n  }\n  .cis-home-hero p {\n    position: relative;\n    z-index: 1;\n    margin: 8px 0 0;\n    max-width: 240px;\n    font-size: 13px;\n    line-height: 1.5;\n    opacity: 0.85;\n  }\n  .cis-home-section-label {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    margin: 22px 4px 0;\n    color: var(--cis-muted);\n    font-size: 11px;\n    font-weight: 800;\n    letter-spacing: 0.14em;\n    text-transform: uppercase;\n  }\n  .cis-home-viewall {\n    border: 0;\n    background: none;\n    padding: 2px 0;\n    color: rgb(var(--p-500));\n    font-size: 11.5px;\n    font-weight: 700;\n    letter-spacing: 0.02em;\n    text-transform: none;\n    cursor: pointer;\n  }\n  .cis-home-viewall:active {\n    opacity: 0.7;\n  }\n  .cis-home-grid:not(.cis-show-all) .cis-home-tile:nth-child(n+10) {\n    display: none;\n  }\n  .cis-home-grid {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 12px;\n    margin-top: 12px;\n  }\n  .cis-home-tile {\n    min-height: 0;\n    flex-direction: column;\n    justify-content: flex-start;\n    padding: 10px 4px 8px;\n    border-color: transparent;\n    border-radius: 20px;\n    background: none;\n    box-shadow: none;\n    animation: cis-home-rise 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-home-tile:hover {\n    border-color: transparent;\n    box-shadow: none;\n  }\n  .cis-home-tile::before {\n    display: none;\n  }\n  .cis-home-tile:nth-child(n+4) {\n    animation-delay: 0.06s;\n  }\n  .cis-home-tile:nth-child(n+7) {\n    animation-delay: 0.12s;\n  }\n  .cis-home-tile:nth-child(n+10) {\n    animation-delay: 0.18s;\n  }\n  .cis-home-tile:hover {\n    transform: none;\n  }\n  .cis-home-tile:active {\n    transform: scale(0.95);\n  }\n  .cis-home-tile-watermark,\n  .cis-home-tile-copy p {\n    display: none;\n  }\n  .cis-home-tile-content {\n    width: 100%;\n    flex-direction: column;\n    gap: 10px;\n  }\n  .cis-home-tile-icon {\n    width: 64px;\n    height: 64px;\n    border-radius: 50%;\n    background: rgba(var(--p-500-rgb), 0.13);\n    color: rgb(var(--p-700));\n    box-shadow: none;\n    transition: background 180ms ease, transform 180ms ease;\n  }\n  .cis-home-tile:active .cis-home-tile-icon {\n    background: rgba(var(--p-500-rgb), 0.24);\n  }\n  .cis-home-tile-icon svg {\n    width: 27px;\n    height: 27px;\n  }\n  :host-context(.dark) .cis-home-tile-icon {\n    background: rgba(var(--p-500-rgb), 0.22);\n    color: rgb(var(--p-300));\n  }\n  .cis-home-tile-copy {\n    width: 100%;\n  }\n  .cis-home-tile-copy div {\n    display: -webkit-box;\n    overflow: hidden;\n    font-size: 12px;\n    font-weight: 500;\n    line-height: 1.25;\n    text-align: center;\n    white-space: normal;\n    -webkit-box-orient: vertical;\n    -webkit-line-clamp: 2;\n  }\n}\n@media (max-width: 340px) {\n  .cis-home-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n}\n@keyframes cis-home-rise {\n  from {\n    opacity: 0;\n    transform: translateY(14px);\n  }\n  to {\n    opacity: 1;\n    transform: translateY(0);\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-home-hero,\n  .cis-home-tile {\n    animation: none;\n  }\n}\n/*# sourceMappingURL=home.page.css.map */\n'] }]
   }], () => [{ type: GraphqlService }, { type: AuthService }, { type: SessionService }, { type: Router }, { type: TranslationService }], null);
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(HomePage, { className: "HomePage", filePath: "app/features/home/home.page.ts", lineNumber: 62 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(HomePage, { className: "HomePage", filePath: "app/features/home/home.page.ts", lineNumber: 63 });
 })();
 
 // src/app/features/expenses/expenses.page.ts
@@ -21282,44 +21343,44 @@ var routes = [
     canActivate: [authGuard],
     children: [
       { path: "home", component: HomePage },
-      { path: "calendar", loadComponent: () => import("./chunk-6K5D6FMJ.js").then((m) => m.CalendarPage) },
+      { path: "calendar", loadComponent: () => import("./chunk-5OR4W2KG.js").then((m) => m.CalendarPage) },
       {
         path: "counter",
-        loadComponent: () => import("./chunk-VRH4I3BW.js").then((m) => m.CounterPage),
+        loadComponent: () => import("./chunk-RRFCIVY7.js").then((m) => m.CounterPage),
         canDeactivate: [(component) => component.canDeactivate()]
       },
       { path: "dashboard", component: DashboardPage },
       {
         path: "product-dashboard",
-        loadComponent: () => import("./chunk-YN4HOZRR.js").then((m) => m.ProductDashboardPage)
+        loadComponent: () => import("./chunk-LWU2T3LP.js").then((m) => m.ProductDashboardPage)
       },
       { path: "products", component: ProductsPage },
       { path: "categories", component: CategoriesPage },
       {
         path: "discounts",
-        loadComponent: () => import("./chunk-3KGHSTGC.js").then((m) => m.DiscountsPage)
+        loadComponent: () => import("./chunk-LCZ6U64F.js").then((m) => m.DiscountsPage)
       },
       {
         path: "inventory",
-        loadComponent: () => import("./chunk-QK4EQKA3.js").then((m) => m.InventoryPage)
+        loadComponent: () => import("./chunk-XYLG2SA2.js").then((m) => m.InventoryPage)
       },
       {
         path: "inventory/analytics",
-        loadComponent: () => import("./chunk-R4G3PMNO.js").then((m) => m.InventoryAnalyticsPage)
+        loadComponent: () => import("./chunk-DRDLFJXC.js").then((m) => m.InventoryAnalyticsPage)
       },
       { path: "stock-movements", component: StockMovementsPage },
       {
         path: "purchasing",
-        loadComponent: () => import("./chunk-ZCZKTFW2.js").then((m) => m.PurchasingPage)
+        loadComponent: () => import("./chunk-2ZKLP6R5.js").then((m) => m.PurchasingPage)
       },
       { path: "sales", component: SalesPage },
       {
         path: "customers",
-        loadComponent: () => import("./chunk-ATOXEJW2.js").then((m) => m.CustomersPage)
+        loadComponent: () => import("./chunk-F7J5S6YL.js").then((m) => m.CustomersPage)
       },
       {
         path: "returns",
-        loadComponent: () => import("./chunk-YTL45DC5.js").then((m) => m.ReturnsPage)
+        loadComponent: () => import("./chunk-AW6I7FDK.js").then((m) => m.ReturnsPage)
       },
       { path: "my-sales", component: MySalesPage },
       { path: "my-sales-report", component: MySalesReportPage },
@@ -21330,23 +21391,23 @@ var routes = [
       { path: "profit-management", component: ProfitManagementPage },
       {
         path: "users",
-        loadComponent: () => import("./chunk-G5PZL6F3.js").then((m) => m.UsersPage)
+        loadComponent: () => import("./chunk-Z6HG5WRO.js").then((m) => m.UsersPage)
       },
       {
         path: "roles",
-        loadComponent: () => import("./chunk-3Q7PNOFN.js").then((m) => m.RolesPage)
+        loadComponent: () => import("./chunk-MNJWN6YQ.js").then((m) => m.RolesPage)
       },
       {
         path: "branches",
-        loadComponent: () => import("./chunk-XW6RE5TI.js").then((m) => m.BranchesPage)
+        loadComponent: () => import("./chunk-ZPMW3F4K.js").then((m) => m.BranchesPage)
       },
       {
         path: "settings",
-        loadComponent: () => import("./chunk-6K3VULO5.js").then((m) => m.SettingsPage)
+        loadComponent: () => import("./chunk-OXBHSQSJ.js").then((m) => m.SettingsPage)
       },
       {
         path: "transfers",
-        loadComponent: () => import("./chunk-QTYHI7QN.js").then((m) => m.TransfersPage)
+        loadComponent: () => import("./chunk-EFFOWAZM.js").then((m) => m.TransfersPage)
       }
     ]
   },
@@ -21485,6 +21546,7 @@ var App = class _App {
   splashVisible = signal(true, ...ngDevMode ? [{ debugName: "splashVisible" }] : []);
   splashHiding = signal(false, ...ngDevMode ? [{ debugName: "splashHiding" }] : []);
   constructor() {
+    inject(BrandingService).applyCached();
     inject(SessionService).start();
     setTimeout(() => this.splashHiding.set(true), 1550);
     setTimeout(() => this.splashVisible.set(false), 1950);
@@ -21506,7 +21568,7 @@ var App = class _App {
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.pwa.canInstall() ? 3 : -1);
     }
-  }, dependencies: [RouterOutlet], styles: ["\n\n.cis-pwa-status[_ngcontent-%COMP%] {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: center;\n  gap: 8px 16px;\n  padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n  font-size: 13px;\n}\n.cis-pwa-status[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n.cis-install-footer[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  min-height: 44px;\n  padding: 8px 16px;\n  border-radius: 12px;\n  background: var(--cis-primary);\n  color: #ffffff;\n  font-weight: 600;\n}\n.cis-install-footer[_ngcontent-%COMP%] {\n  position: fixed;\n  right: max(16px, env(safe-area-inset-right));\n  bottom: max(16px, env(safe-area-inset-bottom));\n  z-index: 20;\n}\n.cis-install-footer[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  box-shadow: 0 4px 16px rgba(var(--cis-primary-rgb), 0.2);\n}\n@media (max-width: 767px) {\n  .cis-install-footer[_ngcontent-%COMP%] {\n    bottom: calc(84px + env(safe-area-inset-bottom));\n  }\n}\n.cis-splash[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-splash[_ngcontent-%COMP%] {\n    position: fixed;\n    inset: 0;\n    z-index: 100;\n    display: grid;\n    place-content: center;\n    justify-items: center;\n    gap: 0;\n    background:\n      linear-gradient(\n        150deg,\n        #332965 0%,\n        #4d3da4 45%,\n        #5d4bbf 78%,\n        #8476d0 100%);\n    color: #ffffff;\n    transition: opacity 350ms ease, visibility 350ms ease;\n  }\n  .cis-splash-out[_ngcontent-%COMP%] {\n    opacity: 0;\n    visibility: hidden;\n    pointer-events: none;\n  }\n  .cis-splash-glow[_ngcontent-%COMP%] {\n    position: absolute;\n    width: 340px;\n    height: 340px;\n    border-radius: 50%;\n    background:\n      radial-gradient(\n        circle,\n        rgba(255, 255, 255, 0.22),\n        transparent 65%);\n    animation: cis-splash-drift 3.4s ease-in-out infinite alternate;\n    pointer-events: none;\n  }\n  .cis-splash-card[_ngcontent-%COMP%] {\n    display: grid;\n    place-items: center;\n    width: 108px;\n    height: 108px;\n    border-radius: 32px;\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-backdrop-filter: blur(8px);\n    backdrop-filter: blur(8px);\n    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);\n    animation: cis-splash-pop 650ms cubic-bezier(0.22, 1.4, 0.36, 1) both;\n  }\n  .cis-splash-logo[_ngcontent-%COMP%] {\n    width: 74px;\n    height: auto;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.25));\n    animation: cis-splash-float 2.2s 650ms ease-in-out infinite;\n  }\n  .cis-splash-title[_ngcontent-%COMP%] {\n    margin-top: 20px;\n    font-size: 30px;\n    font-weight: 900;\n    letter-spacing: 0.22em;\n    animation: cis-splash-rise 500ms 320ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-tag[_ngcontent-%COMP%] {\n    margin-top: 6px;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.04em;\n    opacity: 0.85;\n    animation: cis-splash-rise 500ms 480ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-bar[_ngcontent-%COMP%] {\n    margin-top: 26px;\n    width: 120px;\n    height: 3px;\n    overflow: hidden;\n    border-radius: 999px;\n    background: rgba(255, 255, 255, 0.22);\n    animation: cis-splash-rise 400ms 600ms ease both;\n  }\n  .cis-splash-bar[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n    display: block;\n    width: 40%;\n    height: 100%;\n    border-radius: inherit;\n    background: #ffffff;\n    animation: cis-splash-slide 1s ease-in-out infinite;\n  }\n  @keyframes cis-splash-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.55);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-splash-rise {\n    from {\n      opacity: 0;\n      transform: translateY(14px);\n    }\n    to {\n      opacity: 1;\n      transform: translateY(0);\n    }\n  }\n  @keyframes cis-splash-float {\n    0%, 100% {\n      transform: translateY(0);\n    }\n    50% {\n      transform: translateY(-6px);\n    }\n  }\n  @keyframes cis-splash-drift {\n    from {\n      transform: translate(-24px, -18px);\n    }\n    to {\n      transform: translate(26px, 22px);\n    }\n  }\n  @keyframes cis-splash-slide {\n    0% {\n      transform: translateX(-110%);\n    }\n    100% {\n      transform: translateX(310%);\n    }\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-splash[_ngcontent-%COMP%], \n   .cis-splash[_ngcontent-%COMP%]   *[_ngcontent-%COMP%] {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=app.css.map */"] });
+  }, dependencies: [RouterOutlet], styles: ["\n\n.cis-pwa-status[_ngcontent-%COMP%] {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: center;\n  gap: 8px 16px;\n  padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n  font-size: 13px;\n}\n.cis-pwa-status[_ngcontent-%COMP%]   button[_ngcontent-%COMP%], \n.cis-install-footer[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  min-height: 44px;\n  padding: 8px 16px;\n  border-radius: 12px;\n  background: var(--cis-primary);\n  color: #ffffff;\n  font-weight: 600;\n}\n.cis-install-footer[_ngcontent-%COMP%] {\n  position: fixed;\n  right: max(16px, env(safe-area-inset-right));\n  bottom: max(16px, env(safe-area-inset-bottom));\n  z-index: 20;\n}\n.cis-install-footer[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  box-shadow: 0 4px 16px rgba(var(--cis-primary-rgb), 0.2);\n}\n@media (max-width: 767px) {\n  .cis-install-footer[_ngcontent-%COMP%] {\n    bottom: calc(84px + env(safe-area-inset-bottom));\n  }\n}\n.cis-splash[_ngcontent-%COMP%] {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-splash[_ngcontent-%COMP%] {\n    position: fixed;\n    inset: 0;\n    z-index: 100;\n    display: grid;\n    place-content: center;\n    justify-items: center;\n    gap: 0;\n    background:\n      linear-gradient(\n        150deg,\n        rgb(var(--p-800)) 0%,\n        rgb(var(--p-600)) 45%,\n        rgb(var(--p-500)) 78%,\n        rgb(var(--p-400)) 100%);\n    color: #ffffff;\n    transition: opacity 350ms ease, visibility 350ms ease;\n  }\n  .cis-splash-out[_ngcontent-%COMP%] {\n    opacity: 0;\n    visibility: hidden;\n    pointer-events: none;\n  }\n  .cis-splash-glow[_ngcontent-%COMP%] {\n    position: absolute;\n    width: 340px;\n    height: 340px;\n    border-radius: 50%;\n    background:\n      radial-gradient(\n        circle,\n        rgba(255, 255, 255, 0.22),\n        transparent 65%);\n    animation: cis-splash-drift 3.4s ease-in-out infinite alternate;\n    pointer-events: none;\n  }\n  .cis-splash-card[_ngcontent-%COMP%] {\n    display: grid;\n    place-items: center;\n    width: 108px;\n    height: 108px;\n    border-radius: 32px;\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-backdrop-filter: blur(8px);\n    backdrop-filter: blur(8px);\n    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);\n    animation: cis-splash-pop 650ms cubic-bezier(0.22, 1.4, 0.36, 1) both;\n  }\n  .cis-splash-logo[_ngcontent-%COMP%] {\n    width: 74px;\n    height: auto;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.25));\n    animation: cis-splash-float 2.2s 650ms ease-in-out infinite;\n  }\n  .cis-splash-title[_ngcontent-%COMP%] {\n    margin-top: 20px;\n    font-size: 30px;\n    font-weight: 900;\n    letter-spacing: 0.22em;\n    animation: cis-splash-rise 500ms 320ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-tag[_ngcontent-%COMP%] {\n    margin-top: 6px;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.04em;\n    opacity: 0.85;\n    animation: cis-splash-rise 500ms 480ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-bar[_ngcontent-%COMP%] {\n    margin-top: 26px;\n    width: 120px;\n    height: 3px;\n    overflow: hidden;\n    border-radius: 999px;\n    background: rgba(255, 255, 255, 0.22);\n    animation: cis-splash-rise 400ms 600ms ease both;\n  }\n  .cis-splash-bar[_ngcontent-%COMP%]   span[_ngcontent-%COMP%] {\n    display: block;\n    width: 40%;\n    height: 100%;\n    border-radius: inherit;\n    background: #ffffff;\n    animation: cis-splash-slide 1s ease-in-out infinite;\n  }\n  @keyframes cis-splash-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.55);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-splash-rise {\n    from {\n      opacity: 0;\n      transform: translateY(14px);\n    }\n    to {\n      opacity: 1;\n      transform: translateY(0);\n    }\n  }\n  @keyframes cis-splash-float {\n    0%, 100% {\n      transform: translateY(0);\n    }\n    50% {\n      transform: translateY(-6px);\n    }\n  }\n  @keyframes cis-splash-drift {\n    from {\n      transform: translate(-24px, -18px);\n    }\n    to {\n      transform: translate(26px, 22px);\n    }\n  }\n  @keyframes cis-splash-slide {\n    0% {\n      transform: translateX(-110%);\n    }\n    100% {\n      transform: translateX(310%);\n    }\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-splash[_ngcontent-%COMP%], \n   .cis-splash[_ngcontent-%COMP%]   *[_ngcontent-%COMP%] {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=app.css.map */"] });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(App, [{
@@ -21545,11 +21607,11 @@ var App = class _App {
         <button type="button" (click)="pwa.install()">Install NABOO</button>
       </footer>
     }
-  `, styles: ["/* src/app/app.scss */\n.cis-pwa-status {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: center;\n  gap: 8px 16px;\n  padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n  font-size: 13px;\n}\n.cis-pwa-status button,\n.cis-install-footer button {\n  min-height: 44px;\n  padding: 8px 16px;\n  border-radius: 12px;\n  background: var(--cis-primary);\n  color: #ffffff;\n  font-weight: 600;\n}\n.cis-install-footer {\n  position: fixed;\n  right: max(16px, env(safe-area-inset-right));\n  bottom: max(16px, env(safe-area-inset-bottom));\n  z-index: 20;\n}\n.cis-install-footer button {\n  box-shadow: 0 4px 16px rgba(var(--cis-primary-rgb), 0.2);\n}\n@media (max-width: 767px) {\n  .cis-install-footer {\n    bottom: calc(84px + env(safe-area-inset-bottom));\n  }\n}\n.cis-splash {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-splash {\n    position: fixed;\n    inset: 0;\n    z-index: 100;\n    display: grid;\n    place-content: center;\n    justify-items: center;\n    gap: 0;\n    background:\n      linear-gradient(\n        150deg,\n        #332965 0%,\n        #4d3da4 45%,\n        #5d4bbf 78%,\n        #8476d0 100%);\n    color: #ffffff;\n    transition: opacity 350ms ease, visibility 350ms ease;\n  }\n  .cis-splash-out {\n    opacity: 0;\n    visibility: hidden;\n    pointer-events: none;\n  }\n  .cis-splash-glow {\n    position: absolute;\n    width: 340px;\n    height: 340px;\n    border-radius: 50%;\n    background:\n      radial-gradient(\n        circle,\n        rgba(255, 255, 255, 0.22),\n        transparent 65%);\n    animation: cis-splash-drift 3.4s ease-in-out infinite alternate;\n    pointer-events: none;\n  }\n  .cis-splash-card {\n    display: grid;\n    place-items: center;\n    width: 108px;\n    height: 108px;\n    border-radius: 32px;\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-backdrop-filter: blur(8px);\n    backdrop-filter: blur(8px);\n    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);\n    animation: cis-splash-pop 650ms cubic-bezier(0.22, 1.4, 0.36, 1) both;\n  }\n  .cis-splash-logo {\n    width: 74px;\n    height: auto;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.25));\n    animation: cis-splash-float 2.2s 650ms ease-in-out infinite;\n  }\n  .cis-splash-title {\n    margin-top: 20px;\n    font-size: 30px;\n    font-weight: 900;\n    letter-spacing: 0.22em;\n    animation: cis-splash-rise 500ms 320ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-tag {\n    margin-top: 6px;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.04em;\n    opacity: 0.85;\n    animation: cis-splash-rise 500ms 480ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-bar {\n    margin-top: 26px;\n    width: 120px;\n    height: 3px;\n    overflow: hidden;\n    border-radius: 999px;\n    background: rgba(255, 255, 255, 0.22);\n    animation: cis-splash-rise 400ms 600ms ease both;\n  }\n  .cis-splash-bar span {\n    display: block;\n    width: 40%;\n    height: 100%;\n    border-radius: inherit;\n    background: #ffffff;\n    animation: cis-splash-slide 1s ease-in-out infinite;\n  }\n  @keyframes cis-splash-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.55);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-splash-rise {\n    from {\n      opacity: 0;\n      transform: translateY(14px);\n    }\n    to {\n      opacity: 1;\n      transform: translateY(0);\n    }\n  }\n  @keyframes cis-splash-float {\n    0%, 100% {\n      transform: translateY(0);\n    }\n    50% {\n      transform: translateY(-6px);\n    }\n  }\n  @keyframes cis-splash-drift {\n    from {\n      transform: translate(-24px, -18px);\n    }\n    to {\n      transform: translate(26px, 22px);\n    }\n  }\n  @keyframes cis-splash-slide {\n    0% {\n      transform: translateX(-110%);\n    }\n    100% {\n      transform: translateX(310%);\n    }\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-splash,\n  .cis-splash * {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=app.css.map */\n"] }]
+  `, styles: ["/* src/app/app.scss */\n.cis-pwa-status {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  justify-content: center;\n  gap: 8px 16px;\n  padding: 10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n  font-size: 13px;\n}\n.cis-pwa-status button,\n.cis-install-footer button {\n  min-height: 44px;\n  padding: 8px 16px;\n  border-radius: 12px;\n  background: var(--cis-primary);\n  color: #ffffff;\n  font-weight: 600;\n}\n.cis-install-footer {\n  position: fixed;\n  right: max(16px, env(safe-area-inset-right));\n  bottom: max(16px, env(safe-area-inset-bottom));\n  z-index: 20;\n}\n.cis-install-footer button {\n  box-shadow: 0 4px 16px rgba(var(--cis-primary-rgb), 0.2);\n}\n@media (max-width: 767px) {\n  .cis-install-footer {\n    bottom: calc(84px + env(safe-area-inset-bottom));\n  }\n}\n.cis-splash {\n  display: none;\n}\n@media (max-width: 767px) {\n  .cis-splash {\n    position: fixed;\n    inset: 0;\n    z-index: 100;\n    display: grid;\n    place-content: center;\n    justify-items: center;\n    gap: 0;\n    background:\n      linear-gradient(\n        150deg,\n        rgb(var(--p-800)) 0%,\n        rgb(var(--p-600)) 45%,\n        rgb(var(--p-500)) 78%,\n        rgb(var(--p-400)) 100%);\n    color: #ffffff;\n    transition: opacity 350ms ease, visibility 350ms ease;\n  }\n  .cis-splash-out {\n    opacity: 0;\n    visibility: hidden;\n    pointer-events: none;\n  }\n  .cis-splash-glow {\n    position: absolute;\n    width: 340px;\n    height: 340px;\n    border-radius: 50%;\n    background:\n      radial-gradient(\n        circle,\n        rgba(255, 255, 255, 0.22),\n        transparent 65%);\n    animation: cis-splash-drift 3.4s ease-in-out infinite alternate;\n    pointer-events: none;\n  }\n  .cis-splash-card {\n    display: grid;\n    place-items: center;\n    width: 108px;\n    height: 108px;\n    border-radius: 32px;\n    background: rgba(255, 255, 255, 0.12);\n    -webkit-backdrop-filter: blur(8px);\n    backdrop-filter: blur(8px);\n    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25), inset 0 0 0 1px rgba(255, 255, 255, 0.25);\n    animation: cis-splash-pop 650ms cubic-bezier(0.22, 1.4, 0.36, 1) both;\n  }\n  .cis-splash-logo {\n    width: 74px;\n    height: auto;\n    filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.25));\n    animation: cis-splash-float 2.2s 650ms ease-in-out infinite;\n  }\n  .cis-splash-title {\n    margin-top: 20px;\n    font-size: 30px;\n    font-weight: 900;\n    letter-spacing: 0.22em;\n    animation: cis-splash-rise 500ms 320ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-tag {\n    margin-top: 6px;\n    font-size: 12.5px;\n    font-weight: 500;\n    letter-spacing: 0.04em;\n    opacity: 0.85;\n    animation: cis-splash-rise 500ms 480ms cubic-bezier(0.22, 1, 0.36, 1) both;\n  }\n  .cis-splash-bar {\n    margin-top: 26px;\n    width: 120px;\n    height: 3px;\n    overflow: hidden;\n    border-radius: 999px;\n    background: rgba(255, 255, 255, 0.22);\n    animation: cis-splash-rise 400ms 600ms ease both;\n  }\n  .cis-splash-bar span {\n    display: block;\n    width: 40%;\n    height: 100%;\n    border-radius: inherit;\n    background: #ffffff;\n    animation: cis-splash-slide 1s ease-in-out infinite;\n  }\n  @keyframes cis-splash-pop {\n    0% {\n      opacity: 0;\n      transform: scale(0.55);\n    }\n    100% {\n      opacity: 1;\n      transform: scale(1);\n    }\n  }\n  @keyframes cis-splash-rise {\n    from {\n      opacity: 0;\n      transform: translateY(14px);\n    }\n    to {\n      opacity: 1;\n      transform: translateY(0);\n    }\n  }\n  @keyframes cis-splash-float {\n    0%, 100% {\n      transform: translateY(0);\n    }\n    50% {\n      transform: translateY(-6px);\n    }\n  }\n  @keyframes cis-splash-drift {\n    from {\n      transform: translate(-24px, -18px);\n    }\n    to {\n      transform: translate(26px, 22px);\n    }\n  }\n  @keyframes cis-splash-slide {\n    0% {\n      transform: translateX(-110%);\n    }\n    100% {\n      transform: translateX(310%);\n    }\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .cis-splash,\n  .cis-splash * {\n    animation: none !important;\n  }\n}\n/*# sourceMappingURL=app.css.map */\n"] }]
   }], () => [], null);
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(App, { className: "App", filePath: "app/app.ts", lineNumber: 46 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(App, { className: "App", filePath: "app/app.ts", lineNumber: 47 });
 })();
 
 // src/main.ts

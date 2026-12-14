@@ -54,9 +54,28 @@ var BrandingService = class _BrandingService {
     if (b.primaryColor && b.primaryColor !== this.appliedColor) {
       this.applyPalette(b.primaryColor);
       this.appliedColor = b.primaryColor;
+      try {
+        localStorage.setItem(COLOR_CACHE_KEY, b.primaryColor);
+      } catch {
+      }
     }
     try {
       document.title = b.title ? `${b.title} \u2014 Sales & Management` : "Sales & Management";
+    } catch {
+    }
+  }
+  /**
+   * Boot-time fast path: re-apply the last used palette from localStorage synchronously,
+   * so the splash screen and first paint already wear the branch color before the
+   * network fetch completes. Called once by the root component.
+   */
+  applyCached() {
+    try {
+      const hex = localStorage.getItem(COLOR_CACHE_KEY);
+      if (hex && hex !== this.appliedColor) {
+        this.applyPalette(hex);
+        this.appliedColor = hex;
+      }
     } catch {
     }
   }
@@ -75,7 +94,17 @@ var BrandingService = class _BrandingService {
     for (const [shade, ratio] of Object.entries(dark)) {
       root.setProperty(`--p-${shade}`, rgbStr(mix(base, [0, 0, 0], ratio)));
     }
+    const c500 = rgbStr(base).split(" ").join(", ");
+    const c700 = rgbStr(mix(base, [0, 0, 0], dark[700])).split(" ").join(", ");
+    root.setProperty("--p-500-rgb", c500);
+    root.setProperty("--p-700-rgb", c700);
     root.setProperty("--cis-primary-rgb", base.join(", "));
+    try {
+      const meta = document.querySelector('meta[name="theme-color"]');
+      if (meta)
+        meta.setAttribute("content", hex.startsWith("#") ? hex : `#${hex}`);
+    } catch {
+    }
   }
   static \u0275fac = function BrandingService_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _BrandingService)();
@@ -88,6 +117,7 @@ var BrandingService = class _BrandingService {
     args: [{ providedIn: "root" }]
   }], null, null);
 })();
+var COLOR_CACHE_KEY = "cisystem.branding.color";
 function parseHex(hex) {
   const m = /^#?([0-9a-fA-F]{6})$/.exec(hex.trim());
   if (!m)
@@ -109,4 +139,4 @@ function rgbStr(c) {
 export {
   BrandingService
 };
-//# sourceMappingURL=chunk-KB4COYEN.js.map
+//# sourceMappingURL=chunk-3NLV6NAM.js.map

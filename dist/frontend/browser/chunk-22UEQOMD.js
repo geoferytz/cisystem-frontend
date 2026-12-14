@@ -407,12 +407,14 @@ var translations = {
     "login.hi": "Welcome",
     "home.heroTagline": "Everything for your shop, one tap away.",
     "home.modules": "Modules",
+    "home.viewAll": "View all",
+    "home.showLess": "Show less",
     "login.welcome": "Sign in to continue to your dashboard",
     "login.remember": "Remember me",
     "login.forgot": "Forgot password?",
     "login.submit": "Sign in",
     "login.wait": "Signing in...",
-    "login.secure": "Secure access for NABOO Cosmetics team members",
+    "login.secure": "Secure access for Naboo Management team members",
     "login.contactUs": "Contact us",
     "login.differentAccount": "Sign in with a different account",
     "login.sessionLocked": "Your session has expired. Enter your password to continue.",
@@ -933,12 +935,14 @@ var translations = {
     "login.hi": "Karibu",
     "home.heroTagline": "Kila kitu cha duka lako, kwa mguso mmoja.",
     "home.modules": "Moduli",
+    "home.viewAll": "Ona zote",
+    "home.showLess": "Onyesha kidogo",
     "login.welcome": "Ingia kuendelea kwenye dashibodi yako",
     "login.remember": "Nikumbuke",
     "login.forgot": "Umesahau nenosiri?",
     "login.submit": "Ingia",
     "login.wait": "Inaingia...",
-    "login.secure": "Ufikiaji salama kwa timu ya NABOO Cosmetics",
+    "login.secure": "Ufikiaji salama kwa timu ya Naboo Management",
     "login.contactUs": "Wasiliana nasi",
     "login.differentAccount": "Ingia kwa akaunti nyingine",
     "login.sessionLocked": "Muda wa kikao chako umeisha. Weka nenosiri kuendelea.",
@@ -1147,4 +1151,4 @@ export {
   TranslationService,
   TranslatePipe
 };
-//# sourceMappingURL=chunk-2ZWBHDLM.js.map
+//# sourceMappingURL=chunk-22UEQOMD.js.map
