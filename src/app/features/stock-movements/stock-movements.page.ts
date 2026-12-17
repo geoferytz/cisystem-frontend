@@ -1,4 +1,4 @@
-import { Component, inject, signal, computed } from '@angular/core';
+import { Component, effect, inject, signal, computed } from '@angular/core';
 
 import { FormBuilder, ReactiveFormsModule } from '@angular/forms';
 import { forkJoin } from 'rxjs';
@@ -7,6 +7,7 @@ import { TranslatePipe } from '../../core/i18n/translate.pipe';
 import { BranchContext } from '../../shared/services/branch-context.service';
 import { CIS_TABLE_IMPORTS, TableColumn } from '../../shared/ui/table/data-table.component';
 import { CIS_FORM_IMPORTS, FormField } from '../../shared/ui/form/form-field.component';
+import { PagerComponent } from '../../shared/ui/pager/pager.component';
 
 type StockMovement = {
   id: string;
@@ -23,8 +24,8 @@ type StockMovement = {
   expiryDate: string;
 };
 
-type StockMovementsQueryResult = {
-  stockMovements: StockMovement[];
+type StockMovementsPageResult = {
+  stockMovementsPage: { items: StockMovement[]; totalCount: number };
 };
 
 type OosProduct = {
@@ -50,7 +51,7 @@ type CategoriesQueryResult = {
 @Component({
   selector: 'cis-stock-movements-page',
   standalone: true,
-  imports: [ReactiveFormsModule, TranslatePipe, CIS_TABLE_IMPORTS, CIS_FORM_IMPORTS],
+  imports: [ReactiveFormsModule, TranslatePipe, CIS_TABLE_IMPORTS, CIS_FORM_IMPORTS, PagerComponent],
   templateUrl: './stock-movements.page.html',
   styleUrl: './stock-movements.page.scss'
 })
@@ -58,6 +59,10 @@ export class StockMovementsPage {
   loading = signal(false);
   error = signal<string | null>(null);
   items = signal<StockMovement[]>([]);
+  totalCount = signal(0);
+  pageSize = signal(20);
+  pageIndex = signal(0);
+  typeFilter = signal('');
 
   readonly movementCols: TableColumn<StockMovement>[] = [
     { key: 'createdAt', label: 'common.date' },
@@ -130,7 +135,17 @@ export class StockMovementsPage {
       this.oosCategory.set(v.category ?? '');
       this.oosQuery.set(v.query ?? '');
     });
-    this.load();
+    // Server-side pagination: any change of page/size/type re-queries the database.
+    effect(() => {
+      this.pageIndex();
+      this.pageSize();
+      this.typeFilter();
+      this.load();
+    });
+    this.filterForm.controls.type.valueChanges.subscribe((v) => {
+      this.typeFilter.set(v ?? '');
+      if (this.pageIndex() !== 0) this.pageIndex.set(0);
+    });
     this.loadOutOfStock();
   }
 
@@ -189,24 +204,26 @@ export class StockMovementsPage {
 
     const { type } = this.filterForm.getRawValue();
 
-    const q = `query Movements($filter: StockMovementFilter) {
-      stockMovements(filter: $filter) {
-        id type quantity createdAt createdBy note
-        productId sku productName
-        batchId batchNumber expiryDate
+    const q = `query MovementsPage($filter: StockMovementFilter, $page: Int, $size: Int) {
+      stockMovementsPage(filter: $filter, page: $page, size: $size) {
+        items { id type quantity createdAt createdBy note productId sku productName batchId batchNumber expiryDate }
+        totalCount
       }
     }`;
 
     this.gql
-      .request<StockMovementsQueryResult>(q, {
+      .request<StockMovementsPageResult>(q, {
         filter: {
           type: type || null,
           branch: this.branchCtx.effective()
-        }
+        },
+        page: this.pageIndex(),
+        size: this.pageSize()
       })
       .subscribe({
         next: (res) => {
-          this.items.set(res.stockMovements);
+          this.items.set(res.stockMovementsPage.items);
+          this.totalCount.set(res.stockMovementsPage.totalCount);
           this.loading.set(false);
         },
         error: (e: unknown) => {

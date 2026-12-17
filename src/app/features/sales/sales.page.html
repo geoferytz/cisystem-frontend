@@ -30,7 +30,7 @@
         </span>
       </div>
       <div class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-100">{{ todayCollectionValue() | money }}</div>
-      <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{{ filteredOrders().length }} {{ 'sales.ordersCount' | translate }}</div>
+      <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{{ totalCount() }} {{ 'sales.ordersCount' | translate }}</div>
     </button>
     <button type="button" (click)="setTab('pending')" class="rounded-2xl bg-white dark:bg-slate-800 p-4 text-left shadow-sm ring-1 ring-slate-100 dark:ring-slate-700 transition hover:ring-amber-300 dark:hover:ring-amber-600">
       <div class="flex items-center justify-between">
@@ -260,7 +260,7 @@
       }
     </div>
 
-    <cis-pager class="mt-3 block" [total]="activeTab() === 'pending' ? filteredCarts().length : filteredOrders().length" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
+    <cis-pager class="mt-3 block" [total]="activeTab() === 'pending' ? filteredCarts().length : totalCount()" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
 
     @if (activeTab() !== 'pending') {
       <div class="mt-3 overflow-auto rounded-xl ring-1 ring-slate-100 dark:ring-slate-700">

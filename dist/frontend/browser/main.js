@@ -8964,7 +8964,7 @@ function StockMovementsPage_Conditional_12_Template(rf, ctx) {
 }
 function StockMovementsPage_ng_template_15_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 15);
+    \u0275\u0275elementStart(0, "span", 16);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -8976,7 +8976,7 @@ function StockMovementsPage_ng_template_15_Template(rf, ctx) {
 }
 function StockMovementsPage_ng_template_16_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 16);
+    \u0275\u0275elementStart(0, "span", 17);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -9003,6 +9003,10 @@ var StockMovementsPage = class _StockMovementsPage {
   loading = signal(false, ...ngDevMode ? [{ debugName: "loading" }] : []);
   error = signal(null, ...ngDevMode ? [{ debugName: "error" }] : []);
   items = signal([], ...ngDevMode ? [{ debugName: "items" }] : []);
+  totalCount = signal(0, ...ngDevMode ? [{ debugName: "totalCount" }] : []);
+  pageSize = signal(20, ...ngDevMode ? [{ debugName: "pageSize" }] : []);
+  pageIndex = signal(0, ...ngDevMode ? [{ debugName: "pageIndex" }] : []);
+  typeFilter = signal("", ...ngDevMode ? [{ debugName: "typeFilter" }] : []);
   movementCols = [
     { key: "createdAt", label: "common.date" },
     { key: "type", label: "common.type", class: "font-semibold" },
@@ -9061,7 +9065,17 @@ var StockMovementsPage = class _StockMovementsPage {
       this.oosCategory.set(v.category ?? "");
       this.oosQuery.set(v.query ?? "");
     });
-    this.load();
+    effect(() => {
+      this.pageIndex();
+      this.pageSize();
+      this.typeFilter();
+      this.load();
+    });
+    this.filterForm.controls.type.valueChanges.subscribe((v) => {
+      this.typeFilter.set(v ?? "");
+      if (this.pageIndex() !== 0)
+        this.pageIndex.set(0);
+    });
     this.loadOutOfStock();
   }
   loadOutOfStock() {
@@ -9110,21 +9124,23 @@ var StockMovementsPage = class _StockMovementsPage {
     this.loading.set(true);
     this.error.set(null);
     const { type } = this.filterForm.getRawValue();
-    const q = `query Movements($filter: StockMovementFilter) {
-      stockMovements(filter: $filter) {
-        id type quantity createdAt createdBy note
-        productId sku productName
-        batchId batchNumber expiryDate
+    const q = `query MovementsPage($filter: StockMovementFilter, $page: Int, $size: Int) {
+      stockMovementsPage(filter: $filter, page: $page, size: $size) {
+        items { id type quantity createdAt createdBy note productId sku productName batchId batchNumber expiryDate }
+        totalCount
       }
     }`;
     this.gql.request(q, {
       filter: {
         type: type || null,
         branch: this.branchCtx.effective()
-      }
+      },
+      page: this.pageIndex(),
+      size: this.pageSize()
     }).subscribe({
       next: (res) => {
-        this.items.set(res.stockMovements);
+        this.items.set(res.stockMovementsPage.items);
+        this.totalCount.set(res.stockMovementsPage.totalCount);
         this.loading.set(false);
       },
       error: (e) => {
@@ -9136,7 +9152,7 @@ var StockMovementsPage = class _StockMovementsPage {
   static \u0275fac = function StockMovementsPage_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _StockMovementsPage)(\u0275\u0275directiveInject(GraphqlService));
   };
-  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _StockMovementsPage, selectors: [["cis-stock-movements-page"]], decls: 26, vars: 21, consts: [[1, "flex", "items-center"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-4", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "flex", "flex-wrap", "items-center", "justify-between", "gap-2"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-3", "py-1", "text-xs", "font-bold", "text-[#B81104]", "dark:text-red-400"], [1, "mt-3", "grid", "gap-3", "sm:grid-cols-[240px_240px]", "sm:items-end", 3, "formGroup"], [3, "form", "fields"], [1, "mt-3", "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-3"], [3, "columns", "rows", "loading"], ["cisCell", "qtyOnHand"], ["cisCell", "status"], [1, "grid", "gap-3", "sm:grid-cols-[240px_auto]", "sm:items-end", 3, "ngSubmit", "formGroup"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "font-semibold", "text-[#B81104]", "dark:text-red-400"], [1, "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-xs", "font-semibold", "text-[#B81104]", "dark:text-red-400"]], template: function StockMovementsPage_Template(rf, ctx) {
+  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _StockMovementsPage, selectors: [["cis-stock-movements-page"]], decls: 27, vars: 24, consts: [[1, "flex", "items-center"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-4", "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "flex", "flex-wrap", "items-center", "justify-between", "gap-2"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-3", "py-1", "text-xs", "font-bold", "text-[#B81104]", "dark:text-red-400"], [1, "mt-3", "grid", "gap-3", "sm:grid-cols-[240px_240px]", "sm:items-end", 3, "formGroup"], [3, "form", "fields"], [1, "mt-3", "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-3"], [3, "columns", "rows", "loading"], ["cisCell", "qtyOnHand"], ["cisCell", "status"], [1, "grid", "gap-3", "sm:grid-cols-[240px_auto]", "sm:items-end", 3, "ngSubmit", "formGroup"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "mt-3", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "font-semibold", "text-[#B81104]", "dark:text-red-400"], [1, "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-xs", "font-semibold", "text-[#B81104]", "dark:text-red-400"]], template: function StockMovementsPage_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 0)(1, "h2", 1);
       \u0275\u0275text(2, "Stock Movements");
@@ -9167,11 +9183,19 @@ var StockMovementsPage = class _StockMovementsPage {
       \u0275\u0275conditionalCreate(23, StockMovementsPage_Conditional_23_Template, 2, 1, "div", 8);
       \u0275\u0275elementStart(24, "div", 9);
       \u0275\u0275element(25, "cis-data-table", 10);
-      \u0275\u0275elementEnd()();
+      \u0275\u0275elementStart(26, "cis-pager", 15);
+      \u0275\u0275twoWayListener("pageSizeChange", function StockMovementsPage_Template_cis_pager_pageSizeChange_26_listener($event) {
+        \u0275\u0275twoWayBindingSet(ctx.pageSize, $event) || (ctx.pageSize = $event);
+        return $event;
+      })("pageIndexChange", function StockMovementsPage_Template_cis_pager_pageIndexChange_26_listener($event) {
+        \u0275\u0275twoWayBindingSet(ctx.pageIndex, $event) || (ctx.pageIndex = $event);
+        return $event;
+      });
+      \u0275\u0275elementEnd()()();
     }
     if (rf & 2) {
       \u0275\u0275advance(6);
-      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(7, 17, "productDashboard.outOfStock"));
+      \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(7, 20, "productDashboard.outOfStock"));
       \u0275\u0275advance(3);
       \u0275\u0275textInterpolate(ctx.oosFiltered().length);
       \u0275\u0275advance();
@@ -9187,18 +9211,21 @@ var StockMovementsPage = class _StockMovementsPage {
       \u0275\u0275advance();
       \u0275\u0275property("form", ctx.filterForm)("fields", ctx.movementFilterFields);
       \u0275\u0275advance(2);
-      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(22, 19, "common.apply"), " ");
+      \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(22, 22, "common.apply"), " ");
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.error() ? 23 : -1);
       \u0275\u0275advance(2);
       \u0275\u0275property("columns", ctx.movementCols)("rows", ctx.items())("loading", ctx.loading());
+      \u0275\u0275advance();
+      \u0275\u0275property("total", ctx.totalCount());
+      \u0275\u0275twoWayProperty("pageSize", ctx.pageSize)("pageIndex", ctx.pageIndex);
     }
-  }, dependencies: [ReactiveFormsModule, \u0275NgNoValidate, NgControlStatusGroup, FormGroupDirective, CisDataTableComponent, CisCellDirective, CisFormFieldsComponent, TranslatePipe], encapsulation: 2 });
+  }, dependencies: [ReactiveFormsModule, \u0275NgNoValidate, NgControlStatusGroup, FormGroupDirective, CisDataTableComponent, CisCellDirective, CisFormFieldsComponent, PagerComponent, TranslatePipe], encapsulation: 2 });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(StockMovementsPage, [{
     type: Component,
-    args: [{ selector: "cis-stock-movements-page", standalone: true, imports: [ReactiveFormsModule, TranslatePipe, CIS_TABLE_IMPORTS, CIS_FORM_IMPORTS], template: `<div class="flex items-center">
+    args: [{ selector: "cis-stock-movements-page", standalone: true, imports: [ReactiveFormsModule, TranslatePipe, CIS_TABLE_IMPORTS, CIS_FORM_IMPORTS, PagerComponent], template: `<div class="flex items-center">
   <h2 class="text-xl font-semibold text-slate-900 dark:text-slate-100">Stock Movements</h2>
 </div>
 
@@ -9245,13 +9272,14 @@ var StockMovementsPage = class _StockMovementsPage {
 
   <div class="mt-3">
     <cis-data-table [columns]="movementCols" [rows]="items()" [loading]="loading()" />
+    <cis-pager class="mt-3 block" [total]="totalCount()" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
   </div>
 </div>
 ` }]
   }], () => [{ type: GraphqlService }], null);
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(StockMovementsPage, { className: "StockMovementsPage", filePath: "app/features/stock-movements/stock-movements.page.ts", lineNumber: 57 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(StockMovementsPage, { className: "StockMovementsPage", filePath: "app/features/stock-movements/stock-movements.page.ts", lineNumber: 58 });
 })();
 
 // src/app/features/sales/sales.page.ts
@@ -9386,7 +9414,7 @@ function SalesPage_Conditional_5_Template(rf, ctx) {
     \u0275\u0275advance(6);
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 22, ctx_r1.todayCollectionValue()));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate2("", ctx_r1.filteredOrders().length, " ", \u0275\u0275pipeBind1(30, 24, "sales.ordersCount"));
+    \u0275\u0275textInterpolate2("", ctx_r1.totalCount(), " ", \u0275\u0275pipeBind1(30, 24, "sales.ordersCount"));
     \u0275\u0275advance(5);
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(35, 26, "sales.outstanding"));
     \u0275\u0275advance(6);
@@ -10705,40 +10733,28 @@ var SalesPage = class _SalesPage {
   loading = signal(false, ...ngDevMode ? [{ debugName: "loading" }] : []);
   error = signal(null, ...ngDevMode ? [{ debugName: "error" }] : []);
   orders = signal([], ...ngDevMode ? [{ debugName: "orders" }] : []);
+  totalCount = signal(0, ...ngDevMode ? [{ debugName: "totalCount" }] : []);
+  stats = signal({ totalSalesValue: 0, todayCollectionValue: 0 }, ...ngDevMode ? [{ debugName: "stats" }] : []);
+  queryDebounced = signal("", ...ngDevMode ? [{ debugName: "queryDebounced" }] : []);
   pendingCarts = signal([], ...ngDevMode ? [{ debugName: "pendingCarts" }] : []);
   activeTab = signal("all", ...ngDevMode ? [{ debugName: "activeTab" }] : []);
   dateFilter = signal("", ...ngDevMode ? [{ debugName: "dateFilter" }] : []);
   query = signal("", ...ngDevMode ? [{ debugName: "query" }] : []);
   pageSize = signal(10, ...ngDevMode ? [{ debugName: "pageSize" }] : []);
   pageIndex = signal(0, ...ngDevMode ? [{ debugName: "pageIndex" }] : []);
-  filteredOrders = computed(() => {
-    let list = this.orders();
-    switch (this.activeTab()) {
-      case "today":
-        list = list.filter((o) => this.isToday(o.soldAt));
-        break;
-      case "week":
-        list = list.filter((o) => this.isThisWeek(o.soldAt));
-        break;
-      case "month":
-        list = list.filter((o) => this.isThisMonth(o.soldAt));
-        break;
-    }
-    return list.filter((o) => this.matchesDate(o.soldAt) && this.matchesQuery(o));
-  }, ...ngDevMode ? [{ debugName: "filteredOrders" }] : []);
+  // Filtering (tab, date, text search) and pagination all happen in SQL on the server;
+  // orders() holds only the current page. filteredOrders is kept as an alias for the
+  // few template spots that count visible rows.
+  filteredOrders = computed(() => this.orders(), ...ngDevMode ? [{ debugName: "filteredOrders" }] : []);
   filteredCarts = computed(() => this.pendingCarts().filter((c) => this.matchesDate(c.createdAt) && this.matchesCartQuery(c)), ...ngDevMode ? [{ debugName: "filteredCarts" }] : []);
-  displayedOrders = computed(() => {
-    const size = this.pageSize();
-    const start = this.pageIndex() * size;
-    return this.filteredOrders().slice(start, start + size);
-  }, ...ngDevMode ? [{ debugName: "displayedOrders" }] : []);
+  displayedOrders = computed(() => this.orders(), ...ngDevMode ? [{ debugName: "displayedOrders" }] : []);
   displayedCarts = computed(() => {
     const size = this.pageSize();
     const start = this.pageIndex() * size;
     return this.filteredCarts().slice(start, start + size);
   }, ...ngDevMode ? [{ debugName: "displayedCarts" }] : []);
-  totalSalesValue = computed(() => this.orders().reduce((sum, o) => sum + this.saleNetValue(o), 0), ...ngDevMode ? [{ debugName: "totalSalesValue" }] : []);
-  todayCollectionValue = computed(() => this.orders().filter((o) => this.isToday(o.soldAt)).reduce((sum, o) => sum + this.saleNetValue(o), 0), ...ngDevMode ? [{ debugName: "todayCollectionValue" }] : []);
+  totalSalesValue = computed(() => this.stats().totalSalesValue, ...ngDevMode ? [{ debugName: "totalSalesValue" }] : []);
+  todayCollectionValue = computed(() => this.stats().todayCollectionValue, ...ngDevMode ? [{ debugName: "todayCollectionValue" }] : []);
   outstandingValue = computed(() => this.pendingCarts().reduce((sum, c) => sum + Number(c.total ?? 0), 0), ...ngDevMode ? [{ debugName: "outstandingValue" }] : []);
   createOpen = signal(false, ...ngDevMode ? [{ debugName: "createOpen" }] : []);
   editingOrderId = signal(null, ...ngDevMode ? [{ debugName: "editingOrderId" }] : []);
@@ -10860,7 +10876,14 @@ var SalesPage = class _SalesPage {
     this.perm.load();
     this.loadProducts();
     this.loadCustomers();
-    this.load();
+    effect(() => {
+      this.pageIndex();
+      this.pageSize();
+      this.activeTab();
+      this.dateFilter();
+      this.queryDebounced();
+      this.load();
+    });
   }
   loadCustomerDebt() {
     const id = this.headerForm.controls.customerId.value;
@@ -11214,35 +11237,88 @@ var SalesPage = class _SalesPage {
       this.activeTab.set("all");
     }
   }
+  queryDebounceHandle = null;
   onQueryChange(value) {
     this.query.set(value);
     this.pageIndex.set(0);
+    if (this.queryDebounceHandle)
+      clearTimeout(this.queryDebounceHandle);
+    this.queryDebounceHandle = setTimeout(() => this.queryDebounced.set(value.trim()), 350);
   }
   clearFilters() {
     this.dateFilter.set("");
     this.query.set("");
+    this.queryDebounced.set("");
     this.pageIndex.set(0);
+  }
+  /** Client-timezone range for the active tab / custom date, sent to the server as instants. */
+  rangeParams() {
+    const df = this.dateFilter();
+    if (df) {
+      const [y, m, d] = df.split("-").map(Number);
+      return {
+        from: new Date(y, m - 1, d, 0, 0, 0, 0).toISOString(),
+        to: new Date(y, m - 1, d + 1, 0, 0, 0, 0).toISOString()
+      };
+    }
+    const now = /* @__PURE__ */ new Date();
+    switch (this.activeTab()) {
+      case "today":
+        return { from: new Date(now.getFullYear(), now.getMonth(), now.getDate()).toISOString(), to: null };
+      case "week": {
+        const monday = new Date(now);
+        monday.setDate(now.getDate() - (now.getDay() + 6) % 7);
+        monday.setHours(0, 0, 0, 0);
+        return { from: monday.toISOString(), to: null };
+      }
+      case "month":
+        return { from: new Date(now.getFullYear(), now.getMonth(), 1).toISOString(), to: null };
+      default:
+        return { from: null, to: null };
+    }
   }
   load() {
     this.loading.set(true);
     this.error.set(null);
-    const q = `query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice originalPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice } } }`;
-    this.gql.request(q, { branch: this.branchCtx.effective() }).subscribe({
+    const fields = "id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice originalPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice }";
+    const q = `query SalesOrdersPage($branch: String, $from: String, $to: String, $query: String, $page: Int, $size: Int) {
+      salesOrdersPage(branch: $branch, from: $from, to: $to, query: $query, page: $page, size: $size) {
+        items { ${fields} }
+        totalCount
+      }
+    }`;
+    const range = this.rangeParams();
+    this.gql.request(q, {
+      branch: this.branchCtx.effective(),
+      from: range.from,
+      to: range.to,
+      query: this.queryDebounced() || null,
+      page: this.pageIndex(),
+      size: this.pageSize()
+    }).subscribe({
       next: (res) => {
-        const sorted = (res.salesOrders ?? []).slice().sort((a, b) => {
-          const t = new Date(b.soldAt).getTime() - new Date(a.soldAt).getTime();
-          return t !== 0 ? t : Number(b.id) - Number(a.id);
-        });
-        this.orders.set(sorted);
+        const items = res.salesOrdersPage.items ?? [];
+        this.orders.set(items);
+        this.totalCount.set(res.salesOrdersPage.totalCount);
         const d = this.detailsOrder();
         if (d) {
-          this.detailsOrder.set(sorted.find((o) => String(o.id) === String(d.id)) ?? null);
+          this.detailsOrder.set(items.find((o) => String(o.id) === String(d.id)) ?? null);
         }
         this.loading.set(false);
       },
       error: (e) => {
         this.error.set(e instanceof Error ? e.message : "Failed to load sales orders");
         this.loading.set(false);
+      }
+    });
+    const statsQ = `query SalesStats($branch: String, $todayStart: String) {
+      salesStats(branch: $branch, todayStart: $todayStart) { totalSalesValue todayCollectionValue }
+    }`;
+    const now = /* @__PURE__ */ new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate()).toISOString();
+    this.gql.request(statsQ, { branch: this.branchCtx.effective(), todayStart }).subscribe({
+      next: (res) => this.stats.set(res.salesStats),
+      error: () => {
       }
     });
     const cq = `query PendingCarts($branch: String) { pendingCounterCarts(branch: $branch) { id customer referenceNumber createdAt createdBy total lines { productName quantity unitPrice location } } }`;
@@ -11649,7 +11725,7 @@ var SalesPage = class _SalesPage {
       \u0275\u0275advance(2);
       \u0275\u0275conditional(ctx.dateFilter() || ctx.query() ? 67 : -1);
       \u0275\u0275advance();
-      \u0275\u0275property("total", ctx.activeTab() === "pending" ? ctx.filteredCarts().length : ctx.filteredOrders().length);
+      \u0275\u0275property("total", ctx.activeTab() === "pending" ? ctx.filteredCarts().length : ctx.totalCount());
       \u0275\u0275twoWayProperty("pageSize", ctx.pageSize)("pageIndex", ctx.pageIndex);
       \u0275\u0275advance();
       \u0275\u0275conditional(ctx.activeTab() !== "pending" ? 69 : -1);
@@ -11719,7 +11795,7 @@ var SalesPage = class _SalesPage {
         </span>
       </div>
       <div class="mt-1 text-xl font-bold text-slate-900 dark:text-slate-100">{{ todayCollectionValue() | money }}</div>
-      <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{{ filteredOrders().length }} {{ 'sales.ordersCount' | translate }}</div>
+      <div class="mt-0.5 text-xs text-slate-500 dark:text-slate-400">{{ totalCount() }} {{ 'sales.ordersCount' | translate }}</div>
     </button>
     <button type="button" (click)="setTab('pending')" class="rounded-2xl bg-white dark:bg-slate-800 p-4 text-left shadow-sm ring-1 ring-slate-100 dark:ring-slate-700 transition hover:ring-amber-300 dark:hover:ring-amber-600">
       <div class="flex items-center justify-between">
@@ -11949,7 +12025,7 @@ var SalesPage = class _SalesPage {
       }
     </div>
 
-    <cis-pager class="mt-3 block" [total]="activeTab() === 'pending' ? filteredCarts().length : filteredOrders().length" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
+    <cis-pager class="mt-3 block" [total]="activeTab() === 'pending' ? filteredCarts().length : totalCount()" [(pageSize)]="pageSize" [(pageIndex)]="pageIndex" />
 
     @if (activeTab() !== 'pending') {
       <div class="mt-3 overflow-auto rounded-xl ring-1 ring-slate-100 dark:ring-slate-700">
@@ -12358,7 +12434,7 @@ var SalesPage = class _SalesPage {
   }], () => [{ type: GraphqlService }], null);
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(SalesPage, { className: "SalesPage", filePath: "app/features/sales/sales.page.ts", lineNumber: 96 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(SalesPage, { className: "SalesPage", filePath: "app/features/sales/sales.page.ts", lineNumber: 101 });
 })();
 
 // src/app/features/my-sales/my-sales.page.ts

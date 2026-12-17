@@ -69,7 +69,12 @@ type SalesOrder = {
   exchangeRefundMethod?: string | null;
 };
 
-type SalesOrdersQueryResult = { salesOrders: SalesOrder[] };
+type SalesOrdersPageResult = {
+  salesOrdersPage: { items: SalesOrder[]; totalCount: number };
+};
+type SalesStatsResult = {
+  salesStats: { totalSalesValue: number; todayCollectionValue: number; orderCount: number };
+};
 type CustomerPayment = { id: string; salesOrderId: string; amount: number; paidAt: string };
 type CreateSaleMutationResult = { createSale: SalesOrder };
 type ProductsQueryResult = { products: Product[] };
@@ -99,6 +104,9 @@ export class SalesPage {
   loading = signal(false);
   error = signal<string | null>(null);
   orders = signal<SalesOrder[]>([]);
+  totalCount = signal(0);
+  stats = signal<{ totalSalesValue: number; todayCollectionValue: number }>({ totalSalesValue: 0, todayCollectionValue: 0 });
+  private queryDebounced = signal('');
   pendingCarts = signal<CounterCart[]>([]);
 
   activeTab = signal<'all' | 'today' | 'week' | 'month' | 'pending'>('all');
@@ -109,31 +117,16 @@ export class SalesPage {
   pageSize = signal(10);
   pageIndex = signal(0);
 
-  filteredOrders = computed(() => {
-    let list = this.orders();
-    switch (this.activeTab()) {
-      case 'today':
-        list = list.filter((o) => this.isToday(o.soldAt));
-        break;
-      case 'week':
-        list = list.filter((o) => this.isThisWeek(o.soldAt));
-        break;
-      case 'month':
-        list = list.filter((o) => this.isThisMonth(o.soldAt));
-        break;
-    }
-    return list.filter((o) => this.matchesDate(o.soldAt) && this.matchesQuery(o));
-  });
+  // Filtering (tab, date, text search) and pagination all happen in SQL on the server;
+  // orders() holds only the current page. filteredOrders is kept as an alias for the
+  // few template spots that count visible rows.
+  filteredOrders = computed(() => this.orders());
 
   filteredCarts = computed(() =>
     this.pendingCarts().filter((c) => this.matchesDate(c.createdAt) && this.matchesCartQuery(c))
   );
 
-  displayedOrders = computed(() => {
-    const size = this.pageSize();
-    const start = this.pageIndex() * size;
-    return this.filteredOrders().slice(start, start + size);
-  });
+  displayedOrders = computed(() => this.orders());
 
   displayedCarts = computed(() => {
     const size = this.pageSize();
@@ -141,15 +134,9 @@ export class SalesPage {
     return this.filteredCarts().slice(start, start + size);
   });
 
-  totalSalesValue = computed(() =>
-    this.orders().reduce((sum, o) => sum + this.saleNetValue(o), 0)
-  );
+  totalSalesValue = computed(() => this.stats().totalSalesValue);
 
-  todayCollectionValue = computed(() =>
-    this.orders()
-      .filter((o) => this.isToday(o.soldAt))
-      .reduce((sum, o) => sum + this.saleNetValue(o), 0)
-  );
+  todayCollectionValue = computed(() => this.stats().todayCollectionValue);
 
   outstandingValue = computed(() =>
     this.pendingCarts().reduce((sum, c) => sum + Number(c.total ?? 0), 0)
@@ -279,7 +266,16 @@ export class SalesPage {
     this.perm.load();
     this.loadProducts();
     this.loadCustomers();
-    this.load();
+    // Server-side pagination: page, page size, tab, date and (debounced) search
+    // all re-query the database — the browser never holds more than one page.
+    effect(() => {
+      this.pageIndex();
+      this.pageSize();
+      this.activeTab();
+      this.dateFilter();
+      this.queryDebounced();
+      this.load();
+    });
   }
 
   loadCustomerDebt(): void {
@@ -694,33 +690,77 @@ export class SalesPage {
     }
   }
 
+  private queryDebounceHandle: ReturnType<typeof setTimeout> | null = null;
+
   onQueryChange(value: string): void {
     this.query.set(value);
     this.pageIndex.set(0);
+    if (this.queryDebounceHandle) clearTimeout(this.queryDebounceHandle);
+    this.queryDebounceHandle = setTimeout(() => this.queryDebounced.set(value.trim()), 350);
   }
 
   clearFilters(): void {
     this.dateFilter.set('');
     this.query.set('');
+    this.queryDebounced.set('');
     this.pageIndex.set(0);
+  }
+
+  /** Client-timezone range for the active tab / custom date, sent to the server as instants. */
+  private rangeParams(): { from: string | null; to: string | null } {
+    const df = this.dateFilter();
+    if (df) {
+      const [y, m, d] = df.split('-').map(Number);
+      return {
+        from: new Date(y, m - 1, d, 0, 0, 0, 0).toISOString(),
+        to: new Date(y, m - 1, d + 1, 0, 0, 0, 0).toISOString()
+      };
+    }
+    const now = new Date();
+    switch (this.activeTab()) {
+      case 'today':
+        return { from: new Date(now.getFullYear(), now.getMonth(), now.getDate()).toISOString(), to: null };
+      case 'week': {
+        const monday = new Date(now);
+        monday.setDate(now.getDate() - ((now.getDay() + 6) % 7));
+        monday.setHours(0, 0, 0, 0);
+        return { from: monday.toISOString(), to: null };
+      }
+      case 'month':
+        return { from: new Date(now.getFullYear(), now.getMonth(), 1).toISOString(), to: null };
+      default:
+        return { from: null, to: null };
+    }
   }
 
   load(): void {
     this.loading.set(true);
     this.error.set(null);
 
-    const q = `query SalesOrders($branch: String) { salesOrders(branch: $branch) { id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice originalPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice } } }`;
+    const fields = 'id customer customerId referenceNumber soldAt soldBy discount paymentMethod amountReceived returnedValue exchangeSale exchangeReference returnReference exchangeReturnValue exchangeSettlement exchangeRefundAmount exchangeDebtCredit exchangeRefundMethod lines { id productId sku productName quantity location unitPrice originalPrice returnedQuantity deductions { id batchId batchNumber expiryDate quantity } } exchangeLines { id productId sku productName quantity unitPrice }';
+    const q = `query SalesOrdersPage($branch: String, $from: String, $to: String, $query: String, $page: Int, $size: Int) {
+      salesOrdersPage(branch: $branch, from: $from, to: $to, query: $query, page: $page, size: $size) {
+        items { ${fields} }
+        totalCount
+      }
+    }`;
 
-    this.gql.request<SalesOrdersQueryResult>(q, { branch: this.branchCtx.effective() }).subscribe({
+    const range = this.rangeParams();
+    this.gql.request<SalesOrdersPageResult>(q, {
+      branch: this.branchCtx.effective(),
+      from: range.from,
+      to: range.to,
+      query: this.queryDebounced() || null,
+      page: this.pageIndex(),
+      size: this.pageSize()
+    }).subscribe({
       next: (res) => {
-        const sorted = (res.salesOrders ?? []).slice().sort((a, b) => {
-          const t = new Date(b.soldAt).getTime() - new Date(a.soldAt).getTime();
-          return t !== 0 ? t : Number(b.id) - Number(a.id);
-        });
-        this.orders.set(sorted);
+        const items = res.salesOrdersPage.items ?? [];
+        this.orders.set(items);
+        this.totalCount.set(res.salesOrdersPage.totalCount);
         const d = this.detailsOrder();
         if (d) {
-          this.detailsOrder.set(sorted.find((o) => String(o.id) === String(d.id)) ?? null);
+          this.detailsOrder.set(items.find((o) => String(o.id) === String(d.id)) ?? null);
         }
         this.loading.set(false);
       },
@@ -728,6 +768,17 @@ export class SalesPage {
         this.error.set(e instanceof Error ? e.message : 'Failed to load sales orders');
         this.loading.set(false);
       }
+    });
+
+    // Summary cards: aggregate totals computed in SQL, independent of table filters.
+    const statsQ = `query SalesStats($branch: String, $todayStart: String) {
+      salesStats(branch: $branch, todayStart: $todayStart) { totalSalesValue todayCollectionValue }
+    }`;
+    const now = new Date();
+    const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate()).toISOString();
+    this.gql.request<SalesStatsResult>(statsQ, { branch: this.branchCtx.effective(), todayStart }).subscribe({
+      next: (res) => this.stats.set(res.salesStats),
+      error: () => { /* stats are best-effort; the table error path covers real failures */ }
     });
 
     const cq = `query PendingCarts($branch: String) { pendingCounterCarts(branch: $branch) { id customer referenceNumber createdAt createdBy total lines { productName quantity unitPrice location } } }`;
