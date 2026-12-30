@@ -1,7 +1,7 @@
 import {
   CIS_FORM_IMPORTS,
   CisFormFieldsComponent
-} from "./chunk-ARY6RH53.js";
+} from "./chunk-T726VHIL.js";
 import {
   takeUntilDestroyed
 } from "./chunk-V7QCAAYC.js";
@@ -18,7 +18,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   BranchContext,
   Component,
@@ -264,4 +264,4 @@ var ProductEditDialogComponent = class _ProductEditDialogComponent {
 export {
   ProductEditDialogComponent
 };
-//# sourceMappingURL=chunk-IXBQ5LRC.js.map
+//# sourceMappingURL=chunk-B3B4PCW4.js.map

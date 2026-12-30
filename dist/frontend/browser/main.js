@@ -3,7 +3,7 @@ import {
 } from "./chunk-3NLV6NAM.js";
 import {
   ProductEditDialogComponent
-} from "./chunk-IXBQ5LRC.js";
+} from "./chunk-B3B4PCW4.js";
 import {
   PendingReceivingService
 } from "./chunk-EYCA7UZJ.js";
@@ -12,13 +12,13 @@ import {
   CisCellDirective,
   CisDataTableComponent,
   ResponsiveTablesDirective
-} from "./chunk-BHPNLYV3.js";
+} from "./chunk-L724GKHA.js";
 import {
   CIS_FORM_IMPORTS,
   CisFieldTplDirective,
   CisFormFieldComponent,
   CisFormFieldsComponent
-} from "./chunk-ARY6RH53.js";
+} from "./chunk-T726VHIL.js";
 import {
   CalendarService,
   calendarDate
@@ -29,7 +29,7 @@ import {
   ReceiptDialogComponent,
   ReturnDialogComponent,
   provideServiceWorker
-} from "./chunk-6ZJKKMKR.js";
+} from "./chunk-FP4XX47D.js";
 import "./chunk-S5QBJLZ2.js";
 import "./chunk-2ASZAHQT.js";
 import {
@@ -90,11 +90,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-D5GELTHH.js";
+} from "./chunk-MF6D255J.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   AuthService,
   BranchContext,
@@ -9778,7 +9778,7 @@ function SalesPage_Conditional_67_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "common.clear"));
   }
 }
-function SalesPage_Conditional_69_For_26_Conditional_12_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Conditional_13_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 107);
     \u0275\u0275text(1);
@@ -9791,7 +9791,7 @@ function SalesPage_Conditional_69_For_26_Conditional_12_Template(rf, ctx) {
     \u0275\u0275textInterpolate1("\u2212", \u0275\u0275pipeBind1(2, 1, o_r15.returnedValue));
   }
 }
-function SalesPage_Conditional_69_For_26_Case_14_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Case_15_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 108);
     \u0275\u0275text(1);
@@ -9803,7 +9803,7 @@ function SalesPage_Conditional_69_For_26_Case_14_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "returns.status.exchange"));
   }
 }
-function SalesPage_Conditional_69_For_26_Case_15_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Case_16_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 109);
     \u0275\u0275text(1);
@@ -9815,7 +9815,7 @@ function SalesPage_Conditional_69_For_26_Case_15_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "returns.status.returned"));
   }
 }
-function SalesPage_Conditional_69_For_26_Case_16_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Case_17_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 110);
     \u0275\u0275text(1);
@@ -9827,7 +9827,7 @@ function SalesPage_Conditional_69_For_26_Case_16_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "returns.status.partial"));
   }
 }
-function SalesPage_Conditional_69_For_26_Case_17_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Case_18_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 111);
     \u0275\u0275text(1);
@@ -9839,11 +9839,11 @@ function SalesPage_Conditional_69_For_26_Case_17_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, "returns.status.completed"));
   }
 }
-function SalesPage_Conditional_69_For_26_Conditional_33_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Conditional_34_Template(rf, ctx) {
   if (rf & 1) {
     const _r16 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "button", 112);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_33_Template_button_click_0_listener() {
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_34_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r16);
       const o_r15 = \u0275\u0275nextContext().$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -9862,11 +9862,11 @@ function SalesPage_Conditional_69_For_26_Conditional_33_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(4, 1, "customers.addPayment"), " ");
   }
 }
-function SalesPage_Conditional_69_For_26_Conditional_34_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Conditional_35_Template(rf, ctx) {
   if (rf & 1) {
     const _r17 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "button", 112);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_34_Template_button_click_0_listener() {
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_35_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r17);
       const o_r15 = \u0275\u0275nextContext().$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -9885,11 +9885,11 @@ function SalesPage_Conditional_69_For_26_Conditional_34_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(5, 1, "returns.action"), " ");
   }
 }
-function SalesPage_Conditional_69_For_26_Conditional_35_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Conditional_36_Template(rf, ctx) {
   if (rf & 1) {
     const _r18 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "button", 112);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_35_Template_button_click_0_listener() {
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_36_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r18);
       const o_r15 = \u0275\u0275nextContext().$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -9908,11 +9908,11 @@ function SalesPage_Conditional_69_For_26_Conditional_35_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(4, 1, "common.edit"), " ");
   }
 }
-function SalesPage_Conditional_69_For_26_Conditional_36_Template(rf, ctx) {
+function SalesPage_Conditional_69_For_26_Conditional_37_Template(rf, ctx) {
   if (rf & 1) {
     const _r19 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "button", 125);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_36_Template_button_click_0_listener() {
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Conditional_37_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r19);
       const o_r15 = \u0275\u0275nextContext().$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
@@ -9936,55 +9936,56 @@ function SalesPage_Conditional_69_For_26_Template(rf, ctx) {
     const _r14 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "tr", 94)(1, "td", 106);
     \u0275\u0275text(2);
+    \u0275\u0275pipe(3, "date");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(3, "td", 100);
-    \u0275\u0275text(4);
+    \u0275\u0275elementStart(4, "td", 100);
+    \u0275\u0275text(5);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(5, "td", 100);
-    \u0275\u0275text(6);
+    \u0275\u0275elementStart(6, "td", 100);
+    \u0275\u0275text(7);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(7, "td", 101);
-    \u0275\u0275text(8);
+    \u0275\u0275elementStart(8, "td", 101);
+    \u0275\u0275text(9);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(9, "td", 101);
-    \u0275\u0275text(10);
-    \u0275\u0275pipe(11, "money");
-    \u0275\u0275conditionalCreate(12, SalesPage_Conditional_69_For_26_Conditional_12_Template, 3, 3, "span", 107);
+    \u0275\u0275elementStart(10, "td", 101);
+    \u0275\u0275text(11);
+    \u0275\u0275pipe(12, "money");
+    \u0275\u0275conditionalCreate(13, SalesPage_Conditional_69_For_26_Conditional_13_Template, 3, 3, "span", 107);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(13, "td", 93);
-    \u0275\u0275conditionalCreate(14, SalesPage_Conditional_69_For_26_Case_14_Template, 3, 3, "span", 108)(15, SalesPage_Conditional_69_For_26_Case_15_Template, 3, 3, "span", 109)(16, SalesPage_Conditional_69_For_26_Case_16_Template, 3, 3, "span", 110)(17, SalesPage_Conditional_69_For_26_Case_17_Template, 3, 3, "span", 111);
+    \u0275\u0275elementStart(14, "td", 93);
+    \u0275\u0275conditionalCreate(15, SalesPage_Conditional_69_For_26_Case_15_Template, 3, 3, "span", 108)(16, SalesPage_Conditional_69_For_26_Case_16_Template, 3, 3, "span", 109)(17, SalesPage_Conditional_69_For_26_Case_17_Template, 3, 3, "span", 110)(18, SalesPage_Conditional_69_For_26_Case_18_Template, 3, 3, "span", 111);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(18, "td", 103)(19, "cis-row-actions")(20, "button", 112);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Template_button_click_20_listener() {
+    \u0275\u0275elementStart(19, "td", 103)(20, "cis-row-actions")(21, "button", 112);
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Template_button_click_21_listener() {
       const o_r15 = \u0275\u0275restoreView(_r14).$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.toggleDetails(o_r15));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(21, "svg", 113);
-    \u0275\u0275element(22, "path", 114)(23, "circle", 115);
+    \u0275\u0275elementStart(22, "svg", 113);
+    \u0275\u0275element(23, "path", 114)(24, "circle", 115);
     \u0275\u0275elementEnd();
-    \u0275\u0275text(24);
-    \u0275\u0275pipe(25, "translate");
+    \u0275\u0275text(25);
+    \u0275\u0275pipe(26, "translate");
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(26, "button", 112);
-    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Template_button_click_26_listener() {
+    \u0275\u0275elementStart(27, "button", 112);
+    \u0275\u0275listener("click", function SalesPage_Conditional_69_For_26_Template_button_click_27_listener() {
       const o_r15 = \u0275\u0275restoreView(_r14).$implicit;
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.printReceipt(o_r15));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(27, "svg", 113);
-    \u0275\u0275element(28, "path", 116)(29, "path", 117)(30, "rect", 118);
+    \u0275\u0275elementStart(28, "svg", 113);
+    \u0275\u0275element(29, "path", 116)(30, "path", 117)(31, "rect", 118);
     \u0275\u0275elementEnd();
-    \u0275\u0275text(31);
-    \u0275\u0275pipe(32, "translate");
+    \u0275\u0275text(32);
+    \u0275\u0275pipe(33, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(33, SalesPage_Conditional_69_For_26_Conditional_33_Template, 5, 3, "button", 119);
-    \u0275\u0275conditionalCreate(34, SalesPage_Conditional_69_For_26_Conditional_34_Template, 6, 3, "button", 119);
-    \u0275\u0275conditionalCreate(35, SalesPage_Conditional_69_For_26_Conditional_35_Template, 5, 3, "button", 119);
-    \u0275\u0275conditionalCreate(36, SalesPage_Conditional_69_For_26_Conditional_36_Template, 5, 3, "button", 120);
+    \u0275\u0275conditionalCreate(34, SalesPage_Conditional_69_For_26_Conditional_34_Template, 5, 3, "button", 119);
+    \u0275\u0275conditionalCreate(35, SalesPage_Conditional_69_For_26_Conditional_35_Template, 6, 3, "button", 119);
+    \u0275\u0275conditionalCreate(36, SalesPage_Conditional_69_For_26_Conditional_36_Template, 5, 3, "button", 119);
+    \u0275\u0275conditionalCreate(37, SalesPage_Conditional_69_For_26_Conditional_37_Template, 5, 3, "button", 120);
     \u0275\u0275elementEnd()()();
   }
   if (rf & 2) {
@@ -9992,31 +9993,31 @@ function SalesPage_Conditional_69_For_26_Template(rf, ctx) {
     const o_r15 = ctx.$implicit;
     const ctx_r1 = \u0275\u0275nextContext(2);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate(o_r15.soldAt);
-    \u0275\u0275advance(2);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind2(3, 13, o_r15.soldAt, "dd MMM yyyy, HH:mm"));
+    \u0275\u0275advance(3);
     \u0275\u0275textInterpolate(o_r15.customer || "-");
     \u0275\u0275advance(2);
     \u0275\u0275textInterpolate(o_r15.referenceNumber || "-");
     \u0275\u0275advance(2);
     \u0275\u0275textInterpolate(o_r15.lines.length);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(11, 13, ctx_r1.saleNetValue(o_r15)));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(12, 16, ctx_r1.saleNetValue(o_r15)));
     \u0275\u0275advance(2);
-    \u0275\u0275conditional((o_r15.returnedValue ?? 0) > 0 ? 12 : -1);
+    \u0275\u0275conditional((o_r15.returnedValue ?? 0) > 0 ? 13 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275conditional((tmp_17_0 = ctx_r1.orderStatus(o_r15)) === "EXCHANGE" ? 14 : tmp_17_0 === "RETURNED" ? 15 : tmp_17_0 === "PARTIAL" ? 16 : 17);
+    \u0275\u0275conditional((tmp_17_0 = ctx_r1.orderStatus(o_r15)) === "EXCHANGE" ? 15 : tmp_17_0 === "RETURNED" ? 16 : tmp_17_0 === "PARTIAL" ? 17 : 18);
     \u0275\u0275advance(10);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(25, 15, "common.details"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(26, 18, "common.details"), " ");
     \u0275\u0275advance(7);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(32, 17, "sales.printReceipt"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(33, 20, "sales.printReceipt"), " ");
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r1.orderDebt(o_r15) > 0 && o_r15.customerId != null && ctx_r1.perm.canEdit("CUSTOMERS") ? 33 : -1);
+    \u0275\u0275conditional(ctx_r1.orderDebt(o_r15) > 0 && o_r15.customerId != null && ctx_r1.perm.canEdit("CUSTOMERS") ? 34 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r1.canReturn() && o_r15.lines.length ? 34 : -1);
+    \u0275\u0275conditional(ctx_r1.canReturn() && o_r15.lines.length ? 35 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r1.perm.canEdit("SALES") ? 35 : -1);
+    \u0275\u0275conditional(ctx_r1.perm.canEdit("SALES") ? 36 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r1.perm.canDelete("SALES") ? 36 : -1);
+    \u0275\u0275conditional(ctx_r1.perm.canDelete("SALES") ? 37 : -1);
   }
 }
 function SalesPage_Conditional_69_Conditional_27_Template(rf, ctx) {
@@ -10056,7 +10057,7 @@ function SalesPage_Conditional_69_Template(rf, ctx) {
     \u0275\u0275pipe(23, "translate");
     \u0275\u0275elementEnd()()();
     \u0275\u0275elementStart(24, "tbody");
-    \u0275\u0275repeaterCreate(25, SalesPage_Conditional_69_For_26_Template, 37, 19, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275repeaterCreate(25, SalesPage_Conditional_69_For_26_Template, 38, 22, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275conditionalCreate(27, SalesPage_Conditional_69_Conditional_27_Template, 3, 0, "tr", 94);
     \u0275\u0275elementEnd()()();
   }
@@ -10082,7 +10083,7 @@ function SalesPage_Conditional_69_Template(rf, ctx) {
 }
 function SalesPage_Conditional_70_For_27_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "tr", 94)(1, "td", 106);
+    \u0275\u0275elementStart(0, "tr", 94)(1, "td", 129);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "date");
     \u0275\u0275elementEnd();
@@ -10102,7 +10103,7 @@ function SalesPage_Conditional_70_For_27_Template(rf, ctx) {
     \u0275\u0275text(13);
     \u0275\u0275pipe(14, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(15, "td", 103)(16, "span", 129);
+    \u0275\u0275elementStart(15, "td", 103)(16, "span", 130);
     \u0275\u0275text(17, "PENDING");
     \u0275\u0275elementEnd()()();
   }
@@ -10124,7 +10125,7 @@ function SalesPage_Conditional_70_For_27_Template(rf, ctx) {
 }
 function SalesPage_Conditional_70_Conditional_28_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "tr", 94)(1, "td", 130);
+    \u0275\u0275elementStart(0, "tr", 94)(1, "td", 131);
     \u0275\u0275text(2, "No pending sales");
     \u0275\u0275elementEnd()();
   }
@@ -10196,8 +10197,8 @@ function SalesPage_Conditional_88_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 54);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 131);
-    \u0275\u0275element(2, "path", 132);
+    \u0275\u0275elementStart(1, "svg", 132);
+    \u0275\u0275element(2, "path", 133);
     \u0275\u0275elementEnd();
     \u0275\u0275text(3);
     \u0275\u0275elementEnd();
@@ -10208,9 +10209,9 @@ function SalesPage_Conditional_88_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", ctx_r1.deleteError(), " ");
   }
 }
-function SalesPage_Conditional_99_Conditional_21_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_22_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div")(1, "span", 134);
+    \u0275\u0275elementStart(0, "div")(1, "span", 135);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
@@ -10225,9 +10226,9 @@ function SalesPage_Conditional_99_Conditional_21_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", o_r22.paymentMethod);
   }
 }
-function SalesPage_Conditional_99_Conditional_22_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_23_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div")(1, "span", 134);
+    \u0275\u0275elementStart(0, "div")(1, "span", 135);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
@@ -10243,9 +10244,9 @@ function SalesPage_Conditional_99_Conditional_22_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(5, 4, o_r22.amountReceived));
   }
 }
-function SalesPage_Conditional_99_For_44_Conditional_3_Template(rf, ctx) {
+function SalesPage_Conditional_99_For_45_Conditional_3_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 147);
+    \u0275\u0275elementStart(0, "span", 148);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -10256,11 +10257,11 @@ function SalesPage_Conditional_99_For_44_Conditional_3_Template(rf, ctx) {
     \u0275\u0275textInterpolate2("", \u0275\u0275pipeBind1(2, 2, "returns.status.returnedQty"), " ", l_r23.returnedQuantity);
   }
 }
-function SalesPage_Conditional_99_For_44_Template(rf, ctx) {
+function SalesPage_Conditional_99_For_45_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "tr", 94)(1, "td", 100);
     \u0275\u0275text(2);
-    \u0275\u0275conditionalCreate(3, SalesPage_Conditional_99_For_44_Conditional_3_Template, 3, 4, "span", 147);
+    \u0275\u0275conditionalCreate(3, SalesPage_Conditional_99_For_45_Conditional_3_Template, 3, 4, "span", 148);
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(4, "td", 100);
     \u0275\u0275text(5);
@@ -10294,19 +10295,19 @@ function SalesPage_Conditional_99_For_44_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(13, 8, ctx_r1.lineTotal(l_r23.quantity, l_r23.unitPrice)));
   }
 }
-function SalesPage_Conditional_99_Conditional_45_For_12_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_46_For_12_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "tr", 152)(1, "td", 156);
+    \u0275\u0275elementStart(0, "tr", 153)(1, "td", 157);
     \u0275\u0275text(2);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(3, "td", 157);
+    \u0275\u0275elementStart(3, "td", 158);
     \u0275\u0275text(4);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(5, "td", 158);
+    \u0275\u0275elementStart(5, "td", 159);
     \u0275\u0275text(6);
     \u0275\u0275pipe(7, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(8, "td", 157);
+    \u0275\u0275elementStart(8, "td", 158);
     \u0275\u0275text(9);
     \u0275\u0275pipe(10, "money");
     \u0275\u0275elementEnd()();
@@ -10324,13 +10325,13 @@ function SalesPage_Conditional_99_Conditional_45_For_12_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(10, 6, ctx_r1.lineTotal(l_r24.quantity, l_r24.unitPrice)));
   }
 }
-function SalesPage_Conditional_99_Conditional_45_Conditional_21_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_46_Conditional_21_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 154)(1, "span", 155);
+    \u0275\u0275elementStart(0, "div", 155)(1, "span", 156);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "span", 159);
+    \u0275\u0275elementStart(4, "span", 160);
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "money");
     \u0275\u0275elementEnd()();
@@ -10345,13 +10346,13 @@ function SalesPage_Conditional_99_Conditional_45_Conditional_21_Template(rf, ctx
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 5, (o_r22.exchangeSettlement ?? 0) < 0 ? -(o_r22.exchangeSettlement ?? 0) : o_r22.exchangeSettlement ?? 0));
   }
 }
-function SalesPage_Conditional_99_Conditional_45_Conditional_22_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_46_Conditional_22_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 154)(1, "span", 155);
+    \u0275\u0275elementStart(0, "div", 155)(1, "span", 156);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "span", 160);
+    \u0275\u0275elementStart(4, "span", 161);
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "money");
     \u0275\u0275elementEnd()();
@@ -10364,9 +10365,9 @@ function SalesPage_Conditional_99_Conditional_45_Conditional_22_Template(rf, ctx
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 4, o_r22.exchangeDebtCredit));
   }
 }
-function SalesPage_Conditional_99_Conditional_45_Conditional_23_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_46_Conditional_23_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 154)(1, "span", 155);
+    \u0275\u0275elementStart(0, "div", 155)(1, "span", 156);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
@@ -10383,23 +10384,23 @@ function SalesPage_Conditional_99_Conditional_45_Conditional_23_Template(rf, ctx
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 5, o_r22.exchangeRefundAmount));
   }
 }
-function SalesPage_Conditional_99_Conditional_45_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_46_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 138)(1, "div", 148);
+    \u0275\u0275elementStart(0, "div", 139)(1, "div", 149);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(2, "svg", 149);
+    \u0275\u0275elementStart(2, "svg", 150);
     \u0275\u0275element(3, "path", 122)(4, "path", 123);
     \u0275\u0275elementEnd();
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(7, "span", 150);
+    \u0275\u0275elementStart(7, "span", 151);
     \u0275\u0275text(8);
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(9, "table", 151)(10, "tbody");
-    \u0275\u0275repeaterCreate(11, SalesPage_Conditional_99_Conditional_45_For_12_Template, 11, 8, "tr", 152, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275elementStart(9, "table", 152)(10, "tbody");
+    \u0275\u0275repeaterCreate(11, SalesPage_Conditional_99_Conditional_46_For_12_Template, 11, 8, "tr", 153, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(13, "div", 153)(14, "div", 154)(15, "span", 155);
+    \u0275\u0275elementStart(13, "div", 154)(14, "div", 155)(15, "span", 156);
     \u0275\u0275text(16);
     \u0275\u0275pipe(17, "translate");
     \u0275\u0275elementEnd();
@@ -10407,9 +10408,9 @@ function SalesPage_Conditional_99_Conditional_45_Template(rf, ctx) {
     \u0275\u0275text(19);
     \u0275\u0275pipe(20, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(21, SalesPage_Conditional_99_Conditional_45_Conditional_21_Template, 7, 7, "div", 154);
-    \u0275\u0275conditionalCreate(22, SalesPage_Conditional_99_Conditional_45_Conditional_22_Template, 7, 6, "div", 154);
-    \u0275\u0275conditionalCreate(23, SalesPage_Conditional_99_Conditional_45_Conditional_23_Template, 7, 7, "div", 154);
+    \u0275\u0275conditionalCreate(21, SalesPage_Conditional_99_Conditional_46_Conditional_21_Template, 7, 7, "div", 155);
+    \u0275\u0275conditionalCreate(22, SalesPage_Conditional_99_Conditional_46_Conditional_22_Template, 7, 6, "div", 155);
+    \u0275\u0275conditionalCreate(23, SalesPage_Conditional_99_Conditional_46_Conditional_23_Template, 7, 7, "div", 155);
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -10432,7 +10433,7 @@ function SalesPage_Conditional_99_Conditional_45_Template(rf, ctx) {
     \u0275\u0275conditional((o_r22.exchangeRefundAmount ?? 0) > 0 ? 23 : -1);
   }
 }
-function SalesPage_Conditional_99_Conditional_47_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_48_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div");
     \u0275\u0275text(1);
@@ -10450,7 +10451,7 @@ function SalesPage_Conditional_99_Conditional_47_Template(rf, ctx) {
     \u0275\u0275textInterpolate1("-", \u0275\u0275pipeBind1(5, 4, o_r22.discount ?? 0));
   }
 }
-function SalesPage_Conditional_99_Conditional_54_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_55_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div");
     \u0275\u0275text(1);
@@ -10469,11 +10470,11 @@ function SalesPage_Conditional_99_Conditional_54_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(5, 4, ctx_r1.orderDebt(o_r22)));
   }
 }
-function SalesPage_Conditional_99_Conditional_68_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_69_Template(rf, ctx) {
   if (rf & 1) {
     const _r25 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 161);
-    \u0275\u0275listener("click", function SalesPage_Conditional_99_Conditional_68_Template_button_click_0_listener() {
+    \u0275\u0275elementStart(0, "button", 162);
+    \u0275\u0275listener("click", function SalesPage_Conditional_99_Conditional_69_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r25);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.openPay());
@@ -10487,11 +10488,11 @@ function SalesPage_Conditional_99_Conditional_68_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(2, 1, "customers.addPayment"), " ");
   }
 }
-function SalesPage_Conditional_99_Conditional_69_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_70_Template(rf, ctx) {
   if (rf & 1) {
     const _r26 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "form", 162);
-    \u0275\u0275listener("ngSubmit", function SalesPage_Conditional_99_Conditional_69_Template_form_ngSubmit_0_listener() {
+    \u0275\u0275elementStart(0, "form", 163);
+    \u0275\u0275listener("ngSubmit", function SalesPage_Conditional_99_Conditional_70_Template_form_ngSubmit_0_listener() {
       \u0275\u0275restoreView(_r26);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.savePayment());
@@ -10499,8 +10500,8 @@ function SalesPage_Conditional_99_Conditional_69_Template(rf, ctx) {
     \u0275\u0275elementStart(1, "div", 19);
     \u0275\u0275element(2, "cis-form-fields", 9);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(3, "div", 163)(4, "button", 164);
-    \u0275\u0275listener("click", function SalesPage_Conditional_99_Conditional_69_Template_button_click_4_listener() {
+    \u0275\u0275elementStart(3, "div", 164)(4, "button", 165);
+    \u0275\u0275listener("click", function SalesPage_Conditional_99_Conditional_70_Template_button_click_4_listener() {
       \u0275\u0275restoreView(_r26);
       const ctx_r1 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r1.payOpen.set(false));
@@ -10508,7 +10509,7 @@ function SalesPage_Conditional_99_Conditional_69_Template(rf, ctx) {
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(7, "button", 165);
+    \u0275\u0275elementStart(7, "button", 166);
     \u0275\u0275text(8);
     \u0275\u0275pipe(9, "translate");
     \u0275\u0275pipe(10, "translate");
@@ -10530,13 +10531,13 @@ function SalesPage_Conditional_99_Conditional_69_Template(rf, ctx) {
     \u0275\u0275textInterpolate1(" ", ctx_r1.paying() ? \u0275\u0275pipeBind1(9, 9, "common.loading") : \u0275\u0275pipeBind1(10, 11, "customers.savePayment"), " ");
   }
 }
-function SalesPage_Conditional_99_Conditional_70_For_16_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_71_For_16_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "tr", 94)(1, "td", 100);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "date");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "td", 168);
+    \u0275\u0275elementStart(4, "td", 169);
     \u0275\u0275text(5);
     \u0275\u0275pipe(6, "money");
     \u0275\u0275elementEnd()();
@@ -10549,22 +10550,22 @@ function SalesPage_Conditional_99_Conditional_70_For_16_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 5, p_r27.amount));
   }
 }
-function SalesPage_Conditional_99_Conditional_70_Template(rf, ctx) {
+function SalesPage_Conditional_99_Conditional_71_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 146)(1, "div", 166);
+    \u0275\u0275elementStart(0, "div", 147)(1, "div", 167);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(4, "div", 167)(5, "table", 135)(6, "thead", 90)(7, "tr")(8, "th", 136);
+    \u0275\u0275elementStart(4, "div", 168)(5, "table", 136)(6, "thead", 90)(7, "tr")(8, "th", 137);
     \u0275\u0275text(9);
     \u0275\u0275pipe(10, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(11, "th", 137);
+    \u0275\u0275elementStart(11, "th", 138);
     \u0275\u0275text(12);
     \u0275\u0275pipe(13, "translate");
     \u0275\u0275elementEnd()()();
     \u0275\u0275elementStart(14, "tbody");
-    \u0275\u0275repeaterCreate(15, SalesPage_Conditional_99_Conditional_70_For_16_Template, 7, 7, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275repeaterCreate(15, SalesPage_Conditional_99_Conditional_71_For_16_Template, 7, 7, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd()()()();
   }
   if (rf & 2) {
@@ -10583,90 +10584,91 @@ function SalesPage_Conditional_99_Conditional_70_Template(rf, ctx) {
 function SalesPage_Conditional_99_Template(rf, ctx) {
   if (rf & 1) {
     const _r21 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 133)(1, "div")(2, "span", 134);
+    \u0275\u0275elementStart(0, "div", 134)(1, "div")(2, "span", 135);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "translate");
     \u0275\u0275elementEnd();
     \u0275\u0275text(5);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(6, "div")(7, "span", 134);
+    \u0275\u0275elementStart(6, "div")(7, "span", 135);
     \u0275\u0275text(8);
     \u0275\u0275pipe(9, "translate");
     \u0275\u0275elementEnd();
     \u0275\u0275text(10);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(11, "div")(12, "span", 134);
+    \u0275\u0275elementStart(11, "div")(12, "span", 135);
     \u0275\u0275text(13);
     \u0275\u0275pipe(14, "translate");
     \u0275\u0275elementEnd();
     \u0275\u0275text(15);
+    \u0275\u0275pipe(16, "date");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(16, "div")(17, "span", 134);
-    \u0275\u0275text(18);
-    \u0275\u0275pipe(19, "translate");
+    \u0275\u0275elementStart(17, "div")(18, "span", 135);
+    \u0275\u0275text(19);
+    \u0275\u0275pipe(20, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275text(20);
+    \u0275\u0275text(21);
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(21, SalesPage_Conditional_99_Conditional_21_Template, 5, 4, "div");
-    \u0275\u0275conditionalCreate(22, SalesPage_Conditional_99_Conditional_22_Template, 6, 6, "div");
+    \u0275\u0275conditionalCreate(22, SalesPage_Conditional_99_Conditional_22_Template, 5, 4, "div");
+    \u0275\u0275conditionalCreate(23, SalesPage_Conditional_99_Conditional_23_Template, 6, 6, "div");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(23, "div", 44)(24, "table", 135)(25, "thead", 90)(26, "tr")(27, "th", 136);
-    \u0275\u0275text(28);
-    \u0275\u0275pipe(29, "translate");
+    \u0275\u0275elementStart(24, "div", 44)(25, "table", 136)(26, "thead", 90)(27, "tr")(28, "th", 137);
+    \u0275\u0275text(29);
+    \u0275\u0275pipe(30, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(30, "th", 136);
-    \u0275\u0275text(31);
-    \u0275\u0275pipe(32, "translate");
+    \u0275\u0275elementStart(31, "th", 137);
+    \u0275\u0275text(32);
+    \u0275\u0275pipe(33, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(33, "th", 137);
-    \u0275\u0275text(34);
-    \u0275\u0275pipe(35, "translate");
+    \u0275\u0275elementStart(34, "th", 138);
+    \u0275\u0275text(35);
+    \u0275\u0275pipe(36, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(36, "th", 137);
-    \u0275\u0275text(37);
-    \u0275\u0275pipe(38, "translate");
+    \u0275\u0275elementStart(37, "th", 138);
+    \u0275\u0275text(38);
+    \u0275\u0275pipe(39, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(39, "th", 137);
-    \u0275\u0275text(40);
-    \u0275\u0275pipe(41, "translate");
+    \u0275\u0275elementStart(40, "th", 138);
+    \u0275\u0275text(41);
+    \u0275\u0275pipe(42, "translate");
     \u0275\u0275elementEnd()()();
-    \u0275\u0275elementStart(42, "tbody");
-    \u0275\u0275repeaterCreate(43, SalesPage_Conditional_99_For_44_Template, 14, 10, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275elementStart(43, "tbody");
+    \u0275\u0275repeaterCreate(44, SalesPage_Conditional_99_For_45_Template, 14, 10, "tr", 94, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd()()();
-    \u0275\u0275conditionalCreate(45, SalesPage_Conditional_99_Conditional_45_Template, 24, 14, "div", 138);
-    \u0275\u0275elementStart(46, "div", 139);
-    \u0275\u0275conditionalCreate(47, SalesPage_Conditional_99_Conditional_47_Template, 6, 6, "div");
-    \u0275\u0275elementStart(48, "div");
-    \u0275\u0275text(49);
-    \u0275\u0275pipe(50, "translate");
-    \u0275\u0275elementStart(51, "span", 21);
-    \u0275\u0275text(52);
-    \u0275\u0275pipe(53, "money");
+    \u0275\u0275conditionalCreate(46, SalesPage_Conditional_99_Conditional_46_Template, 24, 14, "div", 139);
+    \u0275\u0275elementStart(47, "div", 140);
+    \u0275\u0275conditionalCreate(48, SalesPage_Conditional_99_Conditional_48_Template, 6, 6, "div");
+    \u0275\u0275elementStart(49, "div");
+    \u0275\u0275text(50);
+    \u0275\u0275pipe(51, "translate");
+    \u0275\u0275elementStart(52, "span", 21);
+    \u0275\u0275text(53);
+    \u0275\u0275pipe(54, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(54, SalesPage_Conditional_99_Conditional_54_Template, 6, 6, "div");
+    \u0275\u0275conditionalCreate(55, SalesPage_Conditional_99_Conditional_55_Template, 6, 6, "div");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(55, "div", 140)(56, "span", 141);
-    \u0275\u0275text(57);
-    \u0275\u0275pipe(58, "translate");
+    \u0275\u0275elementStart(56, "div", 141)(57, "span", 142);
+    \u0275\u0275text(58);
     \u0275\u0275pipe(59, "translate");
+    \u0275\u0275pipe(60, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(60, "div", 142)(61, "button", 143);
-    \u0275\u0275listener("click", function SalesPage_Conditional_99_Template_button_click_61_listener() {
+    \u0275\u0275elementStart(61, "div", 143)(62, "button", 144);
+    \u0275\u0275listener("click", function SalesPage_Conditional_99_Template_button_click_62_listener() {
       const o_r22 = \u0275\u0275restoreView(_r21);
       const ctx_r1 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r1.printReceipt(o_r22));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(62, "svg", 65);
-    \u0275\u0275element(63, "path", 116)(64, "path", 117)(65, "rect", 118);
+    \u0275\u0275elementStart(63, "svg", 65);
+    \u0275\u0275element(64, "path", 116)(65, "path", 117)(66, "rect", 118);
     \u0275\u0275elementEnd();
-    \u0275\u0275text(66);
-    \u0275\u0275pipe(67, "translate");
+    \u0275\u0275text(67);
+    \u0275\u0275pipe(68, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(68, SalesPage_Conditional_99_Conditional_68_Template, 3, 3, "button", 144);
+    \u0275\u0275conditionalCreate(69, SalesPage_Conditional_99_Conditional_69_Template, 3, 3, "button", 145);
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(69, SalesPage_Conditional_99_Conditional_69_Template, 11, 13, "form", 145);
-    \u0275\u0275conditionalCreate(70, SalesPage_Conditional_99_Conditional_70_Template, 17, 9, "div", 146);
+    \u0275\u0275conditionalCreate(70, SalesPage_Conditional_99_Conditional_70_Template, 11, 13, "form", 146);
+    \u0275\u0275conditionalCreate(71, SalesPage_Conditional_99_Conditional_71_Template, 17, 9, "div", 147);
   }
   if (rf & 2) {
     const o_r22 = ctx;
@@ -10682,49 +10684,49 @@ function SalesPage_Conditional_99_Template(rf, ctx) {
     \u0275\u0275advance(3);
     \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(14, 30, "customers.date"), ":");
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate1(" ", o_r22.soldAt);
-    \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(19, 32, "common.seller"), ":");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind2(16, 32, o_r22.soldAt, "dd MMM yyyy, HH:mm"));
+    \u0275\u0275advance(4);
+    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(20, 35, "common.seller"), ":");
     \u0275\u0275advance(2);
     \u0275\u0275textInterpolate1(" ", o_r22.soldBy || "-");
     \u0275\u0275advance();
-    \u0275\u0275conditional(o_r22.paymentMethod ? 21 : -1);
+    \u0275\u0275conditional(o_r22.paymentMethod ? 22 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(o_r22.amountReceived != null ? 22 : -1);
+    \u0275\u0275conditional(o_r22.amountReceived != null ? 23 : -1);
     \u0275\u0275advance(6);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(29, 34, "common.product"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(30, 37, "common.product"));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(32, 36, "common.location"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(33, 39, "common.location"));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(35, 38, "common.quantity"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(36, 41, "common.quantity"));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(38, 40, "common.price"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(39, 43, "common.price"));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(41, 42, "common.total"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(42, 45, "common.total"));
     \u0275\u0275advance(3);
     \u0275\u0275repeater(o_r22.lines);
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(o_r22.exchangeSale && ((o_r22.exchangeLines == null ? null : o_r22.exchangeLines.length) ?? 0) > 0 ? 45 : -1);
+    \u0275\u0275conditional(o_r22.exchangeSale && ((o_r22.exchangeLines == null ? null : o_r22.exchangeLines.length) ?? 0) > 0 ? 46 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275conditional((o_r22.discount ?? 0) > 0 ? 47 : -1);
+    \u0275\u0275conditional((o_r22.discount ?? 0) > 0 ? 48 : -1);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(50, 44, "common.netTotal"), ": ");
+    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(51, 47, "common.netTotal"), ": ");
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(53, 46, ctx_r1.saleTotalValue(o_r22)));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(54, 49, ctx_r1.saleTotalValue(o_r22)));
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r1.orderDebt(o_r22) > 0 ? 54 : -1);
+    \u0275\u0275conditional(ctx_r1.orderDebt(o_r22) > 0 ? 55 : -1);
     \u0275\u0275advance(2);
     \u0275\u0275property("ngClass", ctx_r1.orderDebt(o_r22) > 0 ? "bg-red-50 text-red-700 dark:bg-red-900/30 dark:text-red-300" : "bg-emerald-50 text-emerald-700 dark:bg-emerald-900/30 dark:text-emerald-300");
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate1(" ", ctx_r1.orderDebt(o_r22) > 0 ? \u0275\u0275pipeBind1(58, 48, "customers.tabDebtors") : \u0275\u0275pipeBind1(59, 50, "customers.paidBadge"), " ");
+    \u0275\u0275textInterpolate1(" ", ctx_r1.orderDebt(o_r22) > 0 ? \u0275\u0275pipeBind1(59, 51, "customers.tabDebtors") : \u0275\u0275pipeBind1(60, 53, "customers.paidBadge"), " ");
     \u0275\u0275advance(9);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(67, 52, "sales.printReceipt"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(68, 55, "sales.printReceipt"), " ");
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r1.orderDebt(o_r22) > 0 && o_r22.customerId != null && ctx_r1.perm.canEdit("CUSTOMERS") ? 68 : -1);
+    \u0275\u0275conditional(ctx_r1.orderDebt(o_r22) > 0 && o_r22.customerId != null && ctx_r1.perm.canEdit("CUSTOMERS") ? 69 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r1.payOpen() ? 69 : -1);
+    \u0275\u0275conditional(ctx_r1.payOpen() ? 70 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r1.orderPayments(o_r22).length ? 70 : -1);
+    \u0275\u0275conditional(ctx_r1.orderPayments(o_r22).length ? 71 : -1);
   }
 }
 var SalesPage = class _SalesPage {
@@ -11477,7 +11479,7 @@ var SalesPage = class _SalesPage {
   static \u0275fac = function SalesPage_Factory(__ngFactoryType__) {
     return new (__ngFactoryType__ || _SalesPage)(\u0275\u0275directiveInject(GraphqlService));
   };
-  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _SalesPage, selectors: [["cis-sales-page"]], decls: 102, vars: 110, consts: [[1, "flex", "items-center"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-4", "flex", "items-center", "justify-end"], [1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "mt-4", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2", "xl:grid-cols-4"], ["maxWidthClass", "max-w-2xl", 3, "close", "open", "title"], [1, "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [1, "grid", "grid-cols-1", "gap-3", "sm:grid-cols-3"], [3, "form", "fields"], ["cisField", "customerId"], [1, "mt-3", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2"], [1, "mt-3", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2", 3, "formGroup"], [1, "mt-4", "rounded-xl", "bg-slate-50", "dark:bg-slate-700", "p-3", "ring-1", "ring-slate-100", "dark:ring-slate-600"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-3", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [1, "grid", "grid-cols-1", "gap-2"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "value", "placeholder"], [1, "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2"], [1, "text-right", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-400"], [1, "text-slate-900", "dark:text-slate-100"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "mt-4"], [1, "mt-3", "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-4", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "mt-4", "grid", "grid-cols-1", "gap-4", "xl:grid-cols-1"], [1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "flex", "flex-wrap", "items-center", "justify-between", "gap-2"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "flex", "gap-1", "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "p-1"], ["type", "button", 1, "rounded-lg", "px-3", "py-1.5", "text-xs", "font-semibold", "transition", 3, "ngClass"], ["type", "button", 1, "rounded-lg", "px-3", "py-1.5", "text-xs", "font-semibold", "transition", 3, "click", "ngClass"], [1, "ml-1", "rounded-full", "bg-amber-500", "px-1.5", "py-0.5", "text-[9px]", "font-bold", "text-white"], [1, "mt-3", "flex", "flex-wrap", "items-center", "gap-2"], [1, "relative", "flex-1", "min-w-[180px]"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "absolute", "left-3", "top-1/2", "h-4", "w-4", "-translate-y-1/2", "text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z"], ["type", "text", 1, "w-full", "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "pl-9", "pr-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "value", "placeholder"], ["type", "date", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "change", "value", "aria-label"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600"], [1, "mt-3", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "mt-3", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], ["message", "Are you sure you want to delete this sale? This action cannot be undone.", "confirmButtonClass", "bg-[#B81104] hover:bg-[#7f0c03]", 3, "cancel", "confirm", "open", "title", "confirmText", "cancelText"], ["maxWidthClass", "max-w-md", 3, "close", "open", "title"], [1, "flex", "items-start", "gap-3"], [1, "grid", "h-10", "w-10", "shrink-0", "place-items-center", "rounded-xl", "bg-amber-50", "dark:bg-amber-900/40", "text-amber-600", "dark:text-amber-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-5", "w-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], [1, "text-sm", "text-slate-600", "dark:text-slate-300"], [1, "mt-4", "grid", "gap-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-300"], ["type", "password", "autocomplete", "off", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "keydown.enter", "value"], [1, "mt-3", "flex", "items-center", "gap-2", "rounded-xl", "bg-red-50", "dark:bg-red-900/30", "px-3", "py-2", "text-xs", "font-semibold", "text-red-700", "dark:text-red-300"], [1, "mt-5", "flex", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-[#B81104]", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-[#7f0c03]", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [3, "close", "completed", "open", "salesOrderId", "isAdmin", "location"], [3, "close", "open", "order"], [1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", 3, "click"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-teal-300", "dark:hover:ring-teal-600", 3, "click"], [1, "flex", "items-center", "justify-between"], [1, "text-xs", "font-semibold", "uppercase", "tracking-wider", "text-slate-500", "dark:text-slate-400"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-teal-50", "dark:bg-teal-900/40", "text-teal-600", "dark:text-teal-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "mt-1", "text-xl", "font-bold", "text-slate-900", "dark:text-slate-100"], [1, "mt-0.5", "text-xs", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-emerald-300", "dark:hover:ring-emerald-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-emerald-50", "dark:bg-emerald-900/40", "text-emerald-600", "dark:text-emerald-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-amber-300", "dark:hover:ring-amber-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-amber-50", "dark:bg-amber-900/40", "text-amber-600", "dark:text-amber-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-pink-300", "dark:hover:ring-pink-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-pink-50", "dark:bg-pink-900/40", "text-pink-600", "dark:text-pink-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], [1, "text-slate-400"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "formControl"], [3, "ngValue"], [1, "text-xs", "font-semibold", "text-amber-600", "dark:text-amber-400"], ["type", "button", 1, "text-left", "text-xs", "font-semibold", "text-pink-600", "dark:text-pink-400", "hover:underline", 3, "click"], [1, "grid", "grid-cols-[1fr_auto]", "items-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click", "disabled"], [1, "mt-2", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "w-full", "border-collapse", "text-sm"], [1, "bg-slate-50", "dark:bg-slate-700"], [1, "px-3", "py-2", "text-left", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2"], [1, "border-t", "border-slate-100", "dark:border-slate-700"], [1, "mt-2", "text-right", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-300"], [1, "mx-2", "text-slate-400"], [1, "text-[#B81104]", "dark:text-red-400"], [1, "mt-1", "text-right", "text-xs", "text-[#B81104]", "dark:text-red-400"], [1, "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "px-3", "py-2", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right"], ["type", "button", 1, "text-xs", "font-semibold", "text-[#B81104]", "dark:text-red-400", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], [1, "px-3", "py-2", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "block", "text-[11px]", "font-normal", "text-red-500", "dark:text-red-400"], [1, "inline-flex", "rounded-full", "bg-purple-50", "dark:bg-purple-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-purple-700", "dark:text-purple-300"], [1, "inline-flex", "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-red-700", "dark:text-red-300"], [1, "inline-flex", "rounded-full", "bg-amber-50", "dark:bg-amber-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-amber-700", "dark:text-amber-300"], [1, "inline-flex", "rounded-full", "bg-emerald-50", "dark:bg-emerald-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-emerald-700", "dark:text-emerald-300"], ["type", "button", 1, "cis-row-action", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"], ["cx", "12", "cy", "12", "r", "3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 9V4a1 1 0 011-1h10a1 1 0 011 1v5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"], ["x", "6", "y", "14", "width", "12", "height", "7", "rx", "1"], ["type", "button", 1, "cis-row-action"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2m0-8v2m0 10v2M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"], ["colspan", "6", 1, "px-3", "py-6", "text-center", "text-sm", "text-slate-600", "dark:text-slate-400"], [1, "border-t", "border-slate-100", "dark:border-slate-700", "bg-slate-50/50", "dark:bg-slate-700/50", "px-3", "py-2", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "rounded-full", "bg-amber-100", "dark:bg-amber-900/40", "px-2", "py-0.5", "text-[10px]", "font-bold", "text-amber-800", "dark:text-amber-300"], ["colspan", "7", 1, "px-3", "py-6", "text-center", "text-sm", "text-slate-600", "dark:text-slate-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], [1, "grid", "grid-cols-2", "gap-x-6", "gap-y-1", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "font-semibold"], [1, "w-full", "border-collapse", "text-xs"], [1, "px-3", "py-2", "text-left", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "mt-3", "rounded-xl", "border", "border-purple-200", "dark:border-purple-800", "p-3"], [1, "mt-3", "space-y-1", "text-right", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-300"], [1, "mt-3", "flex", "items-center", "justify-between", "gap-2"], [1, "inline-flex", "items-center", "rounded-full", "px-3", "py-1", "text-xs", "font-semibold", 3, "ngClass"], [1, "flex", "items-center", "gap-2"], ["type", "button", 1, "inline-flex", "items-center", "gap-1.5", "rounded-xl", "border", "border-slate-200", "bg-white", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-700", "hover:bg-slate-50", "dark:border-slate-600", "dark:bg-slate-700", "dark:text-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600"], [1, "mt-3", "grid", "gap-3", "rounded-xl", "border", "border-slate-200", "bg-slate-50", "p-3", "dark:border-slate-600", "dark:bg-slate-700/50", 3, "formGroup"], [1, "mt-3"], [1, "ml-1.5", "inline-flex", "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-red-600", "dark:text-red-300"], [1, "flex", "items-center", "gap-2", "text-xs", "font-semibold", "text-purple-700", "dark:text-purple-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-3.5", "w-3.5"], [1, "font-normal", "text-purple-500", "dark:text-purple-400"], [1, "mt-2", "w-full", "border-collapse", "text-xs"], [1, "border-t", "border-purple-100", "dark:border-purple-900/40"], [1, "mt-2", "space-y-0.5", "border-t", "border-purple-100", "dark:border-purple-900/40", "pt-2", "text-right", "text-xs", "font-semibold"], [1, "flex", "justify-between"], [1, "text-purple-600/80", "dark:text-purple-400"], [1, "py-1.5", "text-slate-900", "dark:text-slate-300"], [1, "py-1.5", "text-right", "font-semibold", "text-slate-900", "dark:text-slate-300"], [1, "py-1.5", "text-right", "text-slate-900", "dark:text-slate-300"], [3, "ngClass"], [1, "text-amber-600", "dark:text-amber-400"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click"], [1, "mt-3", "grid", "gap-3", "rounded-xl", "border", "border-slate-200", "bg-slate-50", "p-3", "dark:border-slate-600", "dark:bg-slate-700/50", 3, "ngSubmit", "formGroup"], [1, "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", 3, "click", "disabled"], ["type", "submit", 1, "rounded-xl", "bg-emerald-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-emerald-600", 3, "disabled"], [1, "mb-1", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-400"], [1, "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-emerald-600", "dark:text-emerald-400"]], template: function SalesPage_Template(rf, ctx) {
+  static \u0275cmp = /* @__PURE__ */ \u0275\u0275defineComponent({ type: _SalesPage, selectors: [["cis-sales-page"]], decls: 102, vars: 110, consts: [[1, "flex", "items-center"], [1, "text-xl", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-4", "flex", "items-center", "justify-end"], [1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "mt-4", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2", "xl:grid-cols-4"], ["maxWidthClass", "max-w-2xl", 3, "close", "open", "title"], [1, "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "mt-4", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [1, "grid", "grid-cols-1", "gap-3", "sm:grid-cols-3"], [3, "form", "fields"], ["cisField", "customerId"], [1, "mt-3", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2"], [1, "mt-3", "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2", 3, "formGroup"], [1, "mt-4", "rounded-xl", "bg-slate-50", "dark:bg-slate-700", "p-3", "ring-1", "ring-slate-100", "dark:ring-slate-600"], [1, "text-sm", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "mt-3", "grid", "gap-3", 3, "ngSubmit", "formGroup"], [1, "grid", "grid-cols-1", "gap-2"], [1, "grid", "gap-2", "text-xs", "text-slate-700", "dark:text-slate-300"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "value", "placeholder"], [1, "grid", "grid-cols-1", "gap-3", "sm:grid-cols-2"], [1, "text-right", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-400"], [1, "text-slate-900", "dark:text-slate-100"], ["type", "submit", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white"], [1, "mt-4"], [1, "mt-3", "text-sm", "text-[#B81104]", "dark:text-red-400"], [1, "mt-4", "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [1, "mt-4", "grid", "grid-cols-1", "gap-4", "xl:grid-cols-1"], [1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "flex", "flex-wrap", "items-center", "justify-between", "gap-2"], [1, "text-base", "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "flex", "gap-1", "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "p-1"], ["type", "button", 1, "rounded-lg", "px-3", "py-1.5", "text-xs", "font-semibold", "transition", 3, "ngClass"], ["type", "button", 1, "rounded-lg", "px-3", "py-1.5", "text-xs", "font-semibold", "transition", 3, "click", "ngClass"], [1, "ml-1", "rounded-full", "bg-amber-500", "px-1.5", "py-0.5", "text-[9px]", "font-bold", "text-white"], [1, "mt-3", "flex", "flex-wrap", "items-center", "gap-2"], [1, "relative", "flex-1", "min-w-[180px]"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "absolute", "left-3", "top-1/2", "h-4", "w-4", "-translate-y-1/2", "text-slate-400"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M21 21l-4.35-4.35M17 10a7 7 0 11-14 0 7 7 0 0114 0z"], ["type", "text", 1, "w-full", "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "pl-9", "pr-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "value", "placeholder"], ["type", "date", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "change", "value", "aria-label"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600"], [1, "mt-3", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "mt-3", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], ["message", "Are you sure you want to delete this sale? This action cannot be undone.", "confirmButtonClass", "bg-[#B81104] hover:bg-[#7f0c03]", 3, "cancel", "confirm", "open", "title", "confirmText", "cancelText"], ["maxWidthClass", "max-w-md", 3, "close", "open", "title"], [1, "flex", "items-start", "gap-3"], [1, "grid", "h-10", "w-10", "shrink-0", "place-items-center", "rounded-xl", "bg-amber-50", "dark:bg-amber-900/40", "text-amber-600", "dark:text-amber-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-5", "w-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"], [1, "text-sm", "text-slate-600", "dark:text-slate-300"], [1, "mt-4", "grid", "gap-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-300"], ["type", "password", "autocomplete", "off", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", "outline-none", "focus:border-[#5d4bbf]", 3, "input", "keydown.enter", "value"], [1, "mt-3", "flex", "items-center", "gap-2", "rounded-xl", "bg-red-50", "dark:bg-red-900/30", "px-3", "py-2", "text-xs", "font-semibold", "text-red-700", "dark:text-red-300"], [1, "mt-5", "flex", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-[#B81104]", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-[#7f0c03]", "disabled:cursor-not-allowed", "disabled:opacity-70", 3, "click", "disabled"], [3, "close", "completed", "open", "salesOrderId", "isAdmin", "location"], [3, "close", "open", "order"], [1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", 3, "click"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-teal-300", "dark:hover:ring-teal-600", 3, "click"], [1, "flex", "items-center", "justify-between"], [1, "text-xs", "font-semibold", "uppercase", "tracking-wider", "text-slate-500", "dark:text-slate-400"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-teal-50", "dark:bg-teal-900/40", "text-teal-600", "dark:text-teal-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 6v2m0 10v2"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], [1, "mt-1", "text-xl", "font-bold", "text-slate-900", "dark:text-slate-100"], [1, "mt-0.5", "text-xs", "text-slate-500", "dark:text-slate-400"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-emerald-300", "dark:hover:ring-emerald-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-emerald-50", "dark:bg-emerald-900/40", "text-emerald-600", "dark:text-emerald-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-amber-300", "dark:hover:ring-amber-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-amber-50", "dark:bg-amber-900/40", "text-amber-600", "dark:text-amber-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"], ["type", "button", 1, "rounded-2xl", "bg-white", "dark:bg-slate-800", "p-4", "text-left", "shadow-sm", "ring-1", "ring-slate-100", "dark:ring-slate-700", "transition", "hover:ring-pink-300", "dark:hover:ring-pink-600", 3, "click"], [1, "grid", "h-9", "w-9", "place-items-center", "rounded-xl", "bg-pink-50", "dark:bg-pink-900/40", "text-pink-600", "dark:text-pink-300"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M3 3h2l.4 2M7 13h10l4-8H5.4"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M7 13l-1.5 7h13L17 13"], [1, "text-slate-400"], [1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "formControl"], [3, "ngValue"], [1, "text-xs", "font-semibold", "text-amber-600", "dark:text-amber-400"], ["type", "button", 1, "text-left", "text-xs", "font-semibold", "text-pink-600", "dark:text-pink-400", "hover:underline", 3, "click"], [1, "grid", "grid-cols-[1fr_auto]", "items-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click", "disabled"], [1, "mt-2", "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "w-full", "border-collapse", "text-sm"], [1, "bg-slate-50", "dark:bg-slate-700"], [1, "px-3", "py-2", "text-left", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2"], [1, "border-t", "border-slate-100", "dark:border-slate-700"], [1, "mt-2", "text-right", "text-sm", "font-semibold", "text-slate-700", "dark:text-slate-300"], [1, "mx-2", "text-slate-400"], [1, "text-[#B81104]", "dark:text-red-400"], [1, "mt-1", "text-right", "text-xs", "text-[#B81104]", "dark:text-red-400"], [1, "font-semibold", "text-slate-900", "dark:text-slate-100"], [1, "px-3", "py-2", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "text-slate-900", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right"], ["type", "button", 1, "text-xs", "font-semibold", "text-[#B81104]", "dark:text-red-400", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-3", "py-2", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-200", "hover:bg-slate-200", "dark:hover:bg-slate-600", 3, "click"], [1, "px-3", "py-2", "text-xs", "text-slate-600", "dark:text-slate-400", "whitespace-nowrap"], [1, "block", "text-[11px]", "font-normal", "text-red-500", "dark:text-red-400"], [1, "inline-flex", "rounded-full", "bg-purple-50", "dark:bg-purple-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-purple-700", "dark:text-purple-300"], [1, "inline-flex", "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-red-700", "dark:text-red-300"], [1, "inline-flex", "rounded-full", "bg-amber-50", "dark:bg-amber-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-amber-700", "dark:text-amber-300"], [1, "inline-flex", "rounded-full", "bg-emerald-50", "dark:bg-emerald-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-emerald-700", "dark:text-emerald-300"], ["type", "button", 1, "cis-row-action", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"], ["cx", "12", "cy", "12", "r", "3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 9V4a1 1 0 011-1h10a1 1 0 011 1v5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"], ["x", "6", "y", "14", "width", "12", "height", "7", "rx", "1"], ["type", "button", 1, "cis-row-action"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2m0-8v2m0 10v2M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M9 14 4 9l5-5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M4 9h11a5 5 0 0 1 0 10h-3"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"], ["colspan", "6", 1, "px-3", "py-6", "text-center", "text-sm", "text-slate-600", "dark:text-slate-400"], [1, "border-t", "border-slate-100", "dark:border-slate-700", "bg-slate-50/50", "dark:bg-slate-700/50", "px-3", "py-2", "text-xs", "text-slate-500", "dark:text-slate-400"], [1, "px-3", "py-2", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "rounded-full", "bg-amber-100", "dark:bg-amber-900/40", "px-2", "py-0.5", "text-[10px]", "font-bold", "text-amber-800", "dark:text-amber-300"], ["colspan", "7", 1, "px-3", "py-6", "text-center", "text-sm", "text-slate-600", "dark:text-slate-400"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-4", "w-4", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"], [1, "grid", "grid-cols-2", "gap-x-6", "gap-y-1", "text-xs", "text-slate-600", "dark:text-slate-400"], [1, "font-semibold"], [1, "w-full", "border-collapse", "text-xs"], [1, "px-3", "py-2", "text-left", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-slate-600", "dark:text-slate-300"], [1, "mt-3", "rounded-xl", "border", "border-purple-200", "dark:border-purple-800", "p-3"], [1, "mt-3", "space-y-1", "text-right", "text-xs", "font-semibold", "text-slate-700", "dark:text-slate-300"], [1, "mt-3", "flex", "items-center", "justify-between", "gap-2"], [1, "inline-flex", "items-center", "rounded-full", "px-3", "py-1", "text-xs", "font-semibold", 3, "ngClass"], [1, "flex", "items-center", "gap-2"], ["type", "button", 1, "inline-flex", "items-center", "gap-1.5", "rounded-xl", "border", "border-slate-200", "bg-white", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-700", "hover:bg-slate-50", "dark:border-slate-600", "dark:bg-slate-700", "dark:text-slate-200", "dark:hover:bg-slate-600", 3, "click"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600"], [1, "mt-3", "grid", "gap-3", "rounded-xl", "border", "border-slate-200", "bg-slate-50", "p-3", "dark:border-slate-600", "dark:bg-slate-700/50", 3, "formGroup"], [1, "mt-3"], [1, "ml-1.5", "inline-flex", "rounded-full", "bg-red-50", "dark:bg-red-900/30", "px-2", "py-0.5", "text-[11px]", "font-semibold", "text-red-600", "dark:text-red-300"], [1, "flex", "items-center", "gap-2", "text-xs", "font-semibold", "text-purple-700", "dark:text-purple-300"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", 1, "h-3.5", "w-3.5"], [1, "font-normal", "text-purple-500", "dark:text-purple-400"], [1, "mt-2", "w-full", "border-collapse", "text-xs"], [1, "border-t", "border-purple-100", "dark:border-purple-900/40"], [1, "mt-2", "space-y-0.5", "border-t", "border-purple-100", "dark:border-purple-900/40", "pt-2", "text-right", "text-xs", "font-semibold"], [1, "flex", "justify-between"], [1, "text-purple-600/80", "dark:text-purple-400"], [1, "py-1.5", "text-slate-900", "dark:text-slate-300"], [1, "py-1.5", "text-right", "font-semibold", "text-slate-900", "dark:text-slate-300"], [1, "py-1.5", "text-right", "text-slate-900", "dark:text-slate-300"], [3, "ngClass"], [1, "text-amber-600", "dark:text-amber-400"], ["type", "button", 1, "rounded-xl", "bg-pink-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-pink-600", 3, "click"], [1, "mt-3", "grid", "gap-3", "rounded-xl", "border", "border-slate-200", "bg-slate-50", "p-3", "dark:border-slate-600", "dark:bg-slate-700/50", 3, "ngSubmit", "formGroup"], [1, "flex", "items-center", "justify-end", "gap-2"], ["type", "button", 1, "rounded-xl", "bg-slate-100", "dark:bg-slate-700", "px-4", "py-2", "text-sm", "font-semibold", "text-slate-800", "dark:text-slate-200", 3, "click", "disabled"], ["type", "submit", 1, "rounded-xl", "bg-emerald-500", "px-4", "py-2", "text-sm", "font-semibold", "text-white", "hover:bg-emerald-600", 3, "disabled"], [1, "mb-1", "text-xs", "font-semibold", "text-slate-600", "dark:text-slate-400"], [1, "overflow-auto", "rounded-xl", "ring-1", "ring-slate-100", "dark:ring-slate-700"], [1, "px-3", "py-2", "text-right", "font-semibold", "text-emerald-600", "dark:text-emerald-400"]], template: function SalesPage_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 0)(1, "h2", 1);
       \u0275\u0275text(2, "Sales & Stock Out");
@@ -11652,7 +11654,7 @@ var SalesPage = class _SalesPage {
       \u0275\u0275listener("close", function SalesPage_Template_cis_modal_close_96_listener() {
         return ctx.closeDetails();
       });
-      \u0275\u0275conditionalCreate(99, SalesPage_Conditional_99_Template, 71, 54);
+      \u0275\u0275conditionalCreate(99, SalesPage_Conditional_99_Template, 72, 57);
       \u0275\u0275elementEnd();
       \u0275\u0275elementStart(100, "cis-return-dialog", 58);
       \u0275\u0275listener("close", function SalesPage_Template_cis_return_dialog_close_100_listener() {
@@ -12044,7 +12046,7 @@ var SalesPage = class _SalesPage {
           <tbody>
             @for (o of displayedOrders(); track o) {
               <tr class="border-t border-slate-100 dark:border-slate-700">
-                <td class="px-3 py-2 text-xs text-slate-600 dark:text-slate-400">{{ o.soldAt }}</td>
+                <td class="px-3 py-2 text-xs text-slate-600 dark:text-slate-400 whitespace-nowrap">{{ o.soldAt | date: 'dd MMM yyyy, HH:mm' }}</td>
                 <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ o.customer || '-' }}</td>
                 <td class="px-3 py-2 text-slate-900 dark:text-slate-300">{{ o.referenceNumber || '-' }}</td>
                 <td class="px-3 py-2 text-right font-semibold text-slate-900 dark:text-slate-300">{{ o.lines.length }}</td>
@@ -12256,7 +12258,7 @@ var SalesPage = class _SalesPage {
     <div class="grid grid-cols-2 gap-x-6 gap-y-1 text-xs text-slate-600 dark:text-slate-400">
       <div><span class="font-semibold">{{ 'common.customer' | translate }}:</span> {{ o.customer || '-' }}</div>
       <div><span class="font-semibold">{{ 'common.reference' | translate }}:</span> {{ o.referenceNumber || '-' }}</div>
-      <div><span class="font-semibold">{{ 'customers.date' | translate }}:</span> {{ o.soldAt }}</div>
+      <div><span class="font-semibold">{{ 'customers.date' | translate }}:</span> {{ o.soldAt | date: 'dd MMM yyyy, HH:mm' }}</div>
       <div><span class="font-semibold">{{ 'common.seller' | translate }}:</span> {{ o.soldBy || '-' }}</div>
       @if (o.paymentMethod) {
         <div><span class="font-semibold">{{ 'customers.method' | translate }}:</span> {{ o.paymentMethod }}</div>
@@ -21419,44 +21421,44 @@ var routes = [
     canActivate: [authGuard],
     children: [
       { path: "home", component: HomePage },
-      { path: "calendar", loadComponent: () => import("./chunk-5OR4W2KG.js").then((m) => m.CalendarPage) },
+      { path: "calendar", loadComponent: () => import("./chunk-2HPMKKY2.js").then((m) => m.CalendarPage) },
       {
         path: "counter",
-        loadComponent: () => import("./chunk-RRFCIVY7.js").then((m) => m.CounterPage),
+        loadComponent: () => import("./chunk-X3BBUQH4.js").then((m) => m.CounterPage),
         canDeactivate: [(component) => component.canDeactivate()]
       },
       { path: "dashboard", component: DashboardPage },
       {
         path: "product-dashboard",
-        loadComponent: () => import("./chunk-LWU2T3LP.js").then((m) => m.ProductDashboardPage)
+        loadComponent: () => import("./chunk-PKAW7RZP.js").then((m) => m.ProductDashboardPage)
       },
       { path: "products", component: ProductsPage },
       { path: "categories", component: CategoriesPage },
       {
         path: "discounts",
-        loadComponent: () => import("./chunk-LCZ6U64F.js").then((m) => m.DiscountsPage)
+        loadComponent: () => import("./chunk-KCPAQIWP.js").then((m) => m.DiscountsPage)
       },
       {
         path: "inventory",
-        loadComponent: () => import("./chunk-XYLG2SA2.js").then((m) => m.InventoryPage)
+        loadComponent: () => import("./chunk-XLW6Q5HC.js").then((m) => m.InventoryPage)
       },
       {
         path: "inventory/analytics",
-        loadComponent: () => import("./chunk-DRDLFJXC.js").then((m) => m.InventoryAnalyticsPage)
+        loadComponent: () => import("./chunk-XJSYTW6W.js").then((m) => m.InventoryAnalyticsPage)
       },
       { path: "stock-movements", component: StockMovementsPage },
       {
         path: "purchasing",
-        loadComponent: () => import("./chunk-2ZKLP6R5.js").then((m) => m.PurchasingPage)
+        loadComponent: () => import("./chunk-UNFK5VFJ.js").then((m) => m.PurchasingPage)
       },
       { path: "sales", component: SalesPage },
       {
         path: "customers",
-        loadComponent: () => import("./chunk-F7J5S6YL.js").then((m) => m.CustomersPage)
+        loadComponent: () => import("./chunk-KYH6GTDY.js").then((m) => m.CustomersPage)
       },
       {
         path: "returns",
-        loadComponent: () => import("./chunk-AW6I7FDK.js").then((m) => m.ReturnsPage)
+        loadComponent: () => import("./chunk-O6GYOPME.js").then((m) => m.ReturnsPage)
       },
       { path: "my-sales", component: MySalesPage },
       { path: "my-sales-report", component: MySalesReportPage },
@@ -21467,23 +21469,23 @@ var routes = [
       { path: "profit-management", component: ProfitManagementPage },
       {
         path: "users",
-        loadComponent: () => import("./chunk-Z6HG5WRO.js").then((m) => m.UsersPage)
+        loadComponent: () => import("./chunk-K4CVOW5C.js").then((m) => m.UsersPage)
       },
       {
         path: "roles",
-        loadComponent: () => import("./chunk-MNJWN6YQ.js").then((m) => m.RolesPage)
+        loadComponent: () => import("./chunk-GATHSYIR.js").then((m) => m.RolesPage)
       },
       {
         path: "branches",
-        loadComponent: () => import("./chunk-ZPMW3F4K.js").then((m) => m.BranchesPage)
+        loadComponent: () => import("./chunk-6NTMTU6N.js").then((m) => m.BranchesPage)
       },
       {
         path: "settings",
-        loadComponent: () => import("./chunk-OXBHSQSJ.js").then((m) => m.SettingsPage)
+        loadComponent: () => import("./chunk-B3WQIYIO.js").then((m) => m.SettingsPage)
       },
       {
         path: "transfers",
-        loadComponent: () => import("./chunk-EFFOWAZM.js").then((m) => m.TransfersPage)
+        loadComponent: () => import("./chunk-4ILPETO4.js").then((m) => m.TransfersPage)
       }
     ]
   },

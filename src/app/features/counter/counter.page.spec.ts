@@ -7,7 +7,7 @@ import { PwaService } from '../../core/pwa.service';
 import { PermissionService } from '../../shared/services/permission.service';
 import { CounterPage, CounterProduct, HeldCart } from './counter.page';
 
-const product: CounterProduct = { id: '1', sku: 'SKU-1', barcode: 'ABC123', name: 'Moisturizer', brand: 'Gyla', category: 'Skincare', unitOfMeasure: 'Each', sellingPrice: 12.75, availableQuantity: 5, batchNumber: 'BN-1', expiryDate: '2027-01-01', daysToExpiry: 90, suggestedSellingPrice: null };
+const product: CounterProduct = { id: '1', sku: 'SKU-1', barcode: 'ABC123', name: 'Moisturizer', brand: 'Gyla', category: 'Skincare', unitOfMeasure: 'Each', sellingPrice: 12.75, availableQuantity: 5, batchNumber: 'BN-1', expiryDate: '2027-01-01', daysToExpiry: 90, suggestedSellingPrice: null, discountedPrice: null, discountName: null };
 const held: HeldCart = { id: '3d28fa6b-4264-4adf-9f17-b8d2ef95af70', version: 2, customer: 'Customer', referenceNumber: 'REF-1', createdAt: '2026-01-01T12:00:00Z', updatedAt: '2026-01-01T12:00:00Z', createdBy: '1', total: 25.5,
   lines: [{ productId: '1', sku: 'SKU-1', productName: 'Moisturizer', quantity: 2, unitPrice: 12.75, location: 'MAIN' }] };
 
@@ -78,7 +78,7 @@ describe('CounterPage', () => {
   it('adds a product to the cart when its barcode is scanned', () => {
     const page = setup().componentInstance;
     page.onScanned('ABC123');
-    expect(page.lines()).toEqual([{ productId: '1', sku: 'SKU-1', productName: 'Moisturizer', quantity: 1, unitPrice: 12.75, expiryDate: '2027-01-01', location: 'MAIN' }]);
+    expect(page.lines()).toEqual([{ productId: '1', sku: 'SKU-1', productName: 'Moisturizer', quantity: 1, unitPrice: 12.75, originalPrice: null, expiryDate: '2027-01-01', location: 'MAIN' }]);
     expect(page.actionError()).toBeNull();
   });
 
@@ -130,11 +130,25 @@ describe('CounterPage', () => {
     page.completeSale();
     page.completeSale();
     expect(request).toHaveBeenCalledTimes(1);
-    expect(request.calls.mostRecent().args[1].input).toEqual({ id: held.id, version: held.version, expectedTotal: held.total, discount: null, customerId: null, paymentMethod: 'CASH', amountReceived: null });
+    expect(request.calls.mostRecent().args[1].input).toEqual({ id: held.id, version: held.version, expectedTotal: held.total, discount: null, customerId: null, paymentMethod: 'CASH', amountReceived: null, soldAt: null });
     pending.next({ checkoutCounterCart: { id: '99' } });
     pending.complete();
     expect(page.lines()).toEqual([]);
     expect(page.success()).toContain('Sale #99');
+  });
+
+  it('keeps a back-dated sale date through charge and sends it at checkout', () => {
+    const page = setup().componentInstance;
+    page.addProduct(product);
+    page.setSaleDate('2020-03-15');
+    page.saveCart(true);
+    expect(page.saleDate()).toBe('2020-03-15');
+    request.calls.reset();
+    page.completeSale();
+    const checkout = request.calls.allArgs().find(args => args[0].includes('mutation CheckoutCounterCart'))!;
+    const soldAt = new Date(checkout[1].input.soldAt);
+    expect([soldAt.getFullYear(), soldAt.getMonth(), soldAt.getDate()]).toEqual([2020, 2, 15]);
+    expect(page.saleDate()).toBe('');
   });
 
   it('retains the held cart and checkout identity after a failed charge', () => {

@@ -3,7 +3,7 @@ import {
   PwaService,
   ReceiptDialogComponent,
   ReturnDialogComponent
-} from "./chunk-6ZJKKMKR.js";
+} from "./chunk-FP4XX47D.js";
 import "./chunk-S5QBJLZ2.js";
 import {
   CurrencyInputDirective
@@ -51,11 +51,11 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   PagerComponent
-} from "./chunk-D5GELTHH.js";
+} from "./chunk-MF6D255J.js";
 import {
   TranslatePipe,
   TranslationService
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   BranchContext,
   CommonModule,
@@ -335,7 +335,7 @@ function CounterPage_Conditional_56_Conditional_35_Template(rf, ctx) {
 function CounterPage_Conditional_56_Conditional_36_Template(rf, ctx) {
   if (rf & 1) {
     const _r8 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 112);
+    \u0275\u0275elementStart(0, "button", 115);
     \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_36_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r8);
       \u0275\u0275nextContext();
@@ -355,7 +355,7 @@ function CounterPage_Conditional_56_Conditional_36_Template(rf, ctx) {
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_5_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 117);
+    \u0275\u0275elementStart(0, "span", 120);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -378,7 +378,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_12_Template
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_13_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 119);
+    \u0275\u0275elementStart(0, "span", 122);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
@@ -391,7 +391,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_13_Template
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Conditional_6_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 127);
+    \u0275\u0275elementStart(0, "span", 130);
     \u0275\u0275text(1);
     \u0275\u0275elementEnd();
   }
@@ -403,14 +403,14 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Conditio
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 120)(1, "span", 126);
+    \u0275\u0275elementStart(0, "span", 123)(1, "span", 129);
     \u0275\u0275text(2);
     \u0275\u0275pipe(3, "money");
     \u0275\u0275elementEnd();
     \u0275\u0275text(4);
     \u0275\u0275pipe(5, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(6, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Conditional_6_Template, 2, 1, "span", 127);
+    \u0275\u0275conditionalCreate(6, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Conditional_6_Template, 2, 1, "span", 130);
   }
   if (rf & 2) {
     const product_r11 = \u0275\u0275nextContext().$implicit;
@@ -424,7 +424,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Template
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_15_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 120);
+    \u0275\u0275elementStart(0, "span", 123);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "money");
     \u0275\u0275elementEnd();
@@ -452,7 +452,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_16_Template
 }
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_17_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 122);
+    \u0275\u0275elementStart(0, "span", 125);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275pipe(3, "money");
@@ -467,7 +467,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_17_Template
 function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_21_Template(rf, ctx) {
   if (rf & 1) {
     const _r12 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 128);
+    \u0275\u0275elementStart(0, "button", 131);
     \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_21_Template_button_click_0_listener($event) {
       \u0275\u0275restoreView(_r12);
       const product_r11 = \u0275\u0275nextContext().$implicit;
@@ -490,19 +490,19 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Conditional_21_Template
 function CounterPage_Conditional_56_Conditional_37_For_2_Template(rf, ctx) {
   if (rf & 1) {
     const _r10 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 114);
+    \u0275\u0275elementStart(0, "button", 117);
     \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_37_For_2_Template_button_click_0_listener() {
       const product_r11 = \u0275\u0275restoreView(_r10).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(3);
       return \u0275\u0275resetView(ctx_r0.addProduct(product_r11));
     });
-    \u0275\u0275elementStart(1, "span", 115)(2, "span", 116);
+    \u0275\u0275elementStart(1, "span", 118)(2, "span", 119);
     \u0275\u0275text(3);
     \u0275\u0275pipe(4, "uppercase");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(5, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_5_Template, 2, 1, "span", 117);
+    \u0275\u0275conditionalCreate(5, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_5_Template, 2, 1, "span", 120);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(6, "small", 118);
+    \u0275\u0275elementStart(6, "small", 121);
     \u0275\u0275text(7);
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(8, "strong");
@@ -512,15 +512,15 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Template(rf, ctx) {
     \u0275\u0275text(11);
     \u0275\u0275conditionalCreate(12, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_12_Template, 2, 1, "span");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(13, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_13_Template, 3, 4, "span", 119);
-    \u0275\u0275conditionalCreate(14, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Template, 7, 7)(15, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_15_Template, 3, 3, "span", 120);
-    \u0275\u0275conditionalCreate(16, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_16_Template, 4, 11, "small", 121);
-    \u0275\u0275conditionalCreate(17, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_17_Template, 4, 6, "span", 122);
-    \u0275\u0275elementStart(18, "span", 123)(19, "small");
+    \u0275\u0275conditionalCreate(13, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_13_Template, 3, 4, "span", 122);
+    \u0275\u0275conditionalCreate(14, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_14_Template, 7, 7)(15, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_15_Template, 3, 3, "span", 123);
+    \u0275\u0275conditionalCreate(16, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_16_Template, 4, 11, "small", 124);
+    \u0275\u0275conditionalCreate(17, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_17_Template, 4, 6, "span", 125);
+    \u0275\u0275elementStart(18, "span", 126)(19, "small");
     \u0275\u0275text(20);
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(21, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_21_Template, 3, 4, "button", 124);
-    \u0275\u0275elementStart(22, "span", 125);
+    \u0275\u0275conditionalCreate(21, CounterPage_Conditional_56_Conditional_37_For_2_Conditional_21_Template, 3, 4, "button", 127);
+    \u0275\u0275elementStart(22, "span", 128);
     \u0275\u0275text(23, "+");
     \u0275\u0275elementEnd()()();
   }
@@ -562,7 +562,7 @@ function CounterPage_Conditional_56_Conditional_37_For_2_Template(rf, ctx) {
 function CounterPage_Conditional_56_Conditional_37_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 92);
-    \u0275\u0275repeaterCreate(1, CounterPage_Conditional_56_Conditional_37_For_2_Template, 24, 20, "button", 113, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275repeaterCreate(1, CounterPage_Conditional_56_Conditional_37_For_2_Template, 24, 20, "button", 116, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -584,7 +584,7 @@ function CounterPage_Conditional_56_Conditional_38_Template(rf, ctx) {
 function CounterPage_Conditional_56_Conditional_39_Template(rf, ctx) {
   if (rf & 1) {
     const _r13 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 129);
+    \u0275\u0275elementStart(0, "button", 132);
     \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_39_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r13);
       const ctx_r0 = \u0275\u0275nextContext(2);
@@ -602,7 +602,7 @@ function CounterPage_Conditional_56_Conditional_39_Template(rf, ctx) {
 function CounterPage_Conditional_56_Conditional_49_Template(rf, ctx) {
   if (rf & 1) {
     const _r14 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 130);
+    \u0275\u0275elementStart(0, "button", 133);
     \u0275\u0275pipe(1, "translate");
     \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_49_Template_button_click_0_listener() {
       \u0275\u0275restoreView(_r14);
@@ -662,38 +662,136 @@ function CounterPage_Conditional_56_Conditional_65_Template(rf, ctx) {
     \u0275\u0275textInterpolate3(" ", ctx_r0.customerName(ctx_r0.headerForm.controls.customerId.value), " \xB7 ", \u0275\u0275pipeBind1(2, 3, "customers.debt"), ": ", \u0275\u0275pipeBind1(3, 5, ctx_r0.customerDebt()), " ");
   }
 }
-function CounterPage_Conditional_56_Conditional_66_Template(rf, ctx) {
+function CounterPage_Conditional_56_Conditional_67_Template(rf, ctx) {
   if (rf & 1) {
     const _r16 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 102)(1, "button", 131);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_66_Template_button_click_1_listener() {
+    \u0275\u0275elementStart(0, "div", 103);
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(1, "svg", 81);
+    \u0275\u0275element(2, "rect", 134)(3, "path", 135);
+    \u0275\u0275elementEnd();
+    \u0275\u0275namespaceHTML();
+    \u0275\u0275elementStart(4, "input", 136);
+    \u0275\u0275listener("change", function CounterPage_Conditional_56_Conditional_67_Template_input_change_4_listener($event) {
       \u0275\u0275restoreView(_r16);
+      const ctx_r0 = \u0275\u0275nextContext(2);
+      return \u0275\u0275resetView(ctx_r0.setSaleDate($event.target.value));
+    });
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(5, "button", 137);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_67_Template_button_click_5_listener() {
+      \u0275\u0275restoreView(_r16);
+      const ctx_r0 = \u0275\u0275nextContext(2);
+      return \u0275\u0275resetView(ctx_r0.saleDateOpen.set(false));
+    });
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(6, "svg", 138);
+    \u0275\u0275element(7, "path", 139);
+    \u0275\u0275elementEnd()()();
+  }
+  if (rf & 2) {
+    const ctx_r0 = \u0275\u0275nextContext(2);
+    \u0275\u0275advance(4);
+    \u0275\u0275property("max", ctx_r0.todayIso)("value", ctx_r0.saleDate() || ctx_r0.todayIso)("disabled", ctx_r0.busy());
+  }
+}
+function CounterPage_Conditional_56_Conditional_68_Conditional_12_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r18 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "span", 144);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_68_Conditional_12_Template_span_click_0_listener($event) {
+      \u0275\u0275restoreView(_r18);
+      const ctx_r0 = \u0275\u0275nextContext(3);
+      $event.stopPropagation();
+      return \u0275\u0275resetView(ctx_r0.setSaleDate(""));
+    })("keydown.enter", function CounterPage_Conditional_56_Conditional_68_Conditional_12_Template_span_keydown_enter_0_listener($event) {
+      \u0275\u0275restoreView(_r18);
+      const ctx_r0 = \u0275\u0275nextContext(3);
+      $event.stopPropagation();
+      return \u0275\u0275resetView(ctx_r0.setSaleDate(""));
+    });
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(1, "svg", 138);
+    \u0275\u0275element(2, "path", 139);
+    \u0275\u0275elementEnd()();
+  }
+}
+function CounterPage_Conditional_56_Conditional_68_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r17 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "button", 140);
+    \u0275\u0275pipe(1, "translate");
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_68_Template_button_click_0_listener() {
+      \u0275\u0275restoreView(_r17);
+      const ctx_r0 = \u0275\u0275nextContext(2);
+      return \u0275\u0275resetView(ctx_r0.saleDateOpen.set(true));
+    });
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(2, "svg", 81);
+    \u0275\u0275element(3, "rect", 134)(4, "path", 135);
+    \u0275\u0275elementEnd();
+    \u0275\u0275namespaceHTML();
+    \u0275\u0275elementStart(5, "span", 141);
+    \u0275\u0275text(6);
+    \u0275\u0275pipe(7, "translate");
+    \u0275\u0275elementEnd();
+    \u0275\u0275elementStart(8, "span", 142);
+    \u0275\u0275text(9);
+    \u0275\u0275pipe(10, "date");
+    \u0275\u0275pipe(11, "translate");
+    \u0275\u0275elementEnd();
+    \u0275\u0275conditionalCreate(12, CounterPage_Conditional_56_Conditional_68_Conditional_12_Template, 3, 0, "span", 143);
+    \u0275\u0275elementEnd();
+  }
+  if (rf & 2) {
+    const ctx_r0 = \u0275\u0275nextContext(2);
+    \u0275\u0275classProp("backdated", ctx_r0.saleDate());
+    \u0275\u0275property("disabled", ctx_r0.busy())("title", \u0275\u0275pipeBind1(1, 7, "counter.changeDate"));
+    \u0275\u0275advance(6);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(7, 9, "counter.changeDate"));
+    \u0275\u0275advance(3);
+    \u0275\u0275textInterpolate(ctx_r0.saleDate() ? \u0275\u0275pipeBind2(10, 11, ctx_r0.saleDate(), "dd MMM yyyy") : \u0275\u0275pipeBind1(11, 14, "counter.today"));
+    \u0275\u0275advance(3);
+    \u0275\u0275conditional(ctx_r0.saleDate() ? 12 : -1);
+  }
+}
+function CounterPage_Conditional_56_Conditional_69_Template(rf, ctx) {
+  if (rf & 1) {
+    const _r19 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "button", 145);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_69_Template_button_click_0_listener() {
+      \u0275\u0275restoreView(_r19);
       const ctx_r0 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r0.newCustomerOpen.set(true));
     });
-    \u0275\u0275text(2);
-    \u0275\u0275pipe(3, "translate");
+    \u0275\u0275namespaceSVG();
+    \u0275\u0275elementStart(1, "svg", 81);
+    \u0275\u0275element(2, "circle", 146)(3, "path", 147);
+    \u0275\u0275elementEnd();
+    \u0275\u0275namespaceHTML();
+    \u0275\u0275elementStart(4, "span", 141);
+    \u0275\u0275text(5);
+    \u0275\u0275pipe(6, "translate");
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
     const ctx_r0 = \u0275\u0275nextContext(2);
-    \u0275\u0275advance();
     \u0275\u0275property("disabled", ctx_r0.busy());
-    \u0275\u0275advance();
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(3, 2, "customers.newInline"));
+    \u0275\u0275advance(5);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(6, 2, "counter.newCustomer"));
   }
 }
-function CounterPage_Conditional_56_Conditional_72_Template(rf, ctx) {
+function CounterPage_Conditional_56_Conditional_75_Template(rf, ctx) {
   if (rf & 1) {
-    const _r17 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "div", 104);
-    \u0275\u0275element(1, "input", 132);
+    const _r20 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "div", 107);
+    \u0275\u0275element(1, "input", 148);
     \u0275\u0275pipe(2, "translate");
-    \u0275\u0275element(3, "input", 133);
+    \u0275\u0275element(3, "input", 149);
     \u0275\u0275pipe(4, "translate");
-    \u0275\u0275elementStart(5, "div", 134)(6, "button", 42);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_72_Template_button_click_6_listener() {
-      \u0275\u0275restoreView(_r17);
+    \u0275\u0275elementStart(5, "div", 150)(6, "button", 42);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_75_Template_button_click_6_listener() {
+      \u0275\u0275restoreView(_r20);
       const ctx_r0 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r0.newCustomerOpen.set(false));
     });
@@ -701,8 +799,8 @@ function CounterPage_Conditional_56_Conditional_72_Template(rf, ctx) {
     \u0275\u0275pipe(8, "translate");
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(9, "button", 43);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_72_Template_button_click_9_listener() {
-      \u0275\u0275restoreView(_r17);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Conditional_75_Template_button_click_9_listener() {
+      \u0275\u0275restoreView(_r20);
       const ctx_r0 = \u0275\u0275nextContext(2);
       return \u0275\u0275resetView(ctx_r0.createCustomerInline());
     });
@@ -727,12 +825,12 @@ function CounterPage_Conditional_56_Conditional_72_Template(rf, ctx) {
     \u0275\u0275textInterpolate(ctx_r0.newCustomerBusy() ? "\u2026" : \u0275\u0275pipeBind1(11, 15, "customers.createInline"));
   }
 }
-function CounterPage_Conditional_56_Conditional_73_Template(rf, ctx) {
+function CounterPage_Conditional_56_Conditional_76_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 93);
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 135);
-    \u0275\u0275element(2, "path", 136);
+    \u0275\u0275elementStart(1, "svg", 151);
+    \u0275\u0275element(2, "path", 152);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
     \u0275\u0275elementStart(3, "h3");
@@ -743,75 +841,75 @@ function CounterPage_Conditional_56_Conditional_73_Template(rf, ctx) {
     \u0275\u0275elementEnd()();
   }
 }
-function CounterPage_Conditional_56_For_76_Conditional_7_Template(rf, ctx) {
+function CounterPage_Conditional_56_For_79_Conditional_7_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 138);
+    \u0275\u0275elementStart(0, "span", 154);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "translate");
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
-    const line_r19 = \u0275\u0275nextContext().$implicit;
+    const line_r22 = \u0275\u0275nextContext().$implicit;
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate2("", \u0275\u0275pipeBind1(2, 2, "common.expiry"), ": ", line_r19.expiryDate);
+    \u0275\u0275textInterpolate2("", \u0275\u0275pipeBind1(2, 2, "common.expiry"), ": ", line_r22.expiryDate);
   }
 }
-function CounterPage_Conditional_56_For_76_Conditional_11_Template(rf, ctx) {
+function CounterPage_Conditional_56_For_79_Conditional_11_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "span", 140);
+    \u0275\u0275elementStart(0, "span", 156);
     \u0275\u0275text(1);
     \u0275\u0275pipe(2, "money");
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
-    const line_r19 = \u0275\u0275nextContext().$implicit;
+    const line_r22 = \u0275\u0275nextContext().$implicit;
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, line_r19.originalPrice));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, line_r22.originalPrice));
   }
 }
-function CounterPage_Conditional_56_For_76_Template(rf, ctx) {
+function CounterPage_Conditional_56_For_79_Template(rf, ctx) {
   if (rf & 1) {
-    const _r18 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "article", 106)(1, "div", 137)(2, "div")(3, "strong");
+    const _r21 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "article", 109)(1, "div", 153)(2, "div")(3, "strong");
     \u0275\u0275text(4);
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(5, "small");
     \u0275\u0275text(6);
-    \u0275\u0275conditionalCreate(7, CounterPage_Conditional_56_For_76_Conditional_7_Template, 3, 4, "span", 138);
+    \u0275\u0275conditionalCreate(7, CounterPage_Conditional_56_For_79_Conditional_7_Template, 3, 4, "span", 154);
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(8, "button", 139);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_76_Template_button_click_8_listener() {
-      const line_r19 = \u0275\u0275restoreView(_r18).$implicit;
+    \u0275\u0275elementStart(8, "button", 155);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_79_Template_button_click_8_listener() {
+      const line_r22 = \u0275\u0275restoreView(_r21).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(2);
-      return \u0275\u0275resetView(ctx_r0.removeProduct(line_r19.productId));
+      return \u0275\u0275resetView(ctx_r0.removeProduct(line_r22.productId));
     });
     \u0275\u0275text(9, "\xD7");
     \u0275\u0275elementEnd()();
     \u0275\u0275elementStart(10, "small");
-    \u0275\u0275conditionalCreate(11, CounterPage_Conditional_56_For_76_Conditional_11_Template, 3, 3, "span", 140);
+    \u0275\u0275conditionalCreate(11, CounterPage_Conditional_56_For_79_Conditional_11_Template, 3, 3, "span", 156);
     \u0275\u0275text(12);
     \u0275\u0275pipe(13, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(14, "div", 141)(15, "div", 142)(16, "button", 143);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_76_Template_button_click_16_listener() {
-      const line_r19 = \u0275\u0275restoreView(_r18).$implicit;
+    \u0275\u0275elementStart(14, "div", 157)(15, "div", 158)(16, "button", 159);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_79_Template_button_click_16_listener() {
+      const line_r22 = \u0275\u0275restoreView(_r21).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(2);
-      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r19.productId, line_r19.quantity - 1));
+      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r22.productId, line_r22.quantity - 1));
     });
     \u0275\u0275text(17, "\u2212");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(18, "input", 144);
-    \u0275\u0275listener("change", function CounterPage_Conditional_56_For_76_Template_input_change_18_listener($event) {
-      const line_r19 = \u0275\u0275restoreView(_r18).$implicit;
+    \u0275\u0275elementStart(18, "input", 160);
+    \u0275\u0275listener("change", function CounterPage_Conditional_56_For_79_Template_input_change_18_listener($event) {
+      const line_r22 = \u0275\u0275restoreView(_r21).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(2);
-      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r19.productId, $event.target.value));
+      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r22.productId, $event.target.value));
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(19, "button", 143);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_76_Template_button_click_19_listener() {
-      const line_r19 = \u0275\u0275restoreView(_r18).$implicit;
+    \u0275\u0275elementStart(19, "button", 159);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_For_79_Template_button_click_19_listener() {
+      const line_r22 = \u0275\u0275restoreView(_r21).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(2);
-      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r19.productId, line_r19.quantity + 1));
+      return \u0275\u0275resetView(ctx_r0.setQuantity(line_r22.productId, line_r22.quantity + 1));
     });
     \u0275\u0275text(20, "+");
     \u0275\u0275elementEnd()();
@@ -821,35 +919,35 @@ function CounterPage_Conditional_56_For_76_Template(rf, ctx) {
     \u0275\u0275elementEnd()()();
   }
   if (rf & 2) {
-    const line_r19 = ctx.$implicit;
+    const line_r22 = ctx.$implicit;
     const ctx_r0 = \u0275\u0275nextContext(2);
     \u0275\u0275advance(4);
-    \u0275\u0275textInterpolate(line_r19.productName);
+    \u0275\u0275textInterpolate(line_r22.productName);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate2("", line_r19.sku, " \xB7 ", line_r19.location);
+    \u0275\u0275textInterpolate2("", line_r22.sku, " \xB7 ", line_r22.location);
     \u0275\u0275advance();
-    \u0275\u0275conditional(line_r19.expiryDate ? 7 : -1);
+    \u0275\u0275conditional(line_r22.expiryDate ? 7 : -1);
     \u0275\u0275advance();
     \u0275\u0275property("disabled", ctx_r0.busy());
-    \u0275\u0275attribute("aria-label", "Remove " + line_r19.productName);
+    \u0275\u0275attribute("aria-label", "Remove " + line_r22.productName);
     \u0275\u0275advance(3);
-    \u0275\u0275conditional(line_r19.originalPrice ? 11 : -1);
+    \u0275\u0275conditional(line_r22.originalPrice ? 11 : -1);
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(13, 16, line_r19.unitPrice), " each");
+    \u0275\u0275textInterpolate1("", \u0275\u0275pipeBind1(13, 16, line_r22.unitPrice), " each");
     \u0275\u0275advance(4);
-    \u0275\u0275property("disabled", ctx_r0.busy() || line_r19.quantity <= 1);
-    \u0275\u0275attribute("aria-label", "Decrease " + line_r19.productName + " quantity");
+    \u0275\u0275property("disabled", ctx_r0.busy() || line_r22.quantity <= 1);
+    \u0275\u0275attribute("aria-label", "Decrease " + line_r22.productName + " quantity");
     \u0275\u0275advance(2);
-    \u0275\u0275property("value", line_r19.quantity)("readonly", ctx_r0.busy());
-    \u0275\u0275attribute("aria-label", line_r19.productName + " quantity");
+    \u0275\u0275property("value", line_r22.quantity)("readonly", ctx_r0.busy());
+    \u0275\u0275attribute("aria-label", line_r22.productName + " quantity");
     \u0275\u0275advance();
     \u0275\u0275property("disabled", ctx_r0.busy());
-    \u0275\u0275attribute("aria-label", "Increase " + line_r19.productName + " quantity");
+    \u0275\u0275attribute("aria-label", "Increase " + line_r22.productName + " quantity");
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(23, 18, line_r19.quantity * line_r19.unitPrice));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(23, 18, line_r22.quantity * line_r22.unitPrice));
   }
 }
-function CounterPage_Conditional_56_Conditional_78_Template(rf, ctx) {
+function CounterPage_Conditional_56_Conditional_81_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 54);
     \u0275\u0275text(1, "Some items no longer have enough stock. Adjust quantities or hold this cart.");
@@ -963,56 +1061,59 @@ function CounterPage_Conditional_56_Template(rf, ctx) {
     \u0275\u0275repeaterCreate(63, CounterPage_Conditional_56_For_64_Template, 3, 3, "option", 101, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd()();
     \u0275\u0275conditionalCreate(65, CounterPage_Conditional_56_Conditional_65_Template, 4, 7, "div", 38);
-    \u0275\u0275conditionalCreate(66, CounterPage_Conditional_56_Conditional_66_Template, 4, 4, "div", 102);
-    \u0275\u0275elementStart(67, "label");
-    \u0275\u0275text(68, "Reference ");
-    \u0275\u0275elementStart(69, "small");
-    \u0275\u0275text(70, "(optional \u2014 auto)");
+    \u0275\u0275elementStart(66, "div", 102);
+    \u0275\u0275conditionalCreate(67, CounterPage_Conditional_56_Conditional_67_Template, 8, 3, "div", 103)(68, CounterPage_Conditional_56_Conditional_68_Template, 13, 16, "button", 104);
+    \u0275\u0275conditionalCreate(69, CounterPage_Conditional_56_Conditional_69_Template, 7, 4, "button", 105);
     \u0275\u0275elementEnd();
-    \u0275\u0275element(71, "input", 103);
+    \u0275\u0275elementStart(70, "label");
+    \u0275\u0275text(71, "Reference ");
+    \u0275\u0275elementStart(72, "small");
+    \u0275\u0275text(73, "(optional \u2014 auto)");
+    \u0275\u0275elementEnd();
+    \u0275\u0275element(74, "input", 106);
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(72, CounterPage_Conditional_56_Conditional_72_Template, 12, 17, "div", 104);
-    \u0275\u0275conditionalCreate(73, CounterPage_Conditional_56_Conditional_73_Template, 7, 0, "div", 93);
-    \u0275\u0275elementStart(74, "div", 105);
-    \u0275\u0275repeaterCreate(75, CounterPage_Conditional_56_For_76_Template, 24, 20, "article", 106, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275conditionalCreate(75, CounterPage_Conditional_56_Conditional_75_Template, 12, 17, "div", 107);
+    \u0275\u0275conditionalCreate(76, CounterPage_Conditional_56_Conditional_76_Template, 7, 0, "div", 93);
+    \u0275\u0275elementStart(77, "div", 108);
+    \u0275\u0275repeaterCreate(78, CounterPage_Conditional_56_For_79_Template, 24, 20, "article", 109, \u0275\u0275repeaterTrackByIdentity);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(77, "div", 107);
-    \u0275\u0275conditionalCreate(78, CounterPage_Conditional_56_Conditional_78_Template, 2, 0, "div", 54);
-    \u0275\u0275elementStart(79, "div", 108)(80, "span");
-    \u0275\u0275text(81, "Total to charge");
+    \u0275\u0275elementStart(80, "div", 110);
+    \u0275\u0275conditionalCreate(81, CounterPage_Conditional_56_Conditional_81_Template, 2, 0, "div", 54);
+    \u0275\u0275elementStart(82, "div", 111)(83, "span");
+    \u0275\u0275text(84, "Total to charge");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(82, "strong", 27);
-    \u0275\u0275text(83);
-    \u0275\u0275pipe(84, "money");
+    \u0275\u0275elementStart(85, "strong", 27);
+    \u0275\u0275text(86);
+    \u0275\u0275pipe(87, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(85, "p", 40);
-    \u0275\u0275text(86, "Stock is checked again at checkout. Held carts do not reserve stock.");
+    \u0275\u0275elementStart(88, "p", 40);
+    \u0275\u0275text(89, "Stock is checked again at checkout. Held carts do not reserve stock.");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(87, "button", 109);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_87_listener() {
+    \u0275\u0275elementStart(90, "button", 112);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_90_listener() {
       \u0275\u0275restoreView(_r4);
       const ctx_r0 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r0.saveCart(true));
     });
-    \u0275\u0275text(88);
-    \u0275\u0275pipe(89, "money");
+    \u0275\u0275text(91);
+    \u0275\u0275pipe(92, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(90, "button", 110);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_90_listener() {
+    \u0275\u0275elementStart(93, "button", 113);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_93_listener() {
       \u0275\u0275restoreView(_r4);
       const ctx_r0 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r0.saveCart());
     });
-    \u0275\u0275text(91, "Hold sale for later");
+    \u0275\u0275text(94, "Hold sale for later");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(92, "button", 111);
-    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_92_listener() {
+    \u0275\u0275elementStart(95, "button", 114);
+    \u0275\u0275listener("click", function CounterPage_Conditional_56_Template_button_click_95_listener() {
       \u0275\u0275restoreView(_r4);
-      const saleWorkspace_r20 = \u0275\u0275reference(1);
+      const saleWorkspace_r23 = \u0275\u0275reference(1);
       const ctx_r0 = \u0275\u0275nextContext();
-      return \u0275\u0275resetView(ctx_r0.viewProducts(saleWorkspace_r20));
+      return \u0275\u0275resetView(ctx_r0.viewProducts(saleWorkspace_r23));
     });
-    \u0275\u0275text(93, "Back to products");
+    \u0275\u0275text(96, "Back to products");
     \u0275\u0275elementEnd()()()();
   }
   if (rf & 2) {
@@ -1022,7 +1123,7 @@ function CounterPage_Conditional_56_Template(rf, ctx) {
     \u0275\u0275advance(9);
     \u0275\u0275property("value", ctx_r0.search());
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(21, 34, "common.branch"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(21, 35, "common.branch"));
     \u0275\u0275advance(2);
     \u0275\u0275property("formControl", ctx_r0.location)("disabled", ctx_r0.lines().length > 0 || ctx_r0.busy() || ctx_r0.branchCtx.locked());
     \u0275\u0275advance();
@@ -1056,37 +1157,39 @@ function CounterPage_Conditional_56_Template(rf, ctx) {
     \u0275\u0275advance();
     \u0275\u0275property("formGroup", ctx_r0.headerForm);
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(55, 36, "common.customer"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(55, 37, "common.customer"), " ");
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate1("(optional \u2014 ", \u0275\u0275pipeBind1(58, 38, "customers.walkIn"), " if empty)");
+    \u0275\u0275textInterpolate1("(optional \u2014 ", \u0275\u0275pipeBind1(58, 39, "customers.walkIn"), " if empty)");
     \u0275\u0275advance(2);
     \u0275\u0275property("disabled", ctx_r0.busy());
     \u0275\u0275advance();
     \u0275\u0275property("ngValue", null);
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(62, 40, "customers.walkIn"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(62, 41, "customers.walkIn"));
     \u0275\u0275advance(2);
     \u0275\u0275repeater(ctx_r0.customers());
     \u0275\u0275advance(2);
     \u0275\u0275conditional(ctx_r0.customerDebt() != null && ctx_r0.headerForm.controls.customerId.value ? 65 : -1);
-    \u0275\u0275advance();
-    \u0275\u0275conditional(!ctx_r0.newCustomerOpen() ? 66 : -1);
+    \u0275\u0275advance(2);
+    \u0275\u0275conditional(ctx_r0.saleDateOpen() ? 67 : 68);
+    \u0275\u0275advance(2);
+    \u0275\u0275conditional(!ctx_r0.newCustomerOpen() ? 69 : -1);
     \u0275\u0275advance(5);
     \u0275\u0275property("readonly", ctx_r0.busy());
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r0.newCustomerOpen() ? 72 : -1);
+    \u0275\u0275conditional(ctx_r0.newCustomerOpen() ? 75 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(!ctx_r0.lines().length ? 73 : -1);
+    \u0275\u0275conditional(!ctx_r0.lines().length ? 76 : -1);
     \u0275\u0275advance(2);
     \u0275\u0275repeater(ctx_r0.lines());
     \u0275\u0275advance(3);
-    \u0275\u0275conditional(ctx_r0.stockIssues() && ctx_r0.lines().length && !ctx_r0.catalogLoading() ? 78 : -1);
+    \u0275\u0275conditional(ctx_r0.stockIssues() && ctx_r0.lines().length && !ctx_r0.catalogLoading() ? 81 : -1);
     \u0275\u0275advance(5);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(84, 42, ctx_r0.total()));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(87, 43, ctx_r0.total()));
     \u0275\u0275advance(4);
     \u0275\u0275property("disabled", ctx_r0.busy() || !ctx_r0.lines().length || !ctx_r0.pwa.online() || ctx_r0.stockIssues() || ctx_r0.catalogLoading() || !!ctx_r0.catalogError());
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate(ctx_r0.busy() ? "Please wait\u2026" : "Charge " + \u0275\u0275pipeBind1(89, 44, ctx_r0.total()));
+    \u0275\u0275textInterpolate(ctx_r0.busy() ? "Please wait\u2026" : "Charge " + \u0275\u0275pipeBind1(92, 45, ctx_r0.total()));
     \u0275\u0275advance(2);
     \u0275\u0275property("disabled", ctx_r0.busy() || !ctx_r0.lines().length || !ctx_r0.pwa.online());
   }
@@ -1112,15 +1215,15 @@ function CounterPage_Conditional_57_Conditional_19_Template(rf, ctx) {
 }
 function CounterPage_Conditional_57_Conditional_20_Template(rf, ctx) {
   if (rf & 1) {
-    const _r22 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "cis-pager", 149);
+    const _r25 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "cis-pager", 165);
     \u0275\u0275twoWayListener("pageSizeChange", function CounterPage_Conditional_57_Conditional_20_Template_cis_pager_pageSizeChange_0_listener($event) {
-      \u0275\u0275restoreView(_r22);
+      \u0275\u0275restoreView(_r25);
       const ctx_r0 = \u0275\u0275nextContext(2);
       \u0275\u0275twoWayBindingSet(ctx_r0.pendingPageSize, $event) || (ctx_r0.pendingPageSize = $event);
       return \u0275\u0275resetView($event);
     })("pageIndexChange", function CounterPage_Conditional_57_Conditional_20_Template_cis_pager_pageIndexChange_0_listener($event) {
-      \u0275\u0275restoreView(_r22);
+      \u0275\u0275restoreView(_r25);
       const ctx_r0 = \u0275\u0275nextContext(2);
       \u0275\u0275twoWayBindingSet(ctx_r0.pendingPageIndex, $event) || (ctx_r0.pendingPageIndex = $event);
       return \u0275\u0275resetView($event);
@@ -1135,17 +1238,17 @@ function CounterPage_Conditional_57_Conditional_20_Template(rf, ctx) {
 }
 function CounterPage_Conditional_57_Conditional_21_For_18_Conditional_27_Template(rf, ctx) {
   if (rf & 1) {
-    const _r25 = \u0275\u0275getCurrentView();
-    \u0275\u0275elementStart(0, "button", 156);
+    const _r28 = \u0275\u0275getCurrentView();
+    \u0275\u0275elementStart(0, "button", 172);
     \u0275\u0275listener("click", function CounterPage_Conditional_57_Conditional_21_For_18_Conditional_27_Template_button_click_0_listener() {
-      \u0275\u0275restoreView(_r25);
-      const cart_r24 = \u0275\u0275nextContext().$implicit;
+      \u0275\u0275restoreView(_r28);
+      const cart_r27 = \u0275\u0275nextContext().$implicit;
       const ctx_r0 = \u0275\u0275nextContext(3);
-      return \u0275\u0275resetView(ctx_r0.cancelTarget.set(cart_r24));
+      return \u0275\u0275resetView(ctx_r0.cancelTarget.set(cart_r27));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(1, "svg", 153);
-    \u0275\u0275element(2, "path", 157);
+    \u0275\u0275elementStart(1, "svg", 169);
+    \u0275\u0275element(2, "path", 173);
     \u0275\u0275elementEnd();
     \u0275\u0275text(3, "Cancel");
     \u0275\u0275elementEnd();
@@ -1157,7 +1260,7 @@ function CounterPage_Conditional_57_Conditional_21_For_18_Conditional_27_Templat
 }
 function CounterPage_Conditional_57_Conditional_21_For_18_Template(rf, ctx) {
   if (rf & 1) {
-    const _r23 = \u0275\u0275getCurrentView();
+    const _r26 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "tr")(1, "td")(2, "div")(3, "strong");
     \u0275\u0275text(4);
     \u0275\u0275elementEnd();
@@ -1175,37 +1278,37 @@ function CounterPage_Conditional_57_Conditional_21_For_18_Template(rf, ctx) {
     \u0275\u0275text(16);
     \u0275\u0275pipe(17, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(18, "td")(19, "span", 151);
+    \u0275\u0275elementStart(18, "td")(19, "span", 167);
     \u0275\u0275text(20, "On hold");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(21, "td")(22, "cis-row-actions")(23, "button", 152);
+    \u0275\u0275elementStart(21, "td")(22, "cis-row-actions")(23, "button", 168);
     \u0275\u0275listener("click", function CounterPage_Conditional_57_Conditional_21_For_18_Template_button_click_23_listener() {
-      const cart_r24 = \u0275\u0275restoreView(_r23).$implicit;
+      const cart_r27 = \u0275\u0275restoreView(_r26).$implicit;
       const ctx_r0 = \u0275\u0275nextContext(3);
-      return \u0275\u0275resetView(ctx_r0.openSale(cart_r24));
+      return \u0275\u0275resetView(ctx_r0.openSale(cart_r27));
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(24, "svg", 153);
-    \u0275\u0275element(25, "path", 154);
+    \u0275\u0275elementStart(24, "svg", 169);
+    \u0275\u0275element(25, "path", 170);
     \u0275\u0275elementEnd();
     \u0275\u0275text(26, "Resume");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(27, CounterPage_Conditional_57_Conditional_21_For_18_Conditional_27_Template, 4, 1, "button", 155);
+    \u0275\u0275conditionalCreate(27, CounterPage_Conditional_57_Conditional_21_For_18_Conditional_27_Template, 4, 1, "button", 171);
     \u0275\u0275elementEnd()()();
   }
   if (rf & 2) {
-    const cart_r24 = ctx.$implicit;
+    const cart_r27 = ctx.$implicit;
     const ctx_r0 = \u0275\u0275nextContext(3);
     \u0275\u0275advance(4);
-    \u0275\u0275textInterpolate(cart_r24.customer || "Walk-in customer");
+    \u0275\u0275textInterpolate(cart_r27.customer || "Walk-in customer");
     \u0275\u0275advance(2);
-    \u0275\u0275textInterpolate(cart_r24.referenceNumber || "#" + cart_r24.id.slice(0, 8));
+    \u0275\u0275textInterpolate(cart_r27.referenceNumber || "#" + cart_r27.id.slice(0, 8));
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate1("", cart_r24.lines.length, " products");
+    \u0275\u0275textInterpolate1("", cart_r27.lines.length, " products");
     \u0275\u0275advance(3);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind2(13, 7, cart_r24.updatedAt, "dd MMM, HH:mm"));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind2(13, 7, cart_r27.updatedAt, "dd MMM, HH:mm"));
     \u0275\u0275advance(4);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(17, 10, cart_r24.total));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(17, 10, cart_r27.total));
     \u0275\u0275advance(7);
     \u0275\u0275property("disabled", ctx_r0.busy() || !ctx_r0.canSell());
     \u0275\u0275advance(4);
@@ -1214,7 +1317,7 @@ function CounterPage_Conditional_57_Conditional_21_For_18_Template(rf, ctx) {
 }
 function CounterPage_Conditional_57_Conditional_21_Template(rf, ctx) {
   if (rf & 1) {
-    \u0275\u0275elementStart(0, "div", 148)(1, "table", 150)(2, "thead")(3, "tr")(4, "th");
+    \u0275\u0275elementStart(0, "div", 164)(1, "table", 166)(2, "thead")(3, "tr")(4, "th");
     \u0275\u0275text(5, "Sale / customer");
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(6, "th");
@@ -1261,7 +1364,7 @@ function CounterPage_Conditional_57_Conditional_22_Template(rf, ctx) {
 }
 function CounterPage_Conditional_57_Template(rf, ctx) {
   if (rf & 1) {
-    const _r21 = \u0275\u0275getCurrentView();
+    const _r24 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "section", 21)(1, "div", 77)(2, "div")(3, "h2");
     \u0275\u0275text(4, "Pending sales ");
     \u0275\u0275elementStart(5, "span", 98);
@@ -1272,13 +1375,13 @@ function CounterPage_Conditional_57_Template(rf, ctx) {
     \u0275\u0275elementEnd()();
     \u0275\u0275elementStart(9, "button", 42);
     \u0275\u0275listener("click", function CounterPage_Conditional_57_Template_button_click_9_listener() {
-      \u0275\u0275restoreView(_r21);
+      \u0275\u0275restoreView(_r24);
       const ctx_r0 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r0.loadPending());
     });
     \u0275\u0275text(10);
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(11, "label", 145)(12, "span", 80);
+    \u0275\u0275elementStart(11, "label", 161)(12, "span", 80);
     \u0275\u0275text(13, "Search pending sales");
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceSVG();
@@ -1286,17 +1389,17 @@ function CounterPage_Conditional_57_Template(rf, ctx) {
     \u0275\u0275element(15, "circle", 82)(16, "path", 83);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(17, "input", 146);
+    \u0275\u0275elementStart(17, "input", 162);
     \u0275\u0275listener("input", function CounterPage_Conditional_57_Template_input_input_17_listener($event) {
-      \u0275\u0275restoreView(_r21);
+      \u0275\u0275restoreView(_r24);
       const ctx_r0 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r0.pendingSearch.set($event.target.value));
     });
     \u0275\u0275elementEnd()();
     \u0275\u0275conditionalCreate(18, CounterPage_Conditional_57_Conditional_18_Template, 2, 1, "div", 7);
     \u0275\u0275conditionalCreate(19, CounterPage_Conditional_57_Conditional_19_Template, 2, 0, "div", 90);
-    \u0275\u0275conditionalCreate(20, CounterPage_Conditional_57_Conditional_20_Template, 1, 3, "cis-pager", 147);
-    \u0275\u0275conditionalCreate(21, CounterPage_Conditional_57_Conditional_21_Template, 19, 0, "div", 148);
+    \u0275\u0275conditionalCreate(20, CounterPage_Conditional_57_Conditional_20_Template, 1, 3, "cis-pager", 163);
+    \u0275\u0275conditionalCreate(21, CounterPage_Conditional_57_Conditional_21_Template, 19, 0, "div", 164);
     \u0275\u0275conditionalCreate(22, CounterPage_Conditional_57_Conditional_22_Template, 5, 2, "div", 93);
     \u0275\u0275elementEnd();
   }
@@ -1374,20 +1477,20 @@ function CounterPage_For_129_Template(rf, ctx) {
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
-    const item_r26 = ctx.$implicit;
-    \u0275\u0275property("value", item_r26.id);
+    const item_r29 = ctx.$implicit;
+    \u0275\u0275property("value", item_r29.id);
     \u0275\u0275advance();
-    \u0275\u0275textInterpolate(item_r26.name);
+    \u0275\u0275textInterpolate(item_r29.name);
   }
 }
 function CounterPage_Conditional_147_Template(rf, ctx) {
   if (rf & 1) {
-    const _r27 = \u0275\u0275getCurrentView();
+    const _r30 = \u0275\u0275getCurrentView();
     \u0275\u0275elementStart(0, "p", 54);
     \u0275\u0275text(1, "No expense categories are available. Ask an administrator to create a category, then ");
     \u0275\u0275elementStart(2, "button", 88);
     \u0275\u0275listener("click", function CounterPage_Conditional_147_Template_button_click_2_listener() {
-      \u0275\u0275restoreView(_r27);
+      \u0275\u0275restoreView(_r30);
       const ctx_r0 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r0.loadExpenseCategories());
     });
@@ -1528,6 +1631,26 @@ var CounterPage = class _CounterPage {
   canDeleteCarts = () => this.perm.canDelete("COUNTER") || this.perm.canDelete("SALES");
   canExpense = () => this.perm.canCreate("COUNTER") || this.perm.canCreate("EXPENSES");
   amountReceived = signal(null, ...ngDevMode ? [{ debugName: "amountReceived" }] : []);
+  /** Back-dated sale day (yyyy-MM-dd); '' means the sale is recorded at the current date/time. */
+  saleDate = signal("", ...ngDevMode ? [{ debugName: "saleDate" }] : []);
+  saleDateOpen = signal(false, ...ngDevMode ? [{ debugName: "saleDateOpen" }] : []);
+  todayIso = (() => {
+    const n = /* @__PURE__ */ new Date();
+    return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
+  })();
+  setSaleDate(value) {
+    this.saleDate.set(value && value < this.todayIso ? value : "");
+    this.saleDateOpen.set(false);
+  }
+  /** Chosen day combined with the current time of day, so same-day ordering stays natural. */
+  saleSoldAt() {
+    const v = this.saleDate();
+    if (!v)
+      return null;
+    const [y, m, d] = v.split("-").map(Number);
+    const now = /* @__PURE__ */ new Date();
+    return new Date(y, m - 1, d, now.getHours(), now.getMinutes(), now.getSeconds()).toISOString();
+  }
   debtPreview = computed(() => {
     const r = this.amountReceived();
     if (r == null)
@@ -1862,7 +1985,8 @@ var CounterPage = class _CounterPage {
         discount: this.discountAmount() || null,
         customerId,
         paymentMethod: this.paymentMethod(),
-        amountReceived: received
+        amountReceived: received,
+        soldAt: this.saleSoldAt()
       }
     }).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.busy.set(false))).subscribe({
       next: (data) => {
@@ -1957,6 +2081,8 @@ var CounterPage = class _CounterPage {
     this.loadCustomerDebt(this.lastDebtCustomerId);
     this.paymentMethod.set("CASH");
     this.amountReceived.set(null);
+    this.saleDate.set("");
+    this.saleDateOpen.set(false);
     this.discountControl.setValue(0, { emitEvent: false });
     this.discountAmount.set(0);
     this.dirty.set(false);
@@ -2041,7 +2167,7 @@ var CounterPage = class _CounterPage {
         return ctx.beforeUnload($event);
       }, \u0275\u0275resolveWindow);
     }
-  }, decls: 175, vars: 97, consts: [["saleWorkspace", ""], ["cartPanel", ""], [1, "counter-page"], [1, "counter-heading"], [1, "counter-eyebrow"], [1, "text-xl"], [1, "counter-connection"], ["role", "alert", 1, "counter-notice", "error"], ["aria-label", "Counter actions", 1, "counter-actions"], ["type", "button", "data-counter-action", "sale", 1, "counter-action", "sale-action", 3, "click", "disabled"], [1, "counter-action-icon"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.7", "aria-hidden", "true"], ["d", "M3 3h2l3 12h10l3-9H6M9 20h.01M18 20h.01M12 8h5m-2.5-2.5v5"], ["aria-hidden", "true", 1, "counter-arrow"], [1, "counter-action-pair"], ["type", "button", "data-counter-action", "expense", 1, "counter-action", "expense-action", 3, "disabled"], ["routerLink", "/expenses", "role", "status", 1, "counter-action", "expense-action", "success-state"], ["routerLink", "/sales", "role", "status", 1, "counter-action", "viewsales-action", 3, "success-state"], ["type", "button", 1, "counter-action"], ["aria-label", "Counter overview", 1, "counter-overview"], ["aria-label", "New sale workspace", 1, "counter-workspace", "scroll-mt-28"], ["aria-label", "Pending sales", 1, "counter-panel", "counter-pending"], ["title", "Complete this sale", "maxWidthClass", "max-w-md", 3, "close", "open"], [1, "counter-checkout-summary"], [1, "counter-discount"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", "placeholder", "0", 3, "formControl", "readonly"], [1, "counter-checkout-summary", "payable"], ["aria-live", "polite"], [1, "counter-payment-row"], [3, "ngModelChange", "ngModel", "disabled"], ["value", "CASH"], ["value", "M-PESA"], ["value", "AIRTEL_MONEY"], ["value", "TIGO_PESA"], ["value", "CARD"], ["value", "BANK"], ["value", "OTHER"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", 3, "ngModelChange", "ngModel", "readonly", "placeholder"], ["role", "status", 1, "counter-notice", "warning"], ["role", "alert", 1, "counter-notice", "warning"], [1, "counter-hint"], [1, "counter-modal-actions"], ["type", "button", 1, "counter-button", "secondary", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "primary", 3, "click", "disabled"], ["title", "New Expenses", "maxWidthClass", "max-w-lg", 3, "close", "open"], [1, "counter-expense-form", 3, "ngSubmit", "formGroup"], ["type", "date", "formControlName", "date", 3, "readonly"], ["formControlName", "categoryId"], ["value", ""], [3, "value"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", "formControlName", "amount", 3, "readonly"], ["formControlName", "paymentMethod"], ["value", "MPESA"], ["formControlName", "description", "rows", "3", "maxlength", "1000", "placeholder", "What was this expense for?", 3, "readonly"], [1, "counter-notice", "warning"], ["type", "submit", 1, "counter-button", "primary", 3, "disabled"], ["title", "Discard unsaved cart changes?", "message", "Your unsaved changes will be lost. To keep this cart, go back and choose Hold sale for later.", "confirmText", "Discard changes", "cancelText", "Keep editing", 3, "confirm", "cancel", "open"], ["title", "Scan product barcode", 3, "scanned", "close", "open"], ["title", "Cancel this held sale?", "message", "The cart will be removed from pending sales. No inventory or completed sales will be changed.", "confirmText", "Cancel held sale", "cancelText", "Keep sale", 3, "confirm", "cancel", "open"], ["maxWidthClass", "max-w-md", 3, "close", "open", "title"], [1, "mt-3", "grid", "gap-3", 3, "ngSubmit"], ["type", "text", "name", "ref", "placeholder", "211026-0002", "autofocus", "", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "ngModelChange", "ngModel"], ["type", "button", 1, "counter-button", "secondary", 3, "click"], [3, "close", "completed", "open", "salesOrderId", "isAdmin", "location"], [3, "close", "open", "order"], ["type", "button", "data-counter-action", "expense", 1, "counter-action", "expense-action", 3, "click", "disabled"], ["d", "M6 3h12v18l-3-2-3 2-3-2-3 2V3ZM9 7h6M9 11h6M9 15h3"], ["d", "m5 13 4 4L19 7"], ["routerLink", "/sales", "role", "status", 1, "counter-action", "viewsales-action"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "counter-action", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 9V4a1 1 0 011-1h10a1 1 0 011 1v5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"], ["x", "6", "y", "14", "width", "12", "height", "7", "rx", "1"], [1, "counter-catalog", "counter-panel"], [1, "counter-section-heading"], [1, "counter-catalog-tools"], [1, "counter-search"], [1, "sr-only"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["cx", "10.5", "cy", "10.5", "r", "6.5"], ["d", "m16 16 5 5"], ["type", "search", "placeholder", "Search name, SKU, barcode, or brand", 3, "input", "keydown.enter", "value"], [1, "counter-location"], ["aria-label", "Branch", 3, "change", "formControl", "disabled"], ["aria-label", "Product category", 1, "counter-category-tabs"], ["type", "button", 3, "click"], ["type", "button", 3, "selected"], ["role", "status", 1, "counter-empty"], ["type", "button", 1, "counter-viewcart", "sticky", "top-24", "z-10", "mb-3", "w-full", "rounded-xl", "bg-primary-500", "px-4", "py-3", "text-sm", "font-semibold", "text-white", "shadow-lg", "min-[1101px]:hidden"], [1, "counter-product-grid"], [1, "counter-empty"], ["type", "button", 1, "counter-button", "secondary", "counter-load-more"], ["aria-label", "Sales cart", 1, "counter-cart", "counter-panel", "scroll-mt-28"], [1, "flex", "items-center", "gap-2"], ["type", "button", 1, "counter-button", "secondary", 3, "disabled", "title"], [1, "counter-count"], [1, "counter-customer-form", 3, "formGroup"], ["formControlName", "customerId", 3, "disabled"], [3, "ngValue"], [1, "counter-new-customer"], ["formControlName", "referenceNumber", "maxlength", "120", "placeholder", "Auto (e.g. 201026-0001)", 3, "readonly"], [1, "counter-new-customer-form", 3, "formGroup"], [1, "counter-cart-lines"], [1, "counter-cart-line"], [1, "counter-cart-footer"], [1, "counter-total"], ["type", "button", 1, "counter-button", "primary", "counter-charge", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-charge", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-charge", "min-[1101px]:hidden", 3, "click"], ["type", "button", 1, "counter-viewcart", "sticky", "top-24", "z-10", "mb-3", "w-full", "rounded-xl", "bg-primary-500", "px-4", "py-3", "text-sm", "font-semibold", "text-white", "shadow-lg", "min-[1101px]:hidden", 3, "click"], ["type", "button", 1, "counter-product", 3, "in-cart", "disabled"], ["type", "button", 1, "counter-product", 3, "click", "disabled"], [1, "counter-product-top"], ["aria-hidden", "true", 1, "counter-product-monogram"], [1, "counter-product-count"], [1, "counter-product-category"], [1, "inline-flex", "w-fit", "items-center", "gap-1", "rounded-lg", "bg-amber-100", "px-2", "py-1", "text-xs", "font-semibold", "text-amber-700", "dark:bg-amber-900/50", "dark:text-amber-300"], [1, "counter-product-price"], [3, "text-[#B81104]", "dark:text-red-400"], [1, "counter-product-price", 2, "font-size", "0.8rem", "color", "rgb(var(--p-500))"], [1, "counter-product-bottom"], ["type", "button", 1, "counter-button", "secondary", 2, "padding", "0.25rem 0.5rem", "font-size", "0.7rem", 3, "disabled"], ["aria-hidden", "true", 1, "counter-add"], [2, "text-decoration", "line-through", "font-size", "0.75em", "font-weight", "500", "opacity", "0.6"], [1, "inline-flex", "w-fit", "items-center", "rounded-md", "bg-rose-100", "px-1.5", "py-0.5", "text-[10px]", "font-bold", "text-rose-700", "dark:bg-rose-900/40", "dark:text-rose-300"], ["type", "button", 1, "counter-button", "secondary", 2, "padding", "0.25rem 0.5rem", "font-size", "0.7rem", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-load-more", 3, "click"], ["type", "button", 1, "counter-button", "secondary", 3, "click", "disabled", "title"], ["type", "button", 1, "counter-link", 3, "click", "disabled"], ["formControlName", "name", "maxlength", "200", 3, "placeholder"], ["formControlName", "phone", "maxlength", "40", 3, "placeholder"], [1, "counter-new-customer-actions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.5", "aria-hidden", "true"], ["d", "M3 3h2l3 12h10l3-9H6M9 20h.01M18 20h.01"], [1, "counter-line-title"], [1, "ml-1", "inline-flex", "items-center", "rounded-md", "bg-amber-100", "px-1.5", "py-0.5", "text-[10px]", "font-semibold", "text-amber-700", "dark:bg-amber-900/40", "dark:text-amber-300"], ["type", "button", 1, "counter-remove", 3, "click", "disabled"], [2, "text-decoration", "line-through", "opacity", "0.6"], [1, "counter-line-bottom"], [1, "counter-stepper"], ["type", "button", 3, "click", "disabled"], ["type", "number", "min", "1", "step", "1", 3, "change", "value", "readonly"], [1, "counter-search", "counter-pending-search"], ["type", "search", "placeholder", "Search customer, reference, or product", 3, "input", "value"], [1, "mt-2", "block", 3, "total", "pageSize", "pageIndex"], [1, "counter-pending-table"], [1, "mt-2", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "w-full", "border-collapse", "text-sm"], [1, "counter-status"], ["type", "button", 1, "cis-row-action", 3, "click", "disabled"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 4l14 8-14 8V4z"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "disabled"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "click", "disabled"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"]], template: function CounterPage_Template(rf, ctx) {
+  }, decls: 175, vars: 97, consts: [["saleWorkspace", ""], ["cartPanel", ""], [1, "counter-page"], [1, "counter-heading"], [1, "counter-eyebrow"], [1, "text-xl"], [1, "counter-connection"], ["role", "alert", 1, "counter-notice", "error"], ["aria-label", "Counter actions", 1, "counter-actions"], ["type", "button", "data-counter-action", "sale", 1, "counter-action", "sale-action", 3, "click", "disabled"], [1, "counter-action-icon"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.7", "aria-hidden", "true"], ["d", "M3 3h2l3 12h10l3-9H6M9 20h.01M18 20h.01M12 8h5m-2.5-2.5v5"], ["aria-hidden", "true", 1, "counter-arrow"], [1, "counter-action-pair"], ["type", "button", "data-counter-action", "expense", 1, "counter-action", "expense-action", 3, "disabled"], ["routerLink", "/expenses", "role", "status", 1, "counter-action", "expense-action", "success-state"], ["routerLink", "/sales", "role", "status", 1, "counter-action", "viewsales-action", 3, "success-state"], ["type", "button", 1, "counter-action"], ["aria-label", "Counter overview", 1, "counter-overview"], ["aria-label", "New sale workspace", 1, "counter-workspace", "scroll-mt-28"], ["aria-label", "Pending sales", 1, "counter-panel", "counter-pending"], ["title", "Complete this sale", "maxWidthClass", "max-w-md", 3, "close", "open"], [1, "counter-checkout-summary"], [1, "counter-discount"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", "placeholder", "0", 3, "formControl", "readonly"], [1, "counter-checkout-summary", "payable"], ["aria-live", "polite"], [1, "counter-payment-row"], [3, "ngModelChange", "ngModel", "disabled"], ["value", "CASH"], ["value", "M-PESA"], ["value", "AIRTEL_MONEY"], ["value", "TIGO_PESA"], ["value", "CARD"], ["value", "BANK"], ["value", "OTHER"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", 3, "ngModelChange", "ngModel", "readonly", "placeholder"], ["role", "status", 1, "counter-notice", "warning"], ["role", "alert", 1, "counter-notice", "warning"], [1, "counter-hint"], [1, "counter-modal-actions"], ["type", "button", 1, "counter-button", "secondary", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "primary", 3, "click", "disabled"], ["title", "New Expenses", "maxWidthClass", "max-w-lg", 3, "close", "open"], [1, "counter-expense-form", 3, "ngSubmit", "formGroup"], ["type", "date", "formControlName", "date", 3, "readonly"], ["formControlName", "categoryId"], ["value", ""], [3, "value"], ["cisCurrencyInput", "", "type", "text", "inputmode", "decimal", "formControlName", "amount", 3, "readonly"], ["formControlName", "paymentMethod"], ["value", "MPESA"], ["formControlName", "description", "rows", "3", "maxlength", "1000", "placeholder", "What was this expense for?", 3, "readonly"], [1, "counter-notice", "warning"], ["type", "submit", 1, "counter-button", "primary", 3, "disabled"], ["title", "Discard unsaved cart changes?", "message", "Your unsaved changes will be lost. To keep this cart, go back and choose Hold sale for later.", "confirmText", "Discard changes", "cancelText", "Keep editing", 3, "confirm", "cancel", "open"], ["title", "Scan product barcode", 3, "scanned", "close", "open"], ["title", "Cancel this held sale?", "message", "The cart will be removed from pending sales. No inventory or completed sales will be changed.", "confirmText", "Cancel held sale", "cancelText", "Keep sale", 3, "confirm", "cancel", "open"], ["maxWidthClass", "max-w-md", 3, "close", "open", "title"], [1, "mt-3", "grid", "gap-3", 3, "ngSubmit"], ["type", "text", "name", "ref", "placeholder", "211026-0002", "autofocus", "", 1, "rounded-xl", "border", "border-slate-200", "dark:border-slate-600", "bg-white", "dark:bg-slate-700", "px-3", "py-2", "text-sm", "text-slate-900", "dark:text-slate-100", 3, "ngModelChange", "ngModel"], ["type", "button", 1, "counter-button", "secondary", 3, "click"], [3, "close", "completed", "open", "salesOrderId", "isAdmin", "location"], [3, "close", "open", "order"], ["type", "button", "data-counter-action", "expense", 1, "counter-action", "expense-action", 3, "click", "disabled"], ["d", "M6 3h12v18l-3-2-3 2-3-2-3 2V3ZM9 7h6M9 11h6M9 15h3"], ["d", "m5 13 4 4L19 7"], ["routerLink", "/sales", "role", "status", 1, "counter-action", "viewsales-action"], ["d", "M12 8c-1.5 0-3 .5-3 2s1.5 2 3 2 3 .5 3 2-1.5 2-3 2"], ["d", "M12 6v2m0 10v2"], ["d", "M20 12a8 8 0 11-16 0 8 8 0 0116 0z"], ["type", "button", 1, "counter-action", 3, "click"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 9V4a1 1 0 011-1h10a1 1 0 011 1v5"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"], ["x", "6", "y", "14", "width", "12", "height", "7", "rx", "1"], [1, "counter-catalog", "counter-panel"], [1, "counter-section-heading"], [1, "counter-catalog-tools"], [1, "counter-search"], [1, "sr-only"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true"], ["cx", "10.5", "cy", "10.5", "r", "6.5"], ["d", "m16 16 5 5"], ["type", "search", "placeholder", "Search name, SKU, barcode, or brand", 3, "input", "keydown.enter", "value"], [1, "counter-location"], ["aria-label", "Branch", 3, "change", "formControl", "disabled"], ["aria-label", "Product category", 1, "counter-category-tabs"], ["type", "button", 3, "click"], ["type", "button", 3, "selected"], ["role", "status", 1, "counter-empty"], ["type", "button", 1, "counter-viewcart", "sticky", "top-24", "z-10", "mb-3", "w-full", "rounded-xl", "bg-primary-500", "px-4", "py-3", "text-sm", "font-semibold", "text-white", "shadow-lg", "min-[1101px]:hidden"], [1, "counter-product-grid"], [1, "counter-empty"], ["type", "button", 1, "counter-button", "secondary", "counter-load-more"], ["aria-label", "Sales cart", 1, "counter-cart", "counter-panel", "scroll-mt-28"], [1, "flex", "items-center", "gap-2"], ["type", "button", 1, "counter-button", "secondary", 3, "disabled", "title"], [1, "counter-count"], [1, "counter-customer-form", 3, "formGroup"], ["formControlName", "customerId", 3, "disabled"], [3, "ngValue"], [1, "counter-new-customer"], [1, "counter-chip", "editing"], ["type", "button", 1, "counter-chip", 3, "backdated", "disabled", "title"], ["type", "button", 1, "counter-chip", 3, "disabled"], ["formControlName", "referenceNumber", "maxlength", "120", "placeholder", "Auto (e.g. 201026-0001)", 3, "readonly"], [1, "counter-new-customer-form", 3, "formGroup"], [1, "counter-cart-lines"], [1, "counter-cart-line"], [1, "counter-cart-footer"], [1, "counter-total"], ["type", "button", 1, "counter-button", "primary", "counter-charge", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-charge", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-charge", "min-[1101px]:hidden", 3, "click"], ["type", "button", 1, "counter-viewcart", "sticky", "top-24", "z-10", "mb-3", "w-full", "rounded-xl", "bg-primary-500", "px-4", "py-3", "text-sm", "font-semibold", "text-white", "shadow-lg", "min-[1101px]:hidden", 3, "click"], ["type", "button", 1, "counter-product", 3, "in-cart", "disabled"], ["type", "button", 1, "counter-product", 3, "click", "disabled"], [1, "counter-product-top"], ["aria-hidden", "true", 1, "counter-product-monogram"], [1, "counter-product-count"], [1, "counter-product-category"], [1, "inline-flex", "w-fit", "items-center", "gap-1", "rounded-lg", "bg-amber-100", "px-2", "py-1", "text-xs", "font-semibold", "text-amber-700", "dark:bg-amber-900/50", "dark:text-amber-300"], [1, "counter-product-price"], [3, "text-[#B81104]", "dark:text-red-400"], [1, "counter-product-price", 2, "font-size", "0.8rem", "color", "rgb(var(--p-500))"], [1, "counter-product-bottom"], ["type", "button", 1, "counter-button", "secondary", 2, "padding", "0.25rem 0.5rem", "font-size", "0.7rem", 3, "disabled"], ["aria-hidden", "true", 1, "counter-add"], [2, "text-decoration", "line-through", "font-size", "0.75em", "font-weight", "500", "opacity", "0.6"], [1, "inline-flex", "w-fit", "items-center", "rounded-md", "bg-rose-100", "px-1.5", "py-0.5", "text-[10px]", "font-bold", "text-rose-700", "dark:bg-rose-900/40", "dark:text-rose-300"], ["type", "button", 1, "counter-button", "secondary", 2, "padding", "0.25rem 0.5rem", "font-size", "0.7rem", 3, "click", "disabled"], ["type", "button", 1, "counter-button", "secondary", "counter-load-more", 3, "click"], ["type", "button", 1, "counter-button", "secondary", 3, "click", "disabled", "title"], ["x", "3", "y", "5", "width", "18", "height", "16", "rx", "3"], ["d", "M16 3v4M8 3v4M3 10h18"], ["type", "date", "aria-label", "Sale date", 3, "change", "max", "value", "disabled"], ["type", "button", "aria-label", "Cancel", 1, "counter-chip-x", 3, "click"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2.5", "aria-hidden", "true"], ["d", "M6 6l12 12M18 6L6 18"], ["type", "button", 1, "counter-chip", 3, "click", "disabled", "title"], [1, "counter-chip-label"], [1, "counter-chip-value"], ["role", "button", "tabindex", "0", "aria-label", "Reset to today", 1, "counter-chip-x"], ["role", "button", "tabindex", "0", "aria-label", "Reset to today", 1, "counter-chip-x", 3, "click", "keydown.enter"], ["type", "button", 1, "counter-chip", 3, "click", "disabled"], ["cx", "9", "cy", "8", "r", "4"], ["d", "M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6"], ["formControlName", "name", "maxlength", "200", 3, "placeholder"], ["formControlName", "phone", "maxlength", "40", 3, "placeholder"], [1, "counter-new-customer-actions"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "1.5", "aria-hidden", "true"], ["d", "M3 3h2l3 12h10l3-9H6M9 20h.01M18 20h.01"], [1, "counter-line-title"], [1, "ml-1", "inline-flex", "items-center", "rounded-md", "bg-amber-100", "px-1.5", "py-0.5", "text-[10px]", "font-semibold", "text-amber-700", "dark:bg-amber-900/40", "dark:text-amber-300"], ["type", "button", 1, "counter-remove", 3, "click", "disabled"], [2, "text-decoration", "line-through", "opacity", "0.6"], [1, "counter-line-bottom"], [1, "counter-stepper"], ["type", "button", 3, "click", "disabled"], ["type", "number", "min", "1", "step", "1", 3, "change", "value", "readonly"], [1, "counter-search", "counter-pending-search"], ["type", "search", "placeholder", "Search customer, reference, or product", 3, "input", "value"], [1, "mt-2", "block", 3, "total", "pageSize", "pageIndex"], [1, "counter-pending-table"], [1, "mt-2", "block", 3, "pageSizeChange", "pageIndexChange", "total", "pageSize", "pageIndex"], [1, "w-full", "border-collapse", "text-sm"], [1, "counter-status"], ["type", "button", 1, "cis-row-action", 3, "click", "disabled"], ["viewBox", "0 0 24 24", "fill", "none", "stroke", "currentColor", "stroke-width", "2", "aria-hidden", "true", 1, "h-3.5", "w-3.5", "shrink-0"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M6 4l14 8-14 8V4z"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "disabled"], ["type", "button", 1, "cis-row-action", "cis-row-action-danger", 3, "click", "disabled"], ["stroke-linecap", "round", "stroke-linejoin", "round", "d", "M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"]], template: function CounterPage_Template(rf, ctx) {
     if (rf & 1) {
       \u0275\u0275elementStart(0, "div", 2)(1, "header", 3)(2, "div")(3, "div", 4);
       \u0275\u0275text(4, "POINT OF SALE");
@@ -2113,7 +2239,7 @@ var CounterPage = class _CounterPage {
       \u0275\u0275text(54);
       \u0275\u0275pipe(55, "money");
       \u0275\u0275elementEnd()()();
-      \u0275\u0275conditionalCreate(56, CounterPage_Conditional_56_Template, 94, 46, "section", 20);
+      \u0275\u0275conditionalCreate(56, CounterPage_Conditional_56_Template, 97, 47, "section", 20);
       \u0275\u0275conditionalCreate(57, CounterPage_Conditional_57_Template, 23, 9, "section", 21);
       \u0275\u0275elementEnd();
       \u0275\u0275elementStart(58, "cis-modal", 22);
@@ -2440,7 +2566,7 @@ var CounterPage = class _CounterPage {
       \u0275\u0275advance();
       \u0275\u0275property("open", ctx.receiptOpen())("order", ctx.receiptOrder());
     }
-  }, dependencies: [CommonModule, FormsModule, \u0275NgNoValidate, NgSelectOption, \u0275NgSelectMultipleOption, DefaultValueAccessor, SelectControlValueAccessor, NgControlStatus, NgControlStatusGroup, MaxLengthValidator, NgModel, NgForm, ReactiveFormsModule, FormControlDirective, FormGroupDirective, FormControlName, RouterLink, ModalComponent, ConfirmDialogComponent, BarcodeScannerComponent, RowActionsMenuComponent, PagerComponent, ReturnDialogComponent, ReceiptDialogComponent, CurrencyInputDirective, UpperCasePipe, DecimalPipe, DatePipe, MoneyPipe, TranslatePipe], styles: ["\n\n[_nghost-%COMP%] {\n  display: block;\n  min-width: 0;\n  color: var(--cis-text);\n}\n.counter-page[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 24px;\n}\nh2[_ngcontent-%COMP%]:not(.text-xl) {\n  font-size: 18px;\n  font-weight: 700;\n}\nh3[_ngcontent-%COMP%] {\n  font-weight: 600;\n}\nsmall[_ngcontent-%COMP%], \n.counter-hint[_ngcontent-%COMP%], \n.counter-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  font-size: 12px;\n  color: var(--cis-muted);\n  line-height: 1.6;\n}\n.counter-heading[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%], \n.counter-action[_ngcontent-%COMP%], \n.counter-product-top[_ngcontent-%COMP%], \n.counter-product-bottom[_ngcontent-%COMP%], \n.counter-line-title[_ngcontent-%COMP%], \n.counter-line-bottom[_ngcontent-%COMP%], \n.counter-total[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n}\n.counter-heading[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%] {\n  flex-wrap: wrap;\n}\n.counter-eyebrow[_ngcontent-%COMP%] {\n  color: var(--cis-primary);\n  font-size: 10px;\n  font-weight: 800;\n  letter-spacing: 0.18em;\n}\n.counter-connection[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 7px;\n  padding: 8px 12px;\n  border-radius: 30px;\n  background: var(--cis-surface);\n  font-size: 12px;\n}\n.counter-connection[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #16a085;\n}\n.counter-connection.is-offline[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n  background: #d97706;\n}\n.counter-actions[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair.single[_ngcontent-%COMP%] {\n  grid-template-columns: 1fr;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%] {\n  padding: 16px;\n  border-radius: 18px;\n  text-decoration: none;\n  color: inherit;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%] {\n  flex: 0 0 42px;\n  height: 42px;\n  border-radius: 12px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 22px;\n  height: 22px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 15px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  font-size: 11px;\n  margin-top: 4px;\n}\n.counter-overview[_ngcontent-%COMP%] {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n.counter-action[_ngcontent-%COMP%] {\n  justify-content: start;\n  padding: 24px;\n  border-radius: 22px;\n  text-align: left;\n}\n.sale-action[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      120deg,\n      rgb(var(--p-500)),\n      rgb(var(--p-700)));\n  color: white;\n}\n.sale-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  color: inherit;\n}\n.counter-panel[_ngcontent-%COMP%], \n.expense-action[_ngcontent-%COMP%], \n.viewsales-action[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%], \n.counter-product[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  background: var(--cis-surface);\n}\n.counter-action-icon[_ngcontent-%COMP%] {\n  display: grid;\n  place-items: center;\n  flex: 0 0 54px;\n  height: 54px;\n  border-radius: 16px;\n  background: rgba(255, 255, 255, 0.1411764706);\n}\n.expense-action[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%], \n.viewsales-action[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%], \n.counter-product-monogram[_ngcontent-%COMP%], \n.counter-count[_ngcontent-%COMP%], \n.counter-add[_ngcontent-%COMP%] {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.viewsales-action.success-state[_ngcontent-%COMP%], \n.expense-action.success-state[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      120deg,\n      #ffc145,\n      #f0a21b);\n  border-color: transparent;\n  color: #1e293b;\n}\n.success-state[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%] {\n  background: rgba(30, 41, 59, 0.0784313725);\n  color: #1e293b;\n}\n.counter-action-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 30px;\n  height: 30px;\n}\n.counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 21px;\n}\n.counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n  margin-top: 6px;\n}\n.counter-arrow[_ngcontent-%COMP%] {\n  margin-left: auto;\n  font-size: 24px;\n}\n.counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%] {\n  padding: 18px 22px;\n  border-radius: 18px;\n}\n.counter-overview[_ngcontent-%COMP%]   span[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 11px;\n  color: var(--cis-muted);\n}\n.counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  margin: 7px 0;\n  font-size: 23px;\n  font-weight: 800;\n}\n.counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: inline;\n}\n.counter-panel[_ngcontent-%COMP%] {\n  min-width: 0;\n  padding: 22px;\n  border-radius: 20px;\n}\n.counter-workspace[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr) 350px;\n  gap: 20px;\n  align-items: start;\n}\n.counter-button[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 44px;\n  padding: 10px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  font-weight: 700;\n}\n.counter-button.primary[_ngcontent-%COMP%] {\n  color: white;\n  background: var(--cis-primary);\n}\n.counter-button.primary[_ngcontent-%COMP%]:not(:disabled):hover {\n  background: #4d3da4;\n}\n.counter-button.secondary[_ngcontent-%COMP%] {\n  background: var(--cis-page);\n  color: var(--cis-primary-strong);\n  border: 1px solid var(--cis-border);\n}\nbutton[_ngcontent-%COMP%]:disabled {\n  cursor: not-allowed;\n  opacity: 0.5;\n}\n.counter-catalog-tools[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: end;\n  flex-wrap: wrap;\n  gap: 10px;\n  margin: 20px 0 14px;\n}\n.counter-search[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex: 1;\n  min-width: 160px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  background: var(--cis-page);\n}\n.counter-search[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n.counter-search[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 100%;\n  min-width: 0;\n  min-height: 44px;\n  border: 0;\n  background: transparent;\n  font-size: 13px;\n}\n.counter-location[_ngcontent-%COMP%] {\n  width: 105px;\n  font-size: 10px;\n}\n.counter-category-tabs[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 7px;\n  overflow-x: auto;\n  padding-bottom: 16px;\n}\n.counter-category-tabs[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  padding: 8px 12px;\n  border-radius: 9px;\n  font-size: 11px;\n  background: var(--cis-page);\n}\n.counter-category-tabs[_ngcontent-%COMP%]   .selected[_ngcontent-%COMP%] {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-product-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));\n  gap: 12px;\n}\n.counter-product[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  gap: 7px;\n  padding: 14px;\n  border-radius: 16px;\n  text-align: left;\n}\n.counter-product.in-cart[_ngcontent-%COMP%], \n.counter-product[_ngcontent-%COMP%]:not(:disabled):hover {\n  border-color: var(--cis-primary);\n  background: var(--cis-page);\n}\n.counter-product[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 13px;\n  overflow-wrap: anywhere;\n}\n.counter-product[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  font-size: 10px;\n}\n.counter-product-top[_ngcontent-%COMP%] {\n  width: 100%;\n}\n.counter-product-monogram[_ngcontent-%COMP%] {\n  display: grid;\n  width: 42px;\n  height: 42px;\n  place-items: center;\n  border-radius: 12px;\n  font-weight: 800;\n}\n.counter-product-count[_ngcontent-%COMP%] {\n  font-size: 9px;\n}\n.counter-product-price[_ngcontent-%COMP%] {\n  margin-top: auto;\n  padding-top: 6px;\n  font-weight: 800;\n  font-size: 13px;\n}\n.counter-product-bottom[_ngcontent-%COMP%] {\n  width: 100%;\n}\n.counter-product[_ngcontent-%COMP%]   .out-of-stock[_ngcontent-%COMP%] {\n  color: #b45309;\n}\n.counter-add[_ngcontent-%COMP%], \n.counter-count[_ngcontent-%COMP%] {\n  display: inline-grid;\n  place-items: center;\n  min-width: 28px;\n  min-height: 28px;\n  border-radius: 8px;\n  padding: 3px;\n}\n.counter-load-more[_ngcontent-%COMP%], \n.counter-charge[_ngcontent-%COMP%] {\n  width: 100%;\n  margin-top: 12px;\n}\n.counter-cart[_ngcontent-%COMP%] {\n  position: sticky;\n  top: 20px;\n}\n.counter-customer-form[_ngcontent-%COMP%], \n.counter-expense-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 13px;\n  margin-top: 18px;\n}\n.counter-customer-form[_ngcontent-%COMP%]   label[_ngcontent-%COMP%], \n.counter-expense-form[_ngcontent-%COMP%]   label[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n  font-size: 12px;\n  color: var(--cis-muted);\n}\ninput[_ngcontent-%COMP%]:not([type=search]), \nselect[_ngcontent-%COMP%], \ntextarea[_ngcontent-%COMP%] {\n  width: 100%;\n  min-height: 44px;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 11px;\n  background: var(--cis-page);\n  color: var(--cis-text);\n  font-size: 13px;\n}\n.counter-cart-lines[_ngcontent-%COMP%] {\n  max-height: 420px;\n  overflow-y: auto;\n  margin-top: 16px;\n}\n.counter-cart-line[_ngcontent-%COMP%] {\n  padding: 15px 0;\n  border-top: 1px solid var(--cis-border);\n}\n.counter-cart-line[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 12px;\n}\n.counter-line-title[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n}\n.counter-remove[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  width: 36px;\n  height: 36px;\n  font-size: 21px;\n}\n.counter-line-bottom[_ngcontent-%COMP%] {\n  margin-top: 10px;\n}\n.counter-stepper[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  overflow: hidden;\n}\n.counter-stepper[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  width: 34px;\n  min-height: 40px;\n  background: var(--cis-page);\n}\n.counter-stepper[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 48px;\n  border: 0;\n  border-radius: 0;\n  padding: 4px;\n  text-align: center;\n  appearance: textfield;\n}\n.counter-stepper[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::-webkit-inner-spin-button {\n  appearance: none;\n}\n.counter-cart-footer[_ngcontent-%COMP%] {\n  margin-top: 16px;\n  border-top: 1px dashed var(--cis-border);\n  padding-top: 18px;\n}\n.counter-total[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 20px;\n  color: var(--cis-primary-strong);\n}\n.counter-hint[_ngcontent-%COMP%] {\n  margin: 10px 0;\n}\n.counter-notice[_ngcontent-%COMP%] {\n  padding: 12px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  line-height: 1.6;\n  margin: 10px 0;\n}\n.counter-notice[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  margin-left: 8px;\n  text-decoration: underline;\n}\n.counter-notice.success[_ngcontent-%COMP%] {\n  background: #e7f7ef;\n  color: #166747;\n}\n.counter-notice.error[_ngcontent-%COMP%] {\n  background: #fff0f0;\n  color: #a12b35;\n}\n.counter-notice.warning[_ngcontent-%COMP%], \n.counter-status[_ngcontent-%COMP%] {\n  background: #fff6e5;\n  color: #875508;\n}\n.counter-empty[_ngcontent-%COMP%] {\n  padding: 36px 18px;\n  text-align: center;\n  color: var(--cis-muted);\n  font-size: 13px;\n}\n.counter-empty[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 42px;\n  height: 42px;\n  margin: 0 auto 15px;\n}\n.counter-pending-search[_ngcontent-%COMP%] {\n  max-width: 440px;\n  margin: 20px 0;\n}\n.counter-pending-table[_ngcontent-%COMP%] {\n  overflow-x: auto;\n  border-radius: 12px;\n}\n.counter-pending-table[_ngcontent-%COMP%]   :is(th[_ngcontent-%COMP%], td[_ngcontent-%COMP%]) {\n  padding: 13px 14px;\n  text-align: left;\n  font-size: 12px;\n}\n.counter-pending-table[_ngcontent-%COMP%]   td[_ngcontent-%COMP%] {\n  border-bottom: 1px solid var(--cis-border);\n}\n.counter-pending-table[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n}\n.counter-status[_ngcontent-%COMP%] {\n  display: inline-block;\n  border-radius: 20px;\n  padding: 4px 10px;\n  font-size: 10px;\n  white-space: nowrap;\n}\n.counter-row-actions[_ngcontent-%COMP%], \n.counter-modal-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n.counter-modal-actions[_ngcontent-%COMP%] {\n  margin-top: 22px;\n  flex-wrap: wrap;\n}\n.counter-checkout-summary[_ngcontent-%COMP%] {\n  padding: 22px;\n  border-radius: 16px;\n  background: var(--cis-primary-soft);\n  text-align: center;\n  color: var(--cis-primary-strong);\n}\n.counter-checkout-summary[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 30px;\n  font-weight: 800;\n  margin: 8px 0;\n}\n.counter-checkout-summary.payable[_ngcontent-%COMP%] {\n  margin-top: 14px;\n}\n.counter-discount[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n  margin-top: 14px;\n  font-size: 12px;\n  font-weight: 600;\n  color: var(--cis-muted);\n}\n.counter-discount[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], \n.counter-discount[_ngcontent-%COMP%]   select[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  padding: 10px 14px;\n  font-size: 14px;\n  font-weight: 600;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-discount[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n.counter-discount[_ngcontent-%COMP%]   select[_ngcontent-%COMP%]:focus {\n  border-color: var(--cis-primary);\n}\n.counter-payment-row[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 12px;\n}\n.counter-link[_ngcontent-%COMP%] {\n  color: var(--cis-primary);\n  font-size: 12px;\n  font-weight: 700;\n  text-decoration: underline;\n  background: none;\n  border: 0;\n  padding: 0;\n  cursor: pointer;\n}\n.counter-new-customer[_ngcontent-%COMP%] {\n  margin: 4px 0 8px;\n  text-align: right;\n}\n.counter-new-customer-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 8px;\n  margin: 8px 0;\n  padding: 12px;\n  border: 1px dashed var(--cis-border);\n  border-radius: 12px;\n}\n.counter-new-customer-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 12px;\n  font-size: 13px;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-new-customer-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n  border-color: var(--cis-primary);\n}\n.counter-new-customer-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n@media (max-width: 767px) {\n  .counter-payment-row[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n}\n@media (max-width: 1100px) {\n  .counter-workspace[_ngcontent-%COMP%] {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .counter-cart[_ngcontent-%COMP%] {\n    position: static;\n  }\n}\n@media (max-width: 767px) {\n  .counter-actions[_ngcontent-%COMP%], \n   .counter-overview[_ngcontent-%COMP%] {\n    grid-template-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action[_ngcontent-%COMP%], \n   .counter-panel[_ngcontent-%COMP%] {\n    padding: 16px;\n  }\n  .counter-product-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-product[_ngcontent-%COMP%] {\n    padding: 11px;\n  }\n  .counter-catalog-tools[_ngcontent-%COMP%]   .counter-search[_ngcontent-%COMP%] {\n    flex-basis: 100%;\n  }\n  .counter-location[_ngcontent-%COMP%] {\n    flex: 1;\n  }\n  .counter-cart-lines[_ngcontent-%COMP%] {\n    max-height: none;\n  }\n  .counter-modal-actions[_ngcontent-%COMP%] {\n    flex-direction: column;\n  }\n  .counter-modal-actions[_ngcontent-%COMP%]   .counter-button[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .counter-pending-search[_ngcontent-%COMP%] {\n    min-width: 0;\n  }\n  input[_ngcontent-%COMP%], \n   select[_ngcontent-%COMP%], \n   textarea[_ngcontent-%COMP%] {\n    font-size: 16px;\n  }\n}\n@media (max-width: 767px) {\n  .counter-page[_ngcontent-%COMP%] {\n    gap: 14px;\n  }\n  .counter-heading[_ngcontent-%COMP%] {\n    padding: 20px;\n    border-radius: 24px;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-700)),\n        rgb(var(--p-500)) 55%,\n        rgb(var(--p-400)));\n    color: #fff;\n    box-shadow: 0 16px 32px rgba(var(--cis-primary-rgb), 0.28);\n  }\n  .counter-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], \n   .counter-eyebrow[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.8);\n  }\n  .counter-connection[_ngcontent-%COMP%] {\n    background: rgba(255, 255, 255, 0.16);\n    color: #fff;\n  }\n  .sale-action[_ngcontent-%COMP%] {\n    border-radius: 22px;\n    box-shadow: 0 14px 28px rgba(var(--cis-primary-rgb), 0.3);\n  }\n  .counter-action-pair[_ngcontent-%COMP%], \n   .counter-action-pair.single[_ngcontent-%COMP%] {\n    grid-template-columns: none;\n    grid-auto-flow: column;\n    grid-auto-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%] {\n    flex-direction: column;\n    justify-content: center;\n    gap: 8px;\n    padding: 14px 6px;\n    text-align: center;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n    font-size: 12px;\n    overflow-wrap: anywhere;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%], \n   .counter-action-pair[_ngcontent-%COMP%]   .counter-arrow[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .counter-action[_ngcontent-%COMP%]:active, \n   .counter-product[_ngcontent-%COMP%]:active {\n    transform: scale(0.97);\n  }\n  .counter-overview[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%] {\n    padding: 12px 10px;\n    border-radius: 16px;\n  }\n  .counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n    margin: 4px 0;\n    font-size: 15px;\n    overflow-wrap: anywhere;\n  }\n  .counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]:not(:last-child)    > small[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .counter-panel[_ngcontent-%COMP%] {\n    border-radius: 22px;\n  }\n  .counter-search[_ngcontent-%COMP%] {\n    border-radius: 14px;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%] {\n    scrollbar-width: none;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]::-webkit-scrollbar {\n    display: none;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n    padding: 9px 15px;\n    border-radius: 999px;\n    font-size: 12px;\n    font-weight: 600;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]   .selected[_ngcontent-%COMP%] {\n    background: rgb(var(--p-500));\n    color: #fff;\n  }\n  .counter-product[_ngcontent-%COMP%] {\n    border-radius: 18px;\n  }\n  .counter-catalog[_ngcontent-%COMP%] {\n    display: flex;\n    flex-direction: column;\n  }\n  .counter-catalog[_ngcontent-%COMP%]   .counter-viewcart[_ngcontent-%COMP%] {\n    order: 99;\n    top: auto;\n    bottom: calc(122px + env(safe-area-inset-bottom));\n    margin: 12px 0 0;\n    border-radius: 999px;\n    box-shadow: 0 12px 26px rgba(var(--cis-primary-rgb), 0.4);\n  }\n  .counter-cart-line[_ngcontent-%COMP%] {\n    margin-top: 8px;\n    padding: 12px;\n    border: 1px solid var(--cis-border);\n    border-radius: 14px;\n    background: var(--cis-page);\n  }\n  .counter-charge[_ngcontent-%COMP%] {\n    min-height: 50px;\n    border-radius: 16px;\n    font-size: 14px;\n  }\n  .counter-charge.primary[_ngcontent-%COMP%] {\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n  }\n}\n/*# sourceMappingURL=counter.page.css.map */"] });
+  }, dependencies: [CommonModule, FormsModule, \u0275NgNoValidate, NgSelectOption, \u0275NgSelectMultipleOption, DefaultValueAccessor, SelectControlValueAccessor, NgControlStatus, NgControlStatusGroup, MaxLengthValidator, NgModel, NgForm, ReactiveFormsModule, FormControlDirective, FormGroupDirective, FormControlName, RouterLink, ModalComponent, ConfirmDialogComponent, BarcodeScannerComponent, RowActionsMenuComponent, PagerComponent, ReturnDialogComponent, ReceiptDialogComponent, CurrencyInputDirective, UpperCasePipe, DecimalPipe, DatePipe, MoneyPipe, TranslatePipe], styles: ["\n\n[_nghost-%COMP%] {\n  display: block;\n  min-width: 0;\n  color: var(--cis-text);\n}\n.counter-page[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 24px;\n}\nh2[_ngcontent-%COMP%]:not(.text-xl) {\n  font-size: 18px;\n  font-weight: 700;\n}\nh3[_ngcontent-%COMP%] {\n  font-weight: 600;\n}\nsmall[_ngcontent-%COMP%], \n.counter-hint[_ngcontent-%COMP%], \n.counter-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%] {\n  font-size: 12px;\n  color: var(--cis-muted);\n  line-height: 1.6;\n}\n.counter-heading[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%], \n.counter-action[_ngcontent-%COMP%], \n.counter-product-top[_ngcontent-%COMP%], \n.counter-product-bottom[_ngcontent-%COMP%], \n.counter-line-title[_ngcontent-%COMP%], \n.counter-line-bottom[_ngcontent-%COMP%], \n.counter-total[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n}\n.counter-heading[_ngcontent-%COMP%], \n.counter-section-heading[_ngcontent-%COMP%] {\n  flex-wrap: wrap;\n}\n.counter-eyebrow[_ngcontent-%COMP%] {\n  color: var(--cis-primary);\n  font-size: 10px;\n  font-weight: 800;\n  letter-spacing: 0.18em;\n}\n.counter-connection[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 7px;\n  padding: 8px 12px;\n  border-radius: 30px;\n  background: var(--cis-surface);\n  font-size: 12px;\n}\n.counter-connection[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #16a085;\n}\n.counter-connection.is-offline[_ngcontent-%COMP%]    > span[_ngcontent-%COMP%] {\n  background: #d97706;\n}\n.counter-actions[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair.single[_ngcontent-%COMP%] {\n  grid-template-columns: 1fr;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%] {\n  padding: 16px;\n  border-radius: 18px;\n  text-decoration: none;\n  color: inherit;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%] {\n  flex: 0 0 42px;\n  height: 42px;\n  border-radius: 12px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 22px;\n  height: 22px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 15px;\n}\n.counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  font-size: 11px;\n  margin-top: 4px;\n}\n.counter-overview[_ngcontent-%COMP%] {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n.counter-action[_ngcontent-%COMP%] {\n  justify-content: start;\n  padding: 24px;\n  border-radius: 22px;\n  text-align: left;\n}\n.sale-action[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      120deg,\n      rgb(var(--p-500)),\n      rgb(var(--p-700)));\n  color: white;\n}\n.sale-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  color: inherit;\n}\n.counter-panel[_ngcontent-%COMP%], \n.expense-action[_ngcontent-%COMP%], \n.viewsales-action[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%], \n.counter-product[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  background: var(--cis-surface);\n}\n.counter-action-icon[_ngcontent-%COMP%] {\n  display: grid;\n  place-items: center;\n  flex: 0 0 54px;\n  height: 54px;\n  border-radius: 16px;\n  background: rgba(255, 255, 255, 0.1411764706);\n}\n.expense-action[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%], \n.viewsales-action[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%], \n.counter-product-monogram[_ngcontent-%COMP%], \n.counter-count[_ngcontent-%COMP%], \n.counter-add[_ngcontent-%COMP%] {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.viewsales-action.success-state[_ngcontent-%COMP%], \n.expense-action.success-state[_ngcontent-%COMP%] {\n  background:\n    linear-gradient(\n      120deg,\n      #ffc145,\n      #f0a21b);\n  border-color: transparent;\n  color: #1e293b;\n}\n.success-state[_ngcontent-%COMP%]   .counter-action-icon[_ngcontent-%COMP%] {\n  background: rgba(30, 41, 59, 0.0784313725);\n  color: #1e293b;\n}\n.counter-action-icon[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 30px;\n  height: 30px;\n}\n.counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 21px;\n}\n.counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n  margin-top: 6px;\n}\n.counter-arrow[_ngcontent-%COMP%] {\n  margin-left: auto;\n  font-size: 24px;\n}\n.counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%] {\n  padding: 18px 22px;\n  border-radius: 18px;\n}\n.counter-overview[_ngcontent-%COMP%]   span[_ngcontent-%COMP%], \n.counter-overview[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 11px;\n  color: var(--cis-muted);\n}\n.counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  margin: 7px 0;\n  font-size: 23px;\n  font-weight: 800;\n}\n.counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: inline;\n}\n.counter-panel[_ngcontent-%COMP%] {\n  min-width: 0;\n  padding: 22px;\n  border-radius: 20px;\n}\n.counter-workspace[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr) 350px;\n  gap: 20px;\n  align-items: start;\n}\n.counter-button[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 44px;\n  padding: 10px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  font-weight: 700;\n}\n.counter-button.primary[_ngcontent-%COMP%] {\n  color: white;\n  background: var(--cis-primary);\n}\n.counter-button.primary[_ngcontent-%COMP%]:not(:disabled):hover {\n  background: #4d3da4;\n}\n.counter-button.secondary[_ngcontent-%COMP%] {\n  background: var(--cis-page);\n  color: var(--cis-primary-strong);\n  border: 1px solid var(--cis-border);\n}\nbutton[_ngcontent-%COMP%]:disabled {\n  cursor: not-allowed;\n  opacity: 0.5;\n}\n.counter-catalog-tools[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: end;\n  flex-wrap: wrap;\n  gap: 10px;\n  margin: 20px 0 14px;\n}\n.counter-search[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex: 1;\n  min-width: 160px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  background: var(--cis-page);\n}\n.counter-search[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n.counter-search[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 100%;\n  min-width: 0;\n  min-height: 44px;\n  border: 0;\n  background: transparent;\n  font-size: 13px;\n}\n.counter-location[_ngcontent-%COMP%] {\n  width: 105px;\n  font-size: 10px;\n}\n.counter-category-tabs[_ngcontent-%COMP%] {\n  display: flex;\n  gap: 7px;\n  overflow-x: auto;\n  padding-bottom: 16px;\n}\n.counter-category-tabs[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  padding: 8px 12px;\n  border-radius: 9px;\n  font-size: 11px;\n  background: var(--cis-page);\n}\n.counter-category-tabs[_ngcontent-%COMP%]   .selected[_ngcontent-%COMP%] {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-product-grid[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));\n  gap: 12px;\n}\n.counter-product[_ngcontent-%COMP%] {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  gap: 7px;\n  padding: 14px;\n  border-radius: 16px;\n  text-align: left;\n}\n.counter-product.in-cart[_ngcontent-%COMP%], \n.counter-product[_ngcontent-%COMP%]:not(:disabled):hover {\n  border-color: var(--cis-primary);\n  background: var(--cis-page);\n}\n.counter-product[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 13px;\n  overflow-wrap: anywhere;\n}\n.counter-product[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  font-size: 10px;\n}\n.counter-product-top[_ngcontent-%COMP%] {\n  width: 100%;\n}\n.counter-product-monogram[_ngcontent-%COMP%] {\n  display: grid;\n  width: 42px;\n  height: 42px;\n  place-items: center;\n  border-radius: 12px;\n  font-weight: 800;\n}\n.counter-product-count[_ngcontent-%COMP%] {\n  font-size: 9px;\n}\n.counter-product-price[_ngcontent-%COMP%] {\n  margin-top: auto;\n  padding-top: 6px;\n  font-weight: 800;\n  font-size: 13px;\n}\n.counter-product-bottom[_ngcontent-%COMP%] {\n  width: 100%;\n}\n.counter-product[_ngcontent-%COMP%]   .out-of-stock[_ngcontent-%COMP%] {\n  color: #b45309;\n}\n.counter-add[_ngcontent-%COMP%], \n.counter-count[_ngcontent-%COMP%] {\n  display: inline-grid;\n  place-items: center;\n  min-width: 28px;\n  min-height: 28px;\n  border-radius: 8px;\n  padding: 3px;\n}\n.counter-load-more[_ngcontent-%COMP%], \n.counter-charge[_ngcontent-%COMP%] {\n  width: 100%;\n  margin-top: 12px;\n}\n.counter-cart[_ngcontent-%COMP%] {\n  position: sticky;\n  top: 20px;\n}\n.counter-customer-form[_ngcontent-%COMP%], \n.counter-expense-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 13px;\n  margin-top: 18px;\n}\n.counter-customer-form[_ngcontent-%COMP%]   label[_ngcontent-%COMP%], \n.counter-expense-form[_ngcontent-%COMP%]   label[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n  font-size: 12px;\n  color: var(--cis-muted);\n}\ninput[_ngcontent-%COMP%]:not([type=search]), \nselect[_ngcontent-%COMP%], \ntextarea[_ngcontent-%COMP%] {\n  width: 100%;\n  min-height: 44px;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 11px;\n  background: var(--cis-page);\n  color: var(--cis-text);\n  font-size: 13px;\n}\n.counter-cart-lines[_ngcontent-%COMP%] {\n  max-height: 420px;\n  overflow-y: auto;\n  margin-top: 16px;\n}\n.counter-cart-line[_ngcontent-%COMP%] {\n  padding: 15px 0;\n  border-top: 1px solid var(--cis-border);\n}\n.counter-cart-line[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 12px;\n}\n.counter-line-title[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n}\n.counter-remove[_ngcontent-%COMP%] {\n  flex-shrink: 0;\n  width: 36px;\n  height: 36px;\n  font-size: 21px;\n}\n.counter-line-bottom[_ngcontent-%COMP%] {\n  margin-top: 10px;\n}\n.counter-stepper[_ngcontent-%COMP%] {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  overflow: hidden;\n}\n.counter-stepper[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n  width: 34px;\n  min-height: 40px;\n  background: var(--cis-page);\n}\n.counter-stepper[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  width: 48px;\n  border: 0;\n  border-radius: 0;\n  padding: 4px;\n  text-align: center;\n  appearance: textfield;\n}\n.counter-stepper[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]::-webkit-inner-spin-button {\n  appearance: none;\n}\n.counter-cart-footer[_ngcontent-%COMP%] {\n  margin-top: 16px;\n  border-top: 1px dashed var(--cis-border);\n  padding-top: 18px;\n}\n.counter-total[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  font-size: 20px;\n  color: var(--cis-primary-strong);\n}\n.counter-hint[_ngcontent-%COMP%] {\n  margin: 10px 0;\n}\n.counter-notice[_ngcontent-%COMP%] {\n  padding: 12px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  line-height: 1.6;\n  margin: 10px 0;\n}\n.counter-notice[_ngcontent-%COMP%]   a[_ngcontent-%COMP%] {\n  margin-left: 8px;\n  text-decoration: underline;\n}\n.counter-notice.success[_ngcontent-%COMP%] {\n  background: #e7f7ef;\n  color: #166747;\n}\n.counter-notice.error[_ngcontent-%COMP%] {\n  background: #fff0f0;\n  color: #a12b35;\n}\n.counter-notice.warning[_ngcontent-%COMP%], \n.counter-status[_ngcontent-%COMP%] {\n  background: #fff6e5;\n  color: #875508;\n}\n.counter-empty[_ngcontent-%COMP%] {\n  padding: 36px 18px;\n  text-align: center;\n  color: var(--cis-muted);\n  font-size: 13px;\n}\n.counter-empty[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 42px;\n  height: 42px;\n  margin: 0 auto 15px;\n}\n.counter-pending-search[_ngcontent-%COMP%] {\n  max-width: 440px;\n  margin: 20px 0;\n}\n.counter-pending-table[_ngcontent-%COMP%] {\n  overflow-x: auto;\n  border-radius: 12px;\n}\n.counter-pending-table[_ngcontent-%COMP%]   :is(th[_ngcontent-%COMP%], td[_ngcontent-%COMP%]) {\n  padding: 13px 14px;\n  text-align: left;\n  font-size: 12px;\n}\n.counter-pending-table[_ngcontent-%COMP%]   td[_ngcontent-%COMP%] {\n  border-bottom: 1px solid var(--cis-border);\n}\n.counter-pending-table[_ngcontent-%COMP%]   small[_ngcontent-%COMP%] {\n  display: block;\n}\n.counter-status[_ngcontent-%COMP%] {\n  display: inline-block;\n  border-radius: 20px;\n  padding: 4px 10px;\n  font-size: 10px;\n  white-space: nowrap;\n}\n.counter-row-actions[_ngcontent-%COMP%], \n.counter-modal-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n.counter-modal-actions[_ngcontent-%COMP%] {\n  margin-top: 22px;\n  flex-wrap: wrap;\n}\n.counter-checkout-summary[_ngcontent-%COMP%] {\n  padding: 22px;\n  border-radius: 16px;\n  background: var(--cis-primary-soft);\n  text-align: center;\n  color: var(--cis-primary-strong);\n}\n.counter-checkout-summary[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n  display: block;\n  font-size: 30px;\n  font-weight: 800;\n  margin: 8px 0;\n}\n.counter-checkout-summary.payable[_ngcontent-%COMP%] {\n  margin-top: 14px;\n}\n.counter-discount[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 6px;\n  margin-top: 14px;\n  font-size: 12px;\n  font-weight: 600;\n  color: var(--cis-muted);\n}\n.counter-discount[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], \n.counter-discount[_ngcontent-%COMP%]   select[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  padding: 10px 14px;\n  font-size: 14px;\n  font-weight: 600;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-discount[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus, \n.counter-discount[_ngcontent-%COMP%]   select[_ngcontent-%COMP%]:focus {\n  border-color: var(--cis-primary);\n}\n.counter-payment-row[_ngcontent-%COMP%] {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 12px;\n}\n.counter-link[_ngcontent-%COMP%] {\n  color: var(--cis-primary);\n  font-size: 12px;\n  font-weight: 700;\n  text-decoration: underline;\n  background: none;\n  border: 0;\n  padding: 0;\n  cursor: pointer;\n}\n.counter-new-customer[_ngcontent-%COMP%] {\n  margin: 4px 0 8px;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  flex-wrap: wrap;\n}\n.counter-chip[_ngcontent-%COMP%] {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  height: 34px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 999px;\n  background: var(--cis-surface);\n  color: var(--cis-ink);\n  font-size: 12px;\n  font-weight: 600;\n  cursor: pointer;\n  white-space: nowrap;\n  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);\n  transition:\n    border-color 0.18s ease,\n    background 0.18s ease,\n    box-shadow 0.18s ease,\n    transform 0.12s ease;\n}\n.counter-chip[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%] {\n  width: 15px;\n  height: 15px;\n  flex: none;\n  color: var(--cis-primary);\n}\n.counter-chip[_ngcontent-%COMP%]:hover:not(:disabled) {\n  border-color: var(--cis-primary);\n  background: var(--cis-primary-soft);\n  box-shadow: 0 4px 12px rgba(var(--p-500-rgb, 93, 75, 191), 0.16);\n}\n.counter-chip[_ngcontent-%COMP%]:active:not(:disabled) {\n  transform: scale(0.97);\n}\n.counter-chip[_ngcontent-%COMP%]:focus-visible {\n  outline: 2px solid var(--cis-primary);\n  outline-offset: 2px;\n}\n.counter-chip[_ngcontent-%COMP%]:disabled {\n  opacity: 0.55;\n  cursor: not-allowed;\n}\n.counter-chip-label[_ngcontent-%COMP%] {\n  letter-spacing: 0.01em;\n}\n.counter-chip-value[_ngcontent-%COMP%] {\n  padding: 2px 8px;\n  border-radius: 999px;\n  font-size: 11px;\n  font-weight: 700;\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-chip.backdated[_ngcontent-%COMP%] {\n  border-color: #f59e0b;\n  background: #fffbeb;\n}\n.counter-chip.backdated[_ngcontent-%COMP%]    > svg[_ngcontent-%COMP%] {\n  color: #d97706;\n}\n.counter-chip.backdated[_ngcontent-%COMP%]   .counter-chip-value[_ngcontent-%COMP%] {\n  background: #fde68a;\n  color: #92400e;\n}\n.counter-chip-x[_ngcontent-%COMP%] {\n  display: grid;\n  place-items: center;\n  width: 20px;\n  height: 20px;\n  margin-right: -6px;\n  padding: 0;\n  border: 0;\n  border-radius: 50%;\n  background: transparent;\n  color: var(--cis-muted);\n  cursor: pointer;\n}\n.counter-chip-x[_ngcontent-%COMP%]   svg[_ngcontent-%COMP%] {\n  width: 11px;\n  height: 11px;\n}\n.counter-chip-x[_ngcontent-%COMP%]:hover {\n  background: rgba(15, 23, 42, 0.08);\n  color: var(--cis-ink);\n}\n.counter-chip.editing[_ngcontent-%COMP%] {\n  cursor: default;\n  border-color: var(--cis-primary);\n  box-shadow: 0 0 0 3px rgba(var(--p-500-rgb, 93, 75, 191), 0.15);\n}\n.counter-chip.editing[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  border: 0;\n  outline: none;\n  background: transparent;\n  color: var(--cis-ink);\n  font-size: 12px;\n  font-weight: 600;\n  font-family: inherit;\n}\n.dark[_nghost-%COMP%]   .counter-chip[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .counter-chip[_ngcontent-%COMP%] {\n  box-shadow: none;\n}\n.dark[_nghost-%COMP%]   .counter-chip.backdated[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .counter-chip.backdated[_ngcontent-%COMP%] {\n  background: rgba(245, 158, 11, 0.12);\n}\n.dark[_nghost-%COMP%]   .counter-chip.backdated[_ngcontent-%COMP%]   .counter-chip-value[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .counter-chip.backdated[_ngcontent-%COMP%]   .counter-chip-value[_ngcontent-%COMP%] {\n  background: rgba(245, 158, 11, 0.25);\n  color: #fcd34d;\n}\n.dark[_nghost-%COMP%]   .counter-chip.editing[_ngcontent-%COMP%]   input[_ngcontent-%COMP%], .dark   [_nghost-%COMP%]   .counter-chip.editing[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  color-scheme: dark;\n}\n.counter-new-customer-form[_ngcontent-%COMP%] {\n  display: grid;\n  gap: 8px;\n  margin: 8px 0;\n  padding: 12px;\n  border: 1px dashed var(--cis-border);\n  border-radius: 12px;\n}\n.counter-new-customer-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%] {\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 12px;\n  font-size: 13px;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-new-customer-form[_ngcontent-%COMP%]   input[_ngcontent-%COMP%]:focus {\n  border-color: var(--cis-primary);\n}\n.counter-new-customer-actions[_ngcontent-%COMP%] {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n@media (max-width: 767px) {\n  .counter-payment-row[_ngcontent-%COMP%] {\n    grid-template-columns: 1fr;\n  }\n}\n@media (max-width: 1100px) {\n  .counter-workspace[_ngcontent-%COMP%] {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .counter-cart[_ngcontent-%COMP%] {\n    position: static;\n  }\n}\n@media (max-width: 767px) {\n  .counter-actions[_ngcontent-%COMP%], \n   .counter-overview[_ngcontent-%COMP%] {\n    grid-template-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action[_ngcontent-%COMP%], \n   .counter-panel[_ngcontent-%COMP%] {\n    padding: 16px;\n  }\n  .counter-product-grid[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-product[_ngcontent-%COMP%] {\n    padding: 11px;\n  }\n  .counter-catalog-tools[_ngcontent-%COMP%]   .counter-search[_ngcontent-%COMP%] {\n    flex-basis: 100%;\n  }\n  .counter-location[_ngcontent-%COMP%] {\n    flex: 1;\n  }\n  .counter-cart-lines[_ngcontent-%COMP%] {\n    max-height: none;\n  }\n  .counter-modal-actions[_ngcontent-%COMP%] {\n    flex-direction: column;\n  }\n  .counter-modal-actions[_ngcontent-%COMP%]   .counter-button[_ngcontent-%COMP%] {\n    width: 100%;\n  }\n  .counter-pending-search[_ngcontent-%COMP%] {\n    min-width: 0;\n  }\n  input[_ngcontent-%COMP%], \n   select[_ngcontent-%COMP%], \n   textarea[_ngcontent-%COMP%] {\n    font-size: 16px;\n  }\n}\n@media (max-width: 767px) {\n  .counter-page[_ngcontent-%COMP%] {\n    gap: 14px;\n  }\n  .counter-heading[_ngcontent-%COMP%] {\n    padding: 20px;\n    border-radius: 24px;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-700)),\n        rgb(var(--p-500)) 55%,\n        rgb(var(--p-400)));\n    color: #fff;\n    box-shadow: 0 16px 32px rgba(var(--cis-primary-rgb), 0.28);\n  }\n  .counter-heading[_ngcontent-%COMP%]   p[_ngcontent-%COMP%], \n   .counter-eyebrow[_ngcontent-%COMP%] {\n    color: rgba(255, 255, 255, 0.8);\n  }\n  .counter-connection[_ngcontent-%COMP%] {\n    background: rgba(255, 255, 255, 0.16);\n    color: #fff;\n  }\n  .sale-action[_ngcontent-%COMP%] {\n    border-radius: 22px;\n    box-shadow: 0 14px 28px rgba(var(--cis-primary-rgb), 0.3);\n  }\n  .counter-action-pair[_ngcontent-%COMP%], \n   .counter-action-pair.single[_ngcontent-%COMP%] {\n    grid-template-columns: none;\n    grid-auto-flow: column;\n    grid-auto-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%] {\n    flex-direction: column;\n    justify-content: center;\n    gap: 8px;\n    padding: 14px 6px;\n    text-align: center;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n    font-size: 12px;\n    overflow-wrap: anywhere;\n  }\n  .counter-action-pair[_ngcontent-%COMP%]   .counter-action[_ngcontent-%COMP%]   small[_ngcontent-%COMP%], \n   .counter-action-pair[_ngcontent-%COMP%]   .counter-arrow[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .counter-action[_ngcontent-%COMP%]:active, \n   .counter-product[_ngcontent-%COMP%]:active {\n    transform: scale(0.97);\n  }\n  .counter-overview[_ngcontent-%COMP%] {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%] {\n    padding: 12px 10px;\n    border-radius: 16px;\n  }\n  .counter-overview[_ngcontent-%COMP%]   strong[_ngcontent-%COMP%] {\n    margin: 4px 0;\n    font-size: 15px;\n    overflow-wrap: anywhere;\n  }\n  .counter-overview[_ngcontent-%COMP%]    > div[_ngcontent-%COMP%]:not(:last-child)    > small[_ngcontent-%COMP%] {\n    display: none;\n  }\n  .counter-panel[_ngcontent-%COMP%] {\n    border-radius: 22px;\n  }\n  .counter-search[_ngcontent-%COMP%] {\n    border-radius: 14px;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%] {\n    scrollbar-width: none;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]::-webkit-scrollbar {\n    display: none;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]   button[_ngcontent-%COMP%] {\n    padding: 9px 15px;\n    border-radius: 999px;\n    font-size: 12px;\n    font-weight: 600;\n  }\n  .counter-category-tabs[_ngcontent-%COMP%]   .selected[_ngcontent-%COMP%] {\n    background: rgb(var(--p-500));\n    color: #fff;\n  }\n  .counter-product[_ngcontent-%COMP%] {\n    border-radius: 18px;\n  }\n  .counter-catalog[_ngcontent-%COMP%] {\n    display: flex;\n    flex-direction: column;\n  }\n  .counter-catalog[_ngcontent-%COMP%]   .counter-viewcart[_ngcontent-%COMP%] {\n    order: 99;\n    top: auto;\n    bottom: calc(122px + env(safe-area-inset-bottom));\n    margin: 12px 0 0;\n    border-radius: 999px;\n    box-shadow: 0 12px 26px rgba(var(--cis-primary-rgb), 0.4);\n  }\n  .counter-cart-line[_ngcontent-%COMP%] {\n    margin-top: 8px;\n    padding: 12px;\n    border: 1px solid var(--cis-border);\n    border-radius: 14px;\n    background: var(--cis-page);\n  }\n  .counter-charge[_ngcontent-%COMP%] {\n    min-height: 50px;\n    border-radius: 16px;\n    font-size: 14px;\n  }\n  .counter-charge.primary[_ngcontent-%COMP%] {\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n  }\n}\n/*# sourceMappingURL=counter.page.css.map */"] });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(CounterPage, [{
@@ -2618,11 +2744,34 @@ var CounterPage = class _CounterPage {
             {{ customerName(headerForm.controls.customerId.value) }} \xB7 {{ 'customers.debt' | translate }}: {{ customerDebt() | money }}
           </div>
         }
-        @if (!newCustomerOpen()) {
-          <div class="counter-new-customer">
-            <button type="button" class="counter-link" (click)="newCustomerOpen.set(true)" [disabled]="busy()">{{ 'customers.newInline' | translate }}</button>
-          </div>
-        }
+        <div class="counter-new-customer">
+          @if (saleDateOpen()) {
+            <div class="counter-chip editing">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M16 3v4M8 3v4M3 10h18" /></svg>
+              <input type="date" [max]="todayIso" [value]="saleDate() || todayIso" (change)="setSaleDate($any($event.target).value)" [disabled]="busy()" aria-label="Sale date" />
+              <button type="button" class="counter-chip-x" (click)="saleDateOpen.set(false)" aria-label="Cancel">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+              </button>
+            </div>
+          } @else {
+            <button type="button" class="counter-chip" [class.backdated]="saleDate()" (click)="saleDateOpen.set(true)" [disabled]="busy()" [title]="'counter.changeDate' | translate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M16 3v4M8 3v4M3 10h18" /></svg>
+              <span class="counter-chip-label">{{ 'counter.changeDate' | translate }}</span>
+              <span class="counter-chip-value">{{ saleDate() ? (saleDate() | date: 'dd MMM yyyy') : ('counter.today' | translate) }}</span>
+              @if (saleDate()) {
+                <span class="counter-chip-x" role="button" tabindex="0" (click)="$event.stopPropagation(); setSaleDate('')" (keydown.enter)="$event.stopPropagation(); setSaleDate('')" aria-label="Reset to today">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                </span>
+              }
+            </button>
+          }
+          @if (!newCustomerOpen()) {
+            <button type="button" class="counter-chip" (click)="newCustomerOpen.set(true)" [disabled]="busy()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="4" /><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" /></svg>
+              <span class="counter-chip-label">{{ 'counter.newCustomer' | translate }}</span>
+            </button>
+          }
+        </div>
         <label>Reference <small>(optional \u2014 auto)</small><input formControlName="referenceNumber" maxlength="120" placeholder="Auto (e.g. 201026-0001)" [readonly]="busy()" /></label>
       </form>
       @if (newCustomerOpen()) {
@@ -2804,7 +2953,7 @@ var CounterPage = class _CounterPage {
     [order]="receiptOrder()"
     (close)="receiptOpen.set(false)"
     />
-`, styles: ["/* src/app/features/counter/counter.page.scss */\n:host {\n  display: block;\n  min-width: 0;\n  color: var(--cis-text);\n}\n.counter-page {\n  display: grid;\n  gap: 24px;\n}\nh2:not(.text-xl) {\n  font-size: 18px;\n  font-weight: 700;\n}\nh3 {\n  font-weight: 600;\n}\nsmall,\n.counter-hint,\n.counter-heading p,\n.counter-section-heading p {\n  font-size: 12px;\n  color: var(--cis-muted);\n  line-height: 1.6;\n}\n.counter-heading,\n.counter-section-heading,\n.counter-action,\n.counter-product-top,\n.counter-product-bottom,\n.counter-line-title,\n.counter-line-bottom,\n.counter-total {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n}\n.counter-heading,\n.counter-section-heading {\n  flex-wrap: wrap;\n}\n.counter-eyebrow {\n  color: var(--cis-primary);\n  font-size: 10px;\n  font-weight: 800;\n  letter-spacing: 0.18em;\n}\n.counter-connection {\n  display: flex;\n  align-items: center;\n  gap: 7px;\n  padding: 8px 12px;\n  border-radius: 30px;\n  background: var(--cis-surface);\n  font-size: 12px;\n}\n.counter-connection > span {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #16a085;\n}\n.counter-connection.is-offline > span {\n  background: #d97706;\n}\n.counter-actions,\n.counter-overview {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair.single {\n  grid-template-columns: 1fr;\n}\n.counter-action-pair .counter-action {\n  padding: 16px;\n  border-radius: 18px;\n  text-decoration: none;\n  color: inherit;\n}\n.counter-action-pair .counter-action-icon {\n  flex: 0 0 42px;\n  height: 42px;\n  border-radius: 12px;\n}\n.counter-action-pair .counter-action-icon svg {\n  width: 22px;\n  height: 22px;\n}\n.counter-action-pair .counter-action strong {\n  font-size: 15px;\n}\n.counter-action-pair .counter-action small {\n  font-size: 11px;\n  margin-top: 4px;\n}\n.counter-overview {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n.counter-action {\n  justify-content: start;\n  padding: 24px;\n  border-radius: 22px;\n  text-align: left;\n}\n.sale-action {\n  background:\n    linear-gradient(\n      120deg,\n      rgb(var(--p-500)),\n      rgb(var(--p-700)));\n  color: white;\n}\n.sale-action small {\n  color: inherit;\n}\n.counter-panel,\n.expense-action,\n.viewsales-action,\n.counter-overview > div,\n.counter-product {\n  border: 1px solid var(--cis-border);\n  background: var(--cis-surface);\n}\n.counter-action-icon {\n  display: grid;\n  place-items: center;\n  flex: 0 0 54px;\n  height: 54px;\n  border-radius: 16px;\n  background: rgba(255, 255, 255, 0.1411764706);\n}\n.expense-action .counter-action-icon,\n.viewsales-action .counter-action-icon,\n.counter-product-monogram,\n.counter-count,\n.counter-add {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.viewsales-action.success-state,\n.expense-action.success-state {\n  background:\n    linear-gradient(\n      120deg,\n      #ffc145,\n      #f0a21b);\n  border-color: transparent;\n  color: #1e293b;\n}\n.success-state .counter-action-icon {\n  background: rgba(30, 41, 59, 0.0784313725);\n  color: #1e293b;\n}\n.counter-action-icon svg {\n  width: 30px;\n  height: 30px;\n}\n.counter-action strong {\n  display: block;\n  font-size: 21px;\n}\n.counter-action small {\n  display: block;\n  margin-top: 6px;\n}\n.counter-arrow {\n  margin-left: auto;\n  font-size: 24px;\n}\n.counter-overview > div {\n  padding: 18px 22px;\n  border-radius: 18px;\n}\n.counter-overview span,\n.counter-overview small {\n  display: block;\n  font-size: 11px;\n  color: var(--cis-muted);\n}\n.counter-overview strong {\n  display: block;\n  margin: 7px 0;\n  font-size: 23px;\n  font-weight: 800;\n}\n.counter-overview strong small {\n  display: inline;\n}\n.counter-panel {\n  min-width: 0;\n  padding: 22px;\n  border-radius: 20px;\n}\n.counter-workspace {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr) 350px;\n  gap: 20px;\n  align-items: start;\n}\n.counter-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 44px;\n  padding: 10px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  font-weight: 700;\n}\n.counter-button.primary {\n  color: white;\n  background: var(--cis-primary);\n}\n.counter-button.primary:not(:disabled):hover {\n  background: #4d3da4;\n}\n.counter-button.secondary {\n  background: var(--cis-page);\n  color: var(--cis-primary-strong);\n  border: 1px solid var(--cis-border);\n}\nbutton:disabled {\n  cursor: not-allowed;\n  opacity: 0.5;\n}\n.counter-catalog-tools {\n  display: flex;\n  align-items: end;\n  flex-wrap: wrap;\n  gap: 10px;\n  margin: 20px 0 14px;\n}\n.counter-search {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex: 1;\n  min-width: 160px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  background: var(--cis-page);\n}\n.counter-search svg {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n.counter-search input {\n  width: 100%;\n  min-width: 0;\n  min-height: 44px;\n  border: 0;\n  background: transparent;\n  font-size: 13px;\n}\n.counter-location {\n  width: 105px;\n  font-size: 10px;\n}\n.counter-category-tabs {\n  display: flex;\n  gap: 7px;\n  overflow-x: auto;\n  padding-bottom: 16px;\n}\n.counter-category-tabs button {\n  flex-shrink: 0;\n  padding: 8px 12px;\n  border-radius: 9px;\n  font-size: 11px;\n  background: var(--cis-page);\n}\n.counter-category-tabs .selected {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-product-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));\n  gap: 12px;\n}\n.counter-product {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  gap: 7px;\n  padding: 14px;\n  border-radius: 16px;\n  text-align: left;\n}\n.counter-product.in-cart,\n.counter-product:not(:disabled):hover {\n  border-color: var(--cis-primary);\n  background: var(--cis-page);\n}\n.counter-product strong {\n  font-size: 13px;\n  overflow-wrap: anywhere;\n}\n.counter-product small {\n  font-size: 10px;\n}\n.counter-product-top {\n  width: 100%;\n}\n.counter-product-monogram {\n  display: grid;\n  width: 42px;\n  height: 42px;\n  place-items: center;\n  border-radius: 12px;\n  font-weight: 800;\n}\n.counter-product-count {\n  font-size: 9px;\n}\n.counter-product-price {\n  margin-top: auto;\n  padding-top: 6px;\n  font-weight: 800;\n  font-size: 13px;\n}\n.counter-product-bottom {\n  width: 100%;\n}\n.counter-product .out-of-stock {\n  color: #b45309;\n}\n.counter-add,\n.counter-count {\n  display: inline-grid;\n  place-items: center;\n  min-width: 28px;\n  min-height: 28px;\n  border-radius: 8px;\n  padding: 3px;\n}\n.counter-load-more,\n.counter-charge {\n  width: 100%;\n  margin-top: 12px;\n}\n.counter-cart {\n  position: sticky;\n  top: 20px;\n}\n.counter-customer-form,\n.counter-expense-form {\n  display: grid;\n  gap: 13px;\n  margin-top: 18px;\n}\n.counter-customer-form label,\n.counter-expense-form label {\n  display: grid;\n  gap: 6px;\n  font-size: 12px;\n  color: var(--cis-muted);\n}\ninput:not([type=search]),\nselect,\ntextarea {\n  width: 100%;\n  min-height: 44px;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 11px;\n  background: var(--cis-page);\n  color: var(--cis-text);\n  font-size: 13px;\n}\n.counter-cart-lines {\n  max-height: 420px;\n  overflow-y: auto;\n  margin-top: 16px;\n}\n.counter-cart-line {\n  padding: 15px 0;\n  border-top: 1px solid var(--cis-border);\n}\n.counter-cart-line strong {\n  font-size: 12px;\n}\n.counter-line-title small {\n  display: block;\n}\n.counter-remove {\n  flex-shrink: 0;\n  width: 36px;\n  height: 36px;\n  font-size: 21px;\n}\n.counter-line-bottom {\n  margin-top: 10px;\n}\n.counter-stepper {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  overflow: hidden;\n}\n.counter-stepper button {\n  width: 34px;\n  min-height: 40px;\n  background: var(--cis-page);\n}\n.counter-stepper input {\n  width: 48px;\n  border: 0;\n  border-radius: 0;\n  padding: 4px;\n  text-align: center;\n  appearance: textfield;\n}\n.counter-stepper input::-webkit-inner-spin-button {\n  appearance: none;\n}\n.counter-cart-footer {\n  margin-top: 16px;\n  border-top: 1px dashed var(--cis-border);\n  padding-top: 18px;\n}\n.counter-total strong {\n  font-size: 20px;\n  color: var(--cis-primary-strong);\n}\n.counter-hint {\n  margin: 10px 0;\n}\n.counter-notice {\n  padding: 12px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  line-height: 1.6;\n  margin: 10px 0;\n}\n.counter-notice a {\n  margin-left: 8px;\n  text-decoration: underline;\n}\n.counter-notice.success {\n  background: #e7f7ef;\n  color: #166747;\n}\n.counter-notice.error {\n  background: #fff0f0;\n  color: #a12b35;\n}\n.counter-notice.warning,\n.counter-status {\n  background: #fff6e5;\n  color: #875508;\n}\n.counter-empty {\n  padding: 36px 18px;\n  text-align: center;\n  color: var(--cis-muted);\n  font-size: 13px;\n}\n.counter-empty svg {\n  width: 42px;\n  height: 42px;\n  margin: 0 auto 15px;\n}\n.counter-pending-search {\n  max-width: 440px;\n  margin: 20px 0;\n}\n.counter-pending-table {\n  overflow-x: auto;\n  border-radius: 12px;\n}\n.counter-pending-table :is(th, td) {\n  padding: 13px 14px;\n  text-align: left;\n  font-size: 12px;\n}\n.counter-pending-table td {\n  border-bottom: 1px solid var(--cis-border);\n}\n.counter-pending-table small {\n  display: block;\n}\n.counter-status {\n  display: inline-block;\n  border-radius: 20px;\n  padding: 4px 10px;\n  font-size: 10px;\n  white-space: nowrap;\n}\n.counter-row-actions,\n.counter-modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n.counter-modal-actions {\n  margin-top: 22px;\n  flex-wrap: wrap;\n}\n.counter-checkout-summary {\n  padding: 22px;\n  border-radius: 16px;\n  background: var(--cis-primary-soft);\n  text-align: center;\n  color: var(--cis-primary-strong);\n}\n.counter-checkout-summary strong {\n  display: block;\n  font-size: 30px;\n  font-weight: 800;\n  margin: 8px 0;\n}\n.counter-checkout-summary.payable {\n  margin-top: 14px;\n}\n.counter-discount {\n  display: grid;\n  gap: 6px;\n  margin-top: 14px;\n  font-size: 12px;\n  font-weight: 600;\n  color: var(--cis-muted);\n}\n.counter-discount input,\n.counter-discount select {\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  padding: 10px 14px;\n  font-size: 14px;\n  font-weight: 600;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-discount input:focus,\n.counter-discount select:focus {\n  border-color: var(--cis-primary);\n}\n.counter-payment-row {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 12px;\n}\n.counter-link {\n  color: var(--cis-primary);\n  font-size: 12px;\n  font-weight: 700;\n  text-decoration: underline;\n  background: none;\n  border: 0;\n  padding: 0;\n  cursor: pointer;\n}\n.counter-new-customer {\n  margin: 4px 0 8px;\n  text-align: right;\n}\n.counter-new-customer-form {\n  display: grid;\n  gap: 8px;\n  margin: 8px 0;\n  padding: 12px;\n  border: 1px dashed var(--cis-border);\n  border-radius: 12px;\n}\n.counter-new-customer-form input {\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 12px;\n  font-size: 13px;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-new-customer-form input:focus {\n  border-color: var(--cis-primary);\n}\n.counter-new-customer-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n@media (max-width: 767px) {\n  .counter-payment-row {\n    grid-template-columns: 1fr;\n  }\n}\n@media (max-width: 1100px) {\n  .counter-workspace {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .counter-cart {\n    position: static;\n  }\n}\n@media (max-width: 767px) {\n  .counter-actions,\n  .counter-overview {\n    grid-template-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action,\n  .counter-panel {\n    padding: 16px;\n  }\n  .counter-product-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-product {\n    padding: 11px;\n  }\n  .counter-catalog-tools .counter-search {\n    flex-basis: 100%;\n  }\n  .counter-location {\n    flex: 1;\n  }\n  .counter-cart-lines {\n    max-height: none;\n  }\n  .counter-modal-actions {\n    flex-direction: column;\n  }\n  .counter-modal-actions .counter-button {\n    width: 100%;\n  }\n  .counter-pending-search {\n    min-width: 0;\n  }\n  input,\n  select,\n  textarea {\n    font-size: 16px;\n  }\n}\n@media (max-width: 767px) {\n  .counter-page {\n    gap: 14px;\n  }\n  .counter-heading {\n    padding: 20px;\n    border-radius: 24px;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-700)),\n        rgb(var(--p-500)) 55%,\n        rgb(var(--p-400)));\n    color: #fff;\n    box-shadow: 0 16px 32px rgba(var(--cis-primary-rgb), 0.28);\n  }\n  .counter-heading p,\n  .counter-eyebrow {\n    color: rgba(255, 255, 255, 0.8);\n  }\n  .counter-connection {\n    background: rgba(255, 255, 255, 0.16);\n    color: #fff;\n  }\n  .sale-action {\n    border-radius: 22px;\n    box-shadow: 0 14px 28px rgba(var(--cis-primary-rgb), 0.3);\n  }\n  .counter-action-pair,\n  .counter-action-pair.single {\n    grid-template-columns: none;\n    grid-auto-flow: column;\n    grid-auto-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action-pair .counter-action {\n    flex-direction: column;\n    justify-content: center;\n    gap: 8px;\n    padding: 14px 6px;\n    text-align: center;\n  }\n  .counter-action-pair .counter-action strong {\n    font-size: 12px;\n    overflow-wrap: anywhere;\n  }\n  .counter-action-pair .counter-action small,\n  .counter-action-pair .counter-arrow {\n    display: none;\n  }\n  .counter-action:active,\n  .counter-product:active {\n    transform: scale(0.97);\n  }\n  .counter-overview {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-overview > div {\n    padding: 12px 10px;\n    border-radius: 16px;\n  }\n  .counter-overview strong {\n    margin: 4px 0;\n    font-size: 15px;\n    overflow-wrap: anywhere;\n  }\n  .counter-overview > div:not(:last-child) > small {\n    display: none;\n  }\n  .counter-panel {\n    border-radius: 22px;\n  }\n  .counter-search {\n    border-radius: 14px;\n  }\n  .counter-category-tabs {\n    scrollbar-width: none;\n  }\n  .counter-category-tabs::-webkit-scrollbar {\n    display: none;\n  }\n  .counter-category-tabs button {\n    padding: 9px 15px;\n    border-radius: 999px;\n    font-size: 12px;\n    font-weight: 600;\n  }\n  .counter-category-tabs .selected {\n    background: rgb(var(--p-500));\n    color: #fff;\n  }\n  .counter-product {\n    border-radius: 18px;\n  }\n  .counter-catalog {\n    display: flex;\n    flex-direction: column;\n  }\n  .counter-catalog .counter-viewcart {\n    order: 99;\n    top: auto;\n    bottom: calc(122px + env(safe-area-inset-bottom));\n    margin: 12px 0 0;\n    border-radius: 999px;\n    box-shadow: 0 12px 26px rgba(var(--cis-primary-rgb), 0.4);\n  }\n  .counter-cart-line {\n    margin-top: 8px;\n    padding: 12px;\n    border: 1px solid var(--cis-border);\n    border-radius: 14px;\n    background: var(--cis-page);\n  }\n  .counter-charge {\n    min-height: 50px;\n    border-radius: 16px;\n    font-size: 14px;\n  }\n  .counter-charge.primary {\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n  }\n}\n/*# sourceMappingURL=counter.page.css.map */\n"] }]
+`, styles: ["/* src/app/features/counter/counter.page.scss */\n:host {\n  display: block;\n  min-width: 0;\n  color: var(--cis-text);\n}\n.counter-page {\n  display: grid;\n  gap: 24px;\n}\nh2:not(.text-xl) {\n  font-size: 18px;\n  font-weight: 700;\n}\nh3 {\n  font-weight: 600;\n}\nsmall,\n.counter-hint,\n.counter-heading p,\n.counter-section-heading p {\n  font-size: 12px;\n  color: var(--cis-muted);\n  line-height: 1.6;\n}\n.counter-heading,\n.counter-section-heading,\n.counter-action,\n.counter-product-top,\n.counter-product-bottom,\n.counter-line-title,\n.counter-line-bottom,\n.counter-total {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 12px;\n}\n.counter-heading,\n.counter-section-heading {\n  flex-wrap: wrap;\n}\n.counter-eyebrow {\n  color: var(--cis-primary);\n  font-size: 10px;\n  font-weight: 800;\n  letter-spacing: 0.18em;\n}\n.counter-connection {\n  display: flex;\n  align-items: center;\n  gap: 7px;\n  padding: 8px 12px;\n  border-radius: 30px;\n  background: var(--cis-surface);\n  font-size: 12px;\n}\n.counter-connection > span {\n  width: 7px;\n  height: 7px;\n  border-radius: 50%;\n  background: #16a085;\n}\n.counter-connection.is-offline > span {\n  background: #d97706;\n}\n.counter-actions,\n.counter-overview {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair {\n  display: grid;\n  grid-template-columns: repeat(2, minmax(0, 1fr));\n  gap: 16px;\n}\n.counter-action-pair.single {\n  grid-template-columns: 1fr;\n}\n.counter-action-pair .counter-action {\n  padding: 16px;\n  border-radius: 18px;\n  text-decoration: none;\n  color: inherit;\n}\n.counter-action-pair .counter-action-icon {\n  flex: 0 0 42px;\n  height: 42px;\n  border-radius: 12px;\n}\n.counter-action-pair .counter-action-icon svg {\n  width: 22px;\n  height: 22px;\n}\n.counter-action-pair .counter-action strong {\n  font-size: 15px;\n}\n.counter-action-pair .counter-action small {\n  font-size: 11px;\n  margin-top: 4px;\n}\n.counter-overview {\n  grid-template-columns: repeat(3, minmax(0, 1fr));\n}\n.counter-action {\n  justify-content: start;\n  padding: 24px;\n  border-radius: 22px;\n  text-align: left;\n}\n.sale-action {\n  background:\n    linear-gradient(\n      120deg,\n      rgb(var(--p-500)),\n      rgb(var(--p-700)));\n  color: white;\n}\n.sale-action small {\n  color: inherit;\n}\n.counter-panel,\n.expense-action,\n.viewsales-action,\n.counter-overview > div,\n.counter-product {\n  border: 1px solid var(--cis-border);\n  background: var(--cis-surface);\n}\n.counter-action-icon {\n  display: grid;\n  place-items: center;\n  flex: 0 0 54px;\n  height: 54px;\n  border-radius: 16px;\n  background: rgba(255, 255, 255, 0.1411764706);\n}\n.expense-action .counter-action-icon,\n.viewsales-action .counter-action-icon,\n.counter-product-monogram,\n.counter-count,\n.counter-add {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.viewsales-action.success-state,\n.expense-action.success-state {\n  background:\n    linear-gradient(\n      120deg,\n      #ffc145,\n      #f0a21b);\n  border-color: transparent;\n  color: #1e293b;\n}\n.success-state .counter-action-icon {\n  background: rgba(30, 41, 59, 0.0784313725);\n  color: #1e293b;\n}\n.counter-action-icon svg {\n  width: 30px;\n  height: 30px;\n}\n.counter-action strong {\n  display: block;\n  font-size: 21px;\n}\n.counter-action small {\n  display: block;\n  margin-top: 6px;\n}\n.counter-arrow {\n  margin-left: auto;\n  font-size: 24px;\n}\n.counter-overview > div {\n  padding: 18px 22px;\n  border-radius: 18px;\n}\n.counter-overview span,\n.counter-overview small {\n  display: block;\n  font-size: 11px;\n  color: var(--cis-muted);\n}\n.counter-overview strong {\n  display: block;\n  margin: 7px 0;\n  font-size: 23px;\n  font-weight: 800;\n}\n.counter-overview strong small {\n  display: inline;\n}\n.counter-panel {\n  min-width: 0;\n  padding: 22px;\n  border-radius: 20px;\n}\n.counter-workspace {\n  display: grid;\n  grid-template-columns: minmax(0, 1fr) 350px;\n  gap: 20px;\n  align-items: start;\n}\n.counter-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  min-height: 44px;\n  padding: 10px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  font-weight: 700;\n}\n.counter-button.primary {\n  color: white;\n  background: var(--cis-primary);\n}\n.counter-button.primary:not(:disabled):hover {\n  background: #4d3da4;\n}\n.counter-button.secondary {\n  background: var(--cis-page);\n  color: var(--cis-primary-strong);\n  border: 1px solid var(--cis-border);\n}\nbutton:disabled {\n  cursor: not-allowed;\n  opacity: 0.5;\n}\n.counter-catalog-tools {\n  display: flex;\n  align-items: end;\n  flex-wrap: wrap;\n  gap: 10px;\n  margin: 20px 0 14px;\n}\n.counter-search {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  flex: 1;\n  min-width: 160px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  background: var(--cis-page);\n}\n.counter-search svg {\n  width: 18px;\n  height: 18px;\n  flex-shrink: 0;\n}\n.counter-search input {\n  width: 100%;\n  min-width: 0;\n  min-height: 44px;\n  border: 0;\n  background: transparent;\n  font-size: 13px;\n}\n.counter-location {\n  width: 105px;\n  font-size: 10px;\n}\n.counter-category-tabs {\n  display: flex;\n  gap: 7px;\n  overflow-x: auto;\n  padding-bottom: 16px;\n}\n.counter-category-tabs button {\n  flex-shrink: 0;\n  padding: 8px 12px;\n  border-radius: 9px;\n  font-size: 11px;\n  background: var(--cis-page);\n}\n.counter-category-tabs .selected {\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-product-grid {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));\n  gap: 12px;\n}\n.counter-product {\n  display: flex;\n  flex-direction: column;\n  min-width: 0;\n  gap: 7px;\n  padding: 14px;\n  border-radius: 16px;\n  text-align: left;\n}\n.counter-product.in-cart,\n.counter-product:not(:disabled):hover {\n  border-color: var(--cis-primary);\n  background: var(--cis-page);\n}\n.counter-product strong {\n  font-size: 13px;\n  overflow-wrap: anywhere;\n}\n.counter-product small {\n  font-size: 10px;\n}\n.counter-product-top {\n  width: 100%;\n}\n.counter-product-monogram {\n  display: grid;\n  width: 42px;\n  height: 42px;\n  place-items: center;\n  border-radius: 12px;\n  font-weight: 800;\n}\n.counter-product-count {\n  font-size: 9px;\n}\n.counter-product-price {\n  margin-top: auto;\n  padding-top: 6px;\n  font-weight: 800;\n  font-size: 13px;\n}\n.counter-product-bottom {\n  width: 100%;\n}\n.counter-product .out-of-stock {\n  color: #b45309;\n}\n.counter-add,\n.counter-count {\n  display: inline-grid;\n  place-items: center;\n  min-width: 28px;\n  min-height: 28px;\n  border-radius: 8px;\n  padding: 3px;\n}\n.counter-load-more,\n.counter-charge {\n  width: 100%;\n  margin-top: 12px;\n}\n.counter-cart {\n  position: sticky;\n  top: 20px;\n}\n.counter-customer-form,\n.counter-expense-form {\n  display: grid;\n  gap: 13px;\n  margin-top: 18px;\n}\n.counter-customer-form label,\n.counter-expense-form label {\n  display: grid;\n  gap: 6px;\n  font-size: 12px;\n  color: var(--cis-muted);\n}\ninput:not([type=search]),\nselect,\ntextarea {\n  width: 100%;\n  min-height: 44px;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 11px;\n  background: var(--cis-page);\n  color: var(--cis-text);\n  font-size: 13px;\n}\n.counter-cart-lines {\n  max-height: 420px;\n  overflow-y: auto;\n  margin-top: 16px;\n}\n.counter-cart-line {\n  padding: 15px 0;\n  border-top: 1px solid var(--cis-border);\n}\n.counter-cart-line strong {\n  font-size: 12px;\n}\n.counter-line-title small {\n  display: block;\n}\n.counter-remove {\n  flex-shrink: 0;\n  width: 36px;\n  height: 36px;\n  font-size: 21px;\n}\n.counter-line-bottom {\n  margin-top: 10px;\n}\n.counter-stepper {\n  display: flex;\n  align-items: center;\n  flex-shrink: 0;\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  overflow: hidden;\n}\n.counter-stepper button {\n  width: 34px;\n  min-height: 40px;\n  background: var(--cis-page);\n}\n.counter-stepper input {\n  width: 48px;\n  border: 0;\n  border-radius: 0;\n  padding: 4px;\n  text-align: center;\n  appearance: textfield;\n}\n.counter-stepper input::-webkit-inner-spin-button {\n  appearance: none;\n}\n.counter-cart-footer {\n  margin-top: 16px;\n  border-top: 1px dashed var(--cis-border);\n  padding-top: 18px;\n}\n.counter-total strong {\n  font-size: 20px;\n  color: var(--cis-primary-strong);\n}\n.counter-hint {\n  margin: 10px 0;\n}\n.counter-notice {\n  padding: 12px 15px;\n  border-radius: 12px;\n  font-size: 12px;\n  line-height: 1.6;\n  margin: 10px 0;\n}\n.counter-notice a {\n  margin-left: 8px;\n  text-decoration: underline;\n}\n.counter-notice.success {\n  background: #e7f7ef;\n  color: #166747;\n}\n.counter-notice.error {\n  background: #fff0f0;\n  color: #a12b35;\n}\n.counter-notice.warning,\n.counter-status {\n  background: #fff6e5;\n  color: #875508;\n}\n.counter-empty {\n  padding: 36px 18px;\n  text-align: center;\n  color: var(--cis-muted);\n  font-size: 13px;\n}\n.counter-empty svg {\n  width: 42px;\n  height: 42px;\n  margin: 0 auto 15px;\n}\n.counter-pending-search {\n  max-width: 440px;\n  margin: 20px 0;\n}\n.counter-pending-table {\n  overflow-x: auto;\n  border-radius: 12px;\n}\n.counter-pending-table :is(th, td) {\n  padding: 13px 14px;\n  text-align: left;\n  font-size: 12px;\n}\n.counter-pending-table td {\n  border-bottom: 1px solid var(--cis-border);\n}\n.counter-pending-table small {\n  display: block;\n}\n.counter-status {\n  display: inline-block;\n  border-radius: 20px;\n  padding: 4px 10px;\n  font-size: 10px;\n  white-space: nowrap;\n}\n.counter-row-actions,\n.counter-modal-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n.counter-modal-actions {\n  margin-top: 22px;\n  flex-wrap: wrap;\n}\n.counter-checkout-summary {\n  padding: 22px;\n  border-radius: 16px;\n  background: var(--cis-primary-soft);\n  text-align: center;\n  color: var(--cis-primary-strong);\n}\n.counter-checkout-summary strong {\n  display: block;\n  font-size: 30px;\n  font-weight: 800;\n  margin: 8px 0;\n}\n.counter-checkout-summary.payable {\n  margin-top: 14px;\n}\n.counter-discount {\n  display: grid;\n  gap: 6px;\n  margin-top: 14px;\n  font-size: 12px;\n  font-weight: 600;\n  color: var(--cis-muted);\n}\n.counter-discount input,\n.counter-discount select {\n  border: 1px solid var(--cis-border);\n  border-radius: 12px;\n  padding: 10px 14px;\n  font-size: 14px;\n  font-weight: 600;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-discount input:focus,\n.counter-discount select:focus {\n  border-color: var(--cis-primary);\n}\n.counter-payment-row {\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 12px;\n}\n.counter-link {\n  color: var(--cis-primary);\n  font-size: 12px;\n  font-weight: 700;\n  text-decoration: underline;\n  background: none;\n  border: 0;\n  padding: 0;\n  cursor: pointer;\n}\n.counter-new-customer {\n  margin: 4px 0 8px;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 8px;\n  flex-wrap: wrap;\n}\n.counter-chip {\n  display: inline-flex;\n  align-items: center;\n  gap: 7px;\n  height: 34px;\n  padding: 0 12px;\n  border: 1px solid var(--cis-border);\n  border-radius: 999px;\n  background: var(--cis-surface);\n  color: var(--cis-ink);\n  font-size: 12px;\n  font-weight: 600;\n  cursor: pointer;\n  white-space: nowrap;\n  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);\n  transition:\n    border-color 0.18s ease,\n    background 0.18s ease,\n    box-shadow 0.18s ease,\n    transform 0.12s ease;\n}\n.counter-chip > svg {\n  width: 15px;\n  height: 15px;\n  flex: none;\n  color: var(--cis-primary);\n}\n.counter-chip:hover:not(:disabled) {\n  border-color: var(--cis-primary);\n  background: var(--cis-primary-soft);\n  box-shadow: 0 4px 12px rgba(var(--p-500-rgb, 93, 75, 191), 0.16);\n}\n.counter-chip:active:not(:disabled) {\n  transform: scale(0.97);\n}\n.counter-chip:focus-visible {\n  outline: 2px solid var(--cis-primary);\n  outline-offset: 2px;\n}\n.counter-chip:disabled {\n  opacity: 0.55;\n  cursor: not-allowed;\n}\n.counter-chip-label {\n  letter-spacing: 0.01em;\n}\n.counter-chip-value {\n  padding: 2px 8px;\n  border-radius: 999px;\n  font-size: 11px;\n  font-weight: 700;\n  background: var(--cis-primary-soft);\n  color: var(--cis-primary-strong);\n}\n.counter-chip.backdated {\n  border-color: #f59e0b;\n  background: #fffbeb;\n}\n.counter-chip.backdated > svg {\n  color: #d97706;\n}\n.counter-chip.backdated .counter-chip-value {\n  background: #fde68a;\n  color: #92400e;\n}\n.counter-chip-x {\n  display: grid;\n  place-items: center;\n  width: 20px;\n  height: 20px;\n  margin-right: -6px;\n  padding: 0;\n  border: 0;\n  border-radius: 50%;\n  background: transparent;\n  color: var(--cis-muted);\n  cursor: pointer;\n}\n.counter-chip-x svg {\n  width: 11px;\n  height: 11px;\n}\n.counter-chip-x:hover {\n  background: rgba(15, 23, 42, 0.08);\n  color: var(--cis-ink);\n}\n.counter-chip.editing {\n  cursor: default;\n  border-color: var(--cis-primary);\n  box-shadow: 0 0 0 3px rgba(var(--p-500-rgb, 93, 75, 191), 0.15);\n}\n.counter-chip.editing input {\n  border: 0;\n  outline: none;\n  background: transparent;\n  color: var(--cis-ink);\n  font-size: 12px;\n  font-weight: 600;\n  font-family: inherit;\n}\n:host-context(.dark) .counter-chip {\n  box-shadow: none;\n}\n:host-context(.dark) .counter-chip.backdated {\n  background: rgba(245, 158, 11, 0.12);\n}\n:host-context(.dark) .counter-chip.backdated .counter-chip-value {\n  background: rgba(245, 158, 11, 0.25);\n  color: #fcd34d;\n}\n:host-context(.dark) .counter-chip.editing input {\n  color-scheme: dark;\n}\n.counter-new-customer-form {\n  display: grid;\n  gap: 8px;\n  margin: 8px 0;\n  padding: 12px;\n  border: 1px dashed var(--cis-border);\n  border-radius: 12px;\n}\n.counter-new-customer-form input {\n  border: 1px solid var(--cis-border);\n  border-radius: 10px;\n  padding: 9px 12px;\n  font-size: 13px;\n  color: var(--cis-ink);\n  background: var(--cis-card, #fff);\n  outline: none;\n}\n.counter-new-customer-form input:focus {\n  border-color: var(--cis-primary);\n}\n.counter-new-customer-actions {\n  display: flex;\n  justify-content: flex-end;\n  gap: 8px;\n}\n@media (max-width: 767px) {\n  .counter-payment-row {\n    grid-template-columns: 1fr;\n  }\n}\n@media (max-width: 1100px) {\n  .counter-workspace {\n    grid-template-columns: minmax(0, 1fr);\n  }\n  .counter-cart {\n    position: static;\n  }\n}\n@media (max-width: 767px) {\n  .counter-actions,\n  .counter-overview {\n    grid-template-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action,\n  .counter-panel {\n    padding: 16px;\n  }\n  .counter-product-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-product {\n    padding: 11px;\n  }\n  .counter-catalog-tools .counter-search {\n    flex-basis: 100%;\n  }\n  .counter-location {\n    flex: 1;\n  }\n  .counter-cart-lines {\n    max-height: none;\n  }\n  .counter-modal-actions {\n    flex-direction: column;\n  }\n  .counter-modal-actions .counter-button {\n    width: 100%;\n  }\n  .counter-pending-search {\n    min-width: 0;\n  }\n  input,\n  select,\n  textarea {\n    font-size: 16px;\n  }\n}\n@media (max-width: 767px) {\n  .counter-page {\n    gap: 14px;\n  }\n  .counter-heading {\n    padding: 20px;\n    border-radius: 24px;\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-700)),\n        rgb(var(--p-500)) 55%,\n        rgb(var(--p-400)));\n    color: #fff;\n    box-shadow: 0 16px 32px rgba(var(--cis-primary-rgb), 0.28);\n  }\n  .counter-heading p,\n  .counter-eyebrow {\n    color: rgba(255, 255, 255, 0.8);\n  }\n  .counter-connection {\n    background: rgba(255, 255, 255, 0.16);\n    color: #fff;\n  }\n  .sale-action {\n    border-radius: 22px;\n    box-shadow: 0 14px 28px rgba(var(--cis-primary-rgb), 0.3);\n  }\n  .counter-action-pair,\n  .counter-action-pair.single {\n    grid-template-columns: none;\n    grid-auto-flow: column;\n    grid-auto-columns: minmax(0, 1fr);\n    gap: 10px;\n  }\n  .counter-action-pair .counter-action {\n    flex-direction: column;\n    justify-content: center;\n    gap: 8px;\n    padding: 14px 6px;\n    text-align: center;\n  }\n  .counter-action-pair .counter-action strong {\n    font-size: 12px;\n    overflow-wrap: anywhere;\n  }\n  .counter-action-pair .counter-action small,\n  .counter-action-pair .counter-arrow {\n    display: none;\n  }\n  .counter-action:active,\n  .counter-product:active {\n    transform: scale(0.97);\n  }\n  .counter-overview {\n    grid-template-columns: repeat(3, minmax(0, 1fr));\n    gap: 8px;\n  }\n  .counter-overview > div {\n    padding: 12px 10px;\n    border-radius: 16px;\n  }\n  .counter-overview strong {\n    margin: 4px 0;\n    font-size: 15px;\n    overflow-wrap: anywhere;\n  }\n  .counter-overview > div:not(:last-child) > small {\n    display: none;\n  }\n  .counter-panel {\n    border-radius: 22px;\n  }\n  .counter-search {\n    border-radius: 14px;\n  }\n  .counter-category-tabs {\n    scrollbar-width: none;\n  }\n  .counter-category-tabs::-webkit-scrollbar {\n    display: none;\n  }\n  .counter-category-tabs button {\n    padding: 9px 15px;\n    border-radius: 999px;\n    font-size: 12px;\n    font-weight: 600;\n  }\n  .counter-category-tabs .selected {\n    background: rgb(var(--p-500));\n    color: #fff;\n  }\n  .counter-product {\n    border-radius: 18px;\n  }\n  .counter-catalog {\n    display: flex;\n    flex-direction: column;\n  }\n  .counter-catalog .counter-viewcart {\n    order: 99;\n    top: auto;\n    bottom: calc(122px + env(safe-area-inset-bottom));\n    margin: 12px 0 0;\n    border-radius: 999px;\n    box-shadow: 0 12px 26px rgba(var(--cis-primary-rgb), 0.4);\n  }\n  .counter-cart-line {\n    margin-top: 8px;\n    padding: 12px;\n    border: 1px solid var(--cis-border);\n    border-radius: 14px;\n    background: var(--cis-page);\n  }\n  .counter-charge {\n    min-height: 50px;\n    border-radius: 16px;\n    font-size: 14px;\n  }\n  .counter-charge.primary {\n    background:\n      linear-gradient(\n        135deg,\n        rgb(var(--p-500)),\n        rgb(var(--p-700)));\n  }\n}\n/*# sourceMappingURL=counter.page.css.map */\n"] }]
   }], () => [], { workspace: [{
     type: ViewChild,
     args: ["saleWorkspace"]
@@ -2819,4 +2968,4 @@ var CounterPage = class _CounterPage {
 export {
   CounterPage
 };
-//# sourceMappingURL=chunk-RRFCIVY7.js.map
+//# sourceMappingURL=chunk-X3BBUQH4.js.map

@@ -18,7 +18,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   BranchContext,
   CommonModule,
@@ -577,4 +577,4 @@ var SettingsPage = class _SettingsPage {
 export {
   SettingsPage
 };
-//# sourceMappingURL=chunk-OXBHSQSJ.js.map
+//# sourceMappingURL=chunk-B3WQIYIO.js.map

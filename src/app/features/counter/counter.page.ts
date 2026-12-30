@@ -146,6 +146,24 @@ export class CounterPage {
   canExpense = (): boolean => this.perm.canCreate('COUNTER') || this.perm.canCreate('EXPENSES');
 
   readonly amountReceived = signal<number | null>(null);
+  /** Back-dated sale day (yyyy-MM-dd); '' means the sale is recorded at the current date/time. */
+  readonly saleDate = signal('');
+  readonly saleDateOpen = signal(false);
+  readonly todayIso = (() => { const n = new Date(); return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, '0')}-${String(n.getDate()).padStart(2, '0')}`; })();
+
+  setSaleDate(value: string): void {
+    this.saleDate.set(value && value < this.todayIso ? value : '');
+    this.saleDateOpen.set(false);
+  }
+
+  /** Chosen day combined with the current time of day, so same-day ordering stays natural. */
+  private saleSoldAt(): string | null {
+    const v = this.saleDate();
+    if (!v) return null;
+    const [y, m, d] = v.split('-').map(Number);
+    const now = new Date();
+    return new Date(y, m - 1, d, now.getHours(), now.getMinutes(), now.getSeconds()).toISOString();
+  }
   readonly debtPreview = computed(() => {
     const r = this.amountReceived();
     if (r == null) return 0;
@@ -272,7 +290,11 @@ export class CounterPage {
     this.category.set('');
     this.visibleLimit.set(36);
     if (cart === 'new') this.resetCart();
-    else this.applyCart(cart);
+    else {
+      this.saleDate.set('');
+      this.saleDateOpen.set(false);
+      this.applyCart(cart);
+    }
     this.workspaceOpen.set(true);
     this.loadProducts();
     setTimeout(() => this.scrollTo(this.workspace?.nativeElement));
@@ -449,7 +471,8 @@ export class CounterPage {
         discount: this.discountAmount() || null,
         customerId,
         paymentMethod: this.paymentMethod(),
-        amountReceived: received
+        amountReceived: received,
+        soldAt: this.saleSoldAt()
       }
     }).pipe(takeUntilDestroyed(this.destroyRef), finalize(() => this.busy.set(false))).subscribe({
       next: data => {
@@ -551,6 +574,8 @@ export class CounterPage {
     this.customerDebt.set(null);
     this.paymentMethod.set('CASH');
     this.amountReceived.set(null);
+    this.saleDate.set('');
+    this.saleDateOpen.set(false);
     this.discountControl.setValue(0, { emitEvent: false });
     this.discountAmount.set(0);
     this.dirty.set(false);

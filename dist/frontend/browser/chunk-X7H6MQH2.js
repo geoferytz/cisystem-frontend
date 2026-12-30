@@ -1,6 +1,6 @@
 import {
   TranslatePipe
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   CommonModule,
   Component,
@@ -597,4 +597,4 @@ var PermissionMatrixComponent = class _PermissionMatrixComponent {
 export {
   PermissionMatrixComponent
 };
-//# sourceMappingURL=chunk-HUHKZREQ.js.map
+//# sourceMappingURL=chunk-X7H6MQH2.js.map

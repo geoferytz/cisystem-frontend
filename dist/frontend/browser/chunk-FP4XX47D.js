@@ -27,7 +27,7 @@ import {
 } from "./chunk-M3DWOT55.js";
 import {
   TranslatePipe
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   ApplicationRef,
   CommonModule,
@@ -1487,7 +1487,7 @@ var ReturnDialogComponent = class _ReturnDialogComponent {
 })();
 
 // src/app/shared/ui/receipt-dialog/receipt-dialog.component.ts
-function ReceiptDialogComponent_Conditional_2_Conditional_13_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_14_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Ref / Kumbukumbu");
@@ -1502,7 +1502,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_13_Template(rf, ctx) {
     \u0275\u0275textInterpolate(o_r2.referenceNumber);
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_14_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_15_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Customer / Mteja");
@@ -1517,7 +1517,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_14_Template(rf, ctx) {
     \u0275\u0275textInterpolate(o_r2.customer);
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_15_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_16_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Cashier / Muuzaji");
@@ -1532,7 +1532,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_15_Template(rf, ctx) {
     \u0275\u0275textInterpolate(o_r2.soldBy);
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_16_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_17_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Payment / Malipo");
@@ -1547,7 +1547,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_16_Template(rf, ctx) {
     \u0275\u0275textInterpolate(o_r2.paymentMethod);
   }
 }
-function ReceiptDialogComponent_Conditional_2_For_19_Conditional_9_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_For_20_Conditional_9_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 34);
     \u0275\u0275text(1);
@@ -1560,7 +1560,7 @@ function ReceiptDialogComponent_Conditional_2_For_19_Conditional_9_Template(rf, 
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(2, 1, l_r3.originalPrice));
   }
 }
-function ReceiptDialogComponent_Conditional_2_For_19_Conditional_12_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_For_20_Conditional_12_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 35);
     \u0275\u0275text(1);
@@ -1572,7 +1572,7 @@ function ReceiptDialogComponent_Conditional_2_For_19_Conditional_12_Template(rf,
     \u0275\u0275textInterpolate1("\u21A9 RUDISHWA \xD7", l_r3.returnedQuantity);
   }
 }
-function ReceiptDialogComponent_Conditional_2_For_19_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_For_20_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 8)(1, "div", 30)(2, "span", 31);
     \u0275\u0275text(3);
@@ -1583,11 +1583,11 @@ function ReceiptDialogComponent_Conditional_2_For_19_Template(rf, ctx) {
     \u0275\u0275elementEnd()();
     \u0275\u0275elementStart(7, "div", 33);
     \u0275\u0275text(8);
-    \u0275\u0275conditionalCreate(9, ReceiptDialogComponent_Conditional_2_For_19_Conditional_9_Template, 3, 3, "span", 34);
+    \u0275\u0275conditionalCreate(9, ReceiptDialogComponent_Conditional_2_For_20_Conditional_9_Template, 3, 3, "span", 34);
     \u0275\u0275text(10);
     \u0275\u0275pipe(11, "money");
     \u0275\u0275elementEnd();
-    \u0275\u0275conditionalCreate(12, ReceiptDialogComponent_Conditional_2_For_19_Conditional_12_Template, 2, 1, "div", 35);
+    \u0275\u0275conditionalCreate(12, ReceiptDialogComponent_Conditional_2_For_20_Conditional_12_Template, 2, 1, "div", 35);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -1607,7 +1607,7 @@ function ReceiptDialogComponent_Conditional_2_For_19_Template(rf, ctx) {
     \u0275\u0275conditional((l_r3.returnedQuantity ?? 0) > 0 ? 12 : -1);
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_28_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_29_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Discount / Punguzo");
@@ -1624,7 +1624,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_28_Template(rf, ctx) {
     \u0275\u0275textInterpolate1("-", \u0275\u0275pipeBind1(5, 1, ctx_r3.discount(o_r2)));
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_35_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_36_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Returns / Marejesho");
@@ -1650,7 +1650,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_35_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(11, 4, ctx_r3.netAfter(o_r2)));
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_42_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_43_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 6)(1, "span");
     \u0275\u0275text(2, "Change / Chenji");
@@ -1667,7 +1667,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_42_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(5, 1, ctx_r3.change(o_r2)));
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_43_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_44_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "div", 11)(1, "span");
     \u0275\u0275text(2, "DEBT / DENI");
@@ -1684,7 +1684,7 @@ function ReceiptDialogComponent_Conditional_2_Conditional_43_Template(rf, ctx) {
     \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(5, 1, ctx_r3.debt(o_r2)));
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_57_Conditional_2_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_58_Conditional_2_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275text(0);
   }
@@ -1693,11 +1693,11 @@ function ReceiptDialogComponent_Conditional_2_Conditional_57_Conditional_2_Templ
     \u0275\u0275textInterpolate1(" \xB7 +", s_r5.phone, " ");
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_57_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_58_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 36);
     \u0275\u0275text(1);
-    \u0275\u0275conditionalCreate(2, ReceiptDialogComponent_Conditional_2_Conditional_57_Conditional_2_Template, 1, 1);
+    \u0275\u0275conditionalCreate(2, ReceiptDialogComponent_Conditional_2_Conditional_58_Conditional_2_Template, 1, 1);
     \u0275\u0275elementEnd();
   }
   if (rf & 2) {
@@ -1710,21 +1710,21 @@ function ReceiptDialogComponent_Conditional_2_Conditional_57_Template(rf, ctx) {
     \u0275\u0275conditional(s_r5.phone ? 2 : -1);
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_58_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_59_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 21);
     \u0275\u0275text(1, "Enter a valid number / Weka namba sahihi");
     \u0275\u0275elementEnd();
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_59_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_60_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 22);
     \u0275\u0275text(1, "Inatumwa moja kwa moja kutoka namba ya biashara. / Sent directly from the business WhatsApp number.");
     \u0275\u0275elementEnd();
   }
 }
-function ReceiptDialogComponent_Conditional_2_Conditional_60_Template(rf, ctx) {
+function ReceiptDialogComponent_Conditional_2_Conditional_61_Template(rf, ctx) {
   if (rf & 1) {
     \u0275\u0275elementStart(0, "span", 22);
     \u0275\u0275text(1, "Opens WhatsApp with the receipt ready \u2014 tap Send. / Inafungua WhatsApp na risiti tayari \u2014 bonyeza Tuma.");
@@ -1748,99 +1748,100 @@ function ReceiptDialogComponent_Conditional_2_Template(rf, ctx) {
     \u0275\u0275elementEnd();
     \u0275\u0275elementStart(11, "span");
     \u0275\u0275text(12);
+    \u0275\u0275pipe(13, "date");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(13, ReceiptDialogComponent_Conditional_2_Conditional_13_Template, 5, 1, "div", 6);
     \u0275\u0275conditionalCreate(14, ReceiptDialogComponent_Conditional_2_Conditional_14_Template, 5, 1, "div", 6);
     \u0275\u0275conditionalCreate(15, ReceiptDialogComponent_Conditional_2_Conditional_15_Template, 5, 1, "div", 6);
     \u0275\u0275conditionalCreate(16, ReceiptDialogComponent_Conditional_2_Conditional_16_Template, 5, 1, "div", 6);
+    \u0275\u0275conditionalCreate(17, ReceiptDialogComponent_Conditional_2_Conditional_17_Template, 5, 1, "div", 6);
     \u0275\u0275elementEnd();
-    \u0275\u0275element(17, "div", 7);
-    \u0275\u0275repeaterCreate(18, ReceiptDialogComponent_Conditional_2_For_19_Template, 13, 10, "div", 8, \u0275\u0275repeaterTrackByIdentity);
-    \u0275\u0275element(20, "div", 7);
-    \u0275\u0275elementStart(21, "div", 9)(22, "div", 6)(23, "span");
-    \u0275\u0275text(24, "Subtotal / Jumla ndogo");
+    \u0275\u0275element(18, "div", 7);
+    \u0275\u0275repeaterCreate(19, ReceiptDialogComponent_Conditional_2_For_20_Template, 13, 10, "div", 8, \u0275\u0275repeaterTrackByIdentity);
+    \u0275\u0275element(21, "div", 7);
+    \u0275\u0275elementStart(22, "div", 9)(23, "div", 6)(24, "span");
+    \u0275\u0275text(25, "Subtotal / Jumla ndogo");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(25, "span");
-    \u0275\u0275text(26);
-    \u0275\u0275pipe(27, "money");
+    \u0275\u0275elementStart(26, "span");
+    \u0275\u0275text(27);
+    \u0275\u0275pipe(28, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(28, ReceiptDialogComponent_Conditional_2_Conditional_28_Template, 6, 3, "div", 6);
-    \u0275\u0275elementStart(29, "div", 10)(30, "span");
-    \u0275\u0275text(31, "TOTAL / JUMLA");
+    \u0275\u0275conditionalCreate(29, ReceiptDialogComponent_Conditional_2_Conditional_29_Template, 6, 3, "div", 6);
+    \u0275\u0275elementStart(30, "div", 10)(31, "span");
+    \u0275\u0275text(32, "TOTAL / JUMLA");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(32, "span");
-    \u0275\u0275text(33);
-    \u0275\u0275pipe(34, "money");
+    \u0275\u0275elementStart(33, "span");
+    \u0275\u0275text(34);
+    \u0275\u0275pipe(35, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(35, ReceiptDialogComponent_Conditional_2_Conditional_35_Template, 12, 6);
-    \u0275\u0275elementStart(36, "div", 6)(37, "span");
-    \u0275\u0275text(38, "Paid / Amelipa");
+    \u0275\u0275conditionalCreate(36, ReceiptDialogComponent_Conditional_2_Conditional_36_Template, 12, 6);
+    \u0275\u0275elementStart(37, "div", 6)(38, "span");
+    \u0275\u0275text(39, "Paid / Amelipa");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(39, "span");
-    \u0275\u0275text(40);
-    \u0275\u0275pipe(41, "money");
+    \u0275\u0275elementStart(40, "span");
+    \u0275\u0275text(41);
+    \u0275\u0275pipe(42, "money");
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(42, ReceiptDialogComponent_Conditional_2_Conditional_42_Template, 6, 3, "div", 6);
-    \u0275\u0275conditionalCreate(43, ReceiptDialogComponent_Conditional_2_Conditional_43_Template, 6, 3, "div", 11);
+    \u0275\u0275conditionalCreate(43, ReceiptDialogComponent_Conditional_2_Conditional_43_Template, 6, 3, "div", 6);
+    \u0275\u0275conditionalCreate(44, ReceiptDialogComponent_Conditional_2_Conditional_44_Template, 6, 3, "div", 11);
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(44, "div", 12);
-    \u0275\u0275text(45, "Asante kwa kununua!");
-    \u0275\u0275element(46, "br");
-    \u0275\u0275text(47, "Karibu tena \u2014 Thank you");
+    \u0275\u0275elementStart(45, "div", 12);
+    \u0275\u0275text(46, "Asante kwa kununua!");
+    \u0275\u0275element(47, "br");
+    \u0275\u0275text(48, "Karibu tena \u2014 Thank you");
     \u0275\u0275elementEnd()();
-    \u0275\u0275elementStart(48, "div", 13)(49, "label", 14);
-    \u0275\u0275text(50, "Customer WhatsApp / Namba ya WhatsApp ya mteja");
+    \u0275\u0275elementStart(49, "div", 13)(50, "label", 14);
+    \u0275\u0275text(51, "Customer WhatsApp / Namba ya WhatsApp ya mteja");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(51, "div", 15)(52, "input", 16);
-    \u0275\u0275twoWayListener("ngModelChange", function ReceiptDialogComponent_Conditional_2_Template_input_ngModelChange_52_listener($event) {
+    \u0275\u0275elementStart(52, "div", 15)(53, "input", 16);
+    \u0275\u0275twoWayListener("ngModelChange", function ReceiptDialogComponent_Conditional_2_Template_input_ngModelChange_53_listener($event) {
       \u0275\u0275restoreView(_r1);
       const ctx_r3 = \u0275\u0275nextContext();
       \u0275\u0275twoWayBindingSet(ctx_r3.phone, $event) || (ctx_r3.phone = $event);
       return \u0275\u0275resetView($event);
     });
-    \u0275\u0275listener("keydown.enter", function ReceiptDialogComponent_Conditional_2_Template_input_keydown_enter_52_listener() {
+    \u0275\u0275listener("keydown.enter", function ReceiptDialogComponent_Conditional_2_Template_input_keydown_enter_53_listener() {
       \u0275\u0275restoreView(_r1);
       const ctx_r3 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r3.sendWhatsapp());
     });
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(53, "button", 17);
-    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_53_listener() {
+    \u0275\u0275elementStart(54, "button", 17);
+    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_54_listener() {
       \u0275\u0275restoreView(_r1);
       const ctx_r3 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r3.sendWhatsapp());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(54, "svg", 18);
-    \u0275\u0275element(55, "path", 19);
+    \u0275\u0275elementStart(55, "svg", 18);
+    \u0275\u0275element(56, "path", 19);
     \u0275\u0275elementEnd();
-    \u0275\u0275text(56);
+    \u0275\u0275text(57);
     \u0275\u0275elementEnd()();
-    \u0275\u0275conditionalCreate(57, ReceiptDialogComponent_Conditional_2_Conditional_57_Template, 3, 4, "span", 20);
-    \u0275\u0275conditionalCreate(58, ReceiptDialogComponent_Conditional_2_Conditional_58_Template, 2, 0, "span", 21)(59, ReceiptDialogComponent_Conditional_2_Conditional_59_Template, 2, 0, "span", 22)(60, ReceiptDialogComponent_Conditional_2_Conditional_60_Template, 2, 0, "span", 22);
+    \u0275\u0275conditionalCreate(58, ReceiptDialogComponent_Conditional_2_Conditional_58_Template, 3, 4, "span", 20);
+    \u0275\u0275conditionalCreate(59, ReceiptDialogComponent_Conditional_2_Conditional_59_Template, 2, 0, "span", 21)(60, ReceiptDialogComponent_Conditional_2_Conditional_60_Template, 2, 0, "span", 22)(61, ReceiptDialogComponent_Conditional_2_Conditional_61_Template, 2, 0, "span", 22);
     \u0275\u0275elementEnd();
     \u0275\u0275namespaceHTML();
-    \u0275\u0275elementStart(61, "div", 23)(62, "button", 24);
-    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_62_listener() {
+    \u0275\u0275elementStart(62, "div", 23)(63, "button", 24);
+    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_63_listener() {
       \u0275\u0275restoreView(_r1);
       const ctx_r3 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r3.close.emit());
     });
-    \u0275\u0275text(63);
-    \u0275\u0275pipe(64, "translate");
+    \u0275\u0275text(64);
+    \u0275\u0275pipe(65, "translate");
     \u0275\u0275elementEnd();
-    \u0275\u0275elementStart(65, "button", 25);
-    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_65_listener() {
+    \u0275\u0275elementStart(66, "button", 25);
+    \u0275\u0275listener("click", function ReceiptDialogComponent_Conditional_2_Template_button_click_66_listener() {
       \u0275\u0275restoreView(_r1);
       const ctx_r3 = \u0275\u0275nextContext();
       return \u0275\u0275resetView(ctx_r3.doPrint());
     });
     \u0275\u0275namespaceSVG();
-    \u0275\u0275elementStart(66, "svg", 26);
-    \u0275\u0275element(67, "path", 27)(68, "path", 28)(69, "rect", 29);
+    \u0275\u0275elementStart(67, "svg", 26);
+    \u0275\u0275element(68, "path", 27)(69, "path", 28)(70, "rect", 29);
     \u0275\u0275elementEnd();
-    \u0275\u0275text(70);
-    \u0275\u0275pipe(71, "translate");
+    \u0275\u0275text(71);
+    \u0275\u0275pipe(72, "translate");
     \u0275\u0275elementEnd()();
   }
   if (rf & 2) {
@@ -1848,31 +1849,31 @@ function ReceiptDialogComponent_Conditional_2_Template(rf, ctx) {
     const o_r2 = ctx;
     const ctx_r3 = \u0275\u0275nextContext();
     \u0275\u0275advance(12);
-    \u0275\u0275textInterpolate(o_r2.soldAt);
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind2(13, 19, o_r2.soldAt, "dd MMM yyyy, HH:mm"));
+    \u0275\u0275advance(2);
+    \u0275\u0275conditional(o_r2.referenceNumber ? 14 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(o_r2.referenceNumber ? 13 : -1);
+    \u0275\u0275conditional(o_r2.customer ? 15 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(o_r2.customer ? 14 : -1);
+    \u0275\u0275conditional(o_r2.soldBy ? 16 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(o_r2.soldBy ? 15 : -1);
-    \u0275\u0275advance();
-    \u0275\u0275conditional(o_r2.paymentMethod ? 16 : -1);
+    \u0275\u0275conditional(o_r2.paymentMethod ? 17 : -1);
     \u0275\u0275advance(2);
     \u0275\u0275repeater(o_r2.lines);
     \u0275\u0275advance(8);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(27, 19, ctx_r3.gross(o_r2)));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(28, 22, ctx_r3.gross(o_r2)));
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r3.discount(o_r2) > 0 ? 28 : -1);
+    \u0275\u0275conditional(ctx_r3.discount(o_r2) > 0 ? 29 : -1);
     \u0275\u0275advance(5);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(34, 21, ctx_r3.net(o_r2)));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(35, 24, ctx_r3.net(o_r2)));
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r3.returned(o_r2) > 0 ? 35 : -1);
+    \u0275\u0275conditional(ctx_r3.returned(o_r2) > 0 ? 36 : -1);
     \u0275\u0275advance(5);
-    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(41, 23, ctx_r3.received(o_r2)));
+    \u0275\u0275textInterpolate(\u0275\u0275pipeBind1(42, 26, ctx_r3.received(o_r2)));
     \u0275\u0275advance(2);
-    \u0275\u0275conditional(ctx_r3.change(o_r2) > 0 ? 42 : -1);
+    \u0275\u0275conditional(ctx_r3.change(o_r2) > 0 ? 43 : -1);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r3.debt(o_r2) > 0 ? 43 : -1);
+    \u0275\u0275conditional(ctx_r3.debt(o_r2) > 0 ? 44 : -1);
     \u0275\u0275advance(9);
     \u0275\u0275twoWayProperty("ngModel", ctx_r3.phone);
     \u0275\u0275advance();
@@ -1880,13 +1881,13 @@ function ReceiptDialogComponent_Conditional_2_Template(rf, ctx) {
     \u0275\u0275advance(3);
     \u0275\u0275textInterpolate1(" ", ctx_r3.sending() ? "Inatuma\u2026" : ctx_r3.useApi() && ctx_r3.status() ? "Tuma tena" : "WhatsApp", " ");
     \u0275\u0275advance();
-    \u0275\u0275conditional((tmp_18_0 = ctx_r3.status()) ? 57 : -1, tmp_18_0);
+    \u0275\u0275conditional((tmp_18_0 = ctx_r3.status()) ? 58 : -1, tmp_18_0);
     \u0275\u0275advance();
-    \u0275\u0275conditional(ctx_r3.phone.trim() && !ctx_r3.validPhone() ? 58 : ctx_r3.useApi() ? 59 : 60);
+    \u0275\u0275conditional(ctx_r3.phone.trim() && !ctx_r3.validPhone() ? 59 : ctx_r3.useApi() ? 60 : 61);
     \u0275\u0275advance(5);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(64, 25, "common.cancel"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(65, 28, "common.cancel"), " ");
     \u0275\u0275advance(7);
-    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(71, 27, "sales.printReceipt"), " ");
+    \u0275\u0275textInterpolate1(" ", \u0275\u0275pipeBind1(72, 30, "sales.printReceipt"), " ");
   }
 }
 var ReceiptDialogComponent = class _ReceiptDialogComponent {
@@ -1995,7 +1996,7 @@ var ReceiptDialogComponent = class _ReceiptDialogComponent {
       \u0275\u0275listener("close", function ReceiptDialogComponent_Template_cis_modal_close_0_listener() {
         return ctx.close.emit();
       });
-      \u0275\u0275conditionalCreate(2, ReceiptDialogComponent_Conditional_2_Template, 72, 29);
+      \u0275\u0275conditionalCreate(2, ReceiptDialogComponent_Conditional_2_Template, 73, 32);
       \u0275\u0275elementEnd();
     }
     if (rf & 2) {
@@ -2004,7 +2005,7 @@ var ReceiptDialogComponent = class _ReceiptDialogComponent {
       \u0275\u0275advance(2);
       \u0275\u0275conditional((tmp_2_0 = ctx.order) ? 2 : -1, tmp_2_0);
     }
-  }, dependencies: [FormsModule, DefaultValueAccessor, NgControlStatus, NgModel, ModalComponent, TranslatePipe, MoneyPipe], encapsulation: 2 });
+  }, dependencies: [FormsModule, DefaultValueAccessor, NgControlStatus, NgModel, ModalComponent, DatePipe, TranslatePipe, MoneyPipe], encapsulation: 2 });
 };
 (() => {
   (typeof ngDevMode === "undefined" || ngDevMode) && setClassMetadata(ReceiptDialogComponent, [{
@@ -2012,7 +2013,7 @@ var ReceiptDialogComponent = class _ReceiptDialogComponent {
     args: [{
       selector: "cis-receipt-dialog",
       standalone: true,
-      imports: [FormsModule, ModalComponent, TranslatePipe, MoneyPipe],
+      imports: [FormsModule, DatePipe, ModalComponent, TranslatePipe, MoneyPipe],
       template: `
   <cis-modal [open]="open" [title]="'receipt.title' | translate" maxWidthClass="max-w-sm" (close)="close.emit()">
     @if (order; as o) {
@@ -2022,7 +2023,7 @@ var ReceiptDialogComponent = class _ReceiptDialogComponent {
         <div class="text-center text-[10px] italic">Your Beauty, Our Duty</div>
         <div class="my-2 border-y border-dashed border-black py-1 text-center font-bold">SALES RECEIPT / RISITI</div>
         <div class="text-[11px]">
-          <div class="flex justify-between"><span>Date / Tarehe</span><span>{{ o.soldAt }}</span></div>
+          <div class="flex justify-between"><span>Date / Tarehe</span><span>{{ o.soldAt | date: 'dd MMM yyyy, HH:mm' }}</span></div>
           @if (o.referenceNumber) {
             <div class="flex justify-between"><span>Ref / Kumbukumbu</span><span>{{ o.referenceNumber }}</span></div>
           }
@@ -2128,7 +2129,7 @@ var ReceiptDialogComponent = class _ReceiptDialogComponent {
   }] });
 })();
 (() => {
-  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ReceiptDialogComponent, { className: "ReceiptDialogComponent", filePath: "app/shared/ui/receipt-dialog/receipt-dialog.component.ts", lineNumber: 125 });
+  (typeof ngDevMode === "undefined" || ngDevMode) && \u0275setClassDebugInfo(ReceiptDialogComponent, { className: "ReceiptDialogComponent", filePath: "app/shared/ui/receipt-dialog/receipt-dialog.component.ts", lineNumber: 126 });
 })();
 
 // node_modules/@angular/service-worker/fesm2022/service-worker.mjs
@@ -2774,4 +2775,4 @@ export {
    * found in the LICENSE file at https://angular.dev/license
    *)
 */
-//# sourceMappingURL=chunk-6ZJKKMKR.js.map
+//# sourceMappingURL=chunk-FP4XX47D.js.map

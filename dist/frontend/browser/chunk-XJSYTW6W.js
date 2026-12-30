@@ -6,10 +6,10 @@ import {
 } from "./chunk-HQY3GGCP.js";
 import {
   PagerComponent
-} from "./chunk-D5GELTHH.js";
+} from "./chunk-MF6D255J.js";
 import {
   TranslatePipe
-} from "./chunk-22UEQOMD.js";
+} from "./chunk-R3N3EUHE.js";
 import {
   BranchContext,
   CommonModule,
@@ -1219,4 +1219,4 @@ var InventoryAnalyticsPage = class _InventoryAnalyticsPage {
 export {
   InventoryAnalyticsPage
 };
-//# sourceMappingURL=chunk-DRDLFJXC.js.map
+//# sourceMappingURL=chunk-XJSYTW6W.js.map

@@ -1,4 +1,5 @@
 
+import { DatePipe } from '@angular/common';
 import { Component, EventEmitter, Input, Output, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 
@@ -15,7 +16,7 @@ import { ModalComponent } from '../modal/modal.component';
 @Component({
   selector: 'cis-receipt-dialog',
   standalone: true,
-  imports: [FormsModule, ModalComponent, TranslatePipe, MoneyPipe],
+  imports: [FormsModule, DatePipe, ModalComponent, TranslatePipe, MoneyPipe],
   template: `
   <cis-modal [open]="open" [title]="'receipt.title' | translate" maxWidthClass="max-w-sm" (close)="close.emit()">
     @if (order; as o) {
@@ -25,7 +26,7 @@ import { ModalComponent } from '../modal/modal.component';
         <div class="text-center text-[10px] italic">Your Beauty, Our Duty</div>
         <div class="my-2 border-y border-dashed border-black py-1 text-center font-bold">SALES RECEIPT / RISITI</div>
         <div class="text-[11px]">
-          <div class="flex justify-between"><span>Date / Tarehe</span><span>{{ o.soldAt }}</span></div>
+          <div class="flex justify-between"><span>Date / Tarehe</span><span>{{ o.soldAt | date: 'dd MMM yyyy, HH:mm' }}</span></div>
           @if (o.referenceNumber) {
             <div class="flex justify-between"><span>Ref / Kumbukumbu</span><span>{{ o.referenceNumber }}</span></div>
           }

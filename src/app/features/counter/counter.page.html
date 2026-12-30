@@ -171,11 +171,34 @@
             {{ customerName(headerForm.controls.customerId.value) }} · {{ 'customers.debt' | translate }}: {{ customerDebt() | money }}
           </div>
         }
-        @if (!newCustomerOpen()) {
-          <div class="counter-new-customer">
-            <button type="button" class="counter-link" (click)="newCustomerOpen.set(true)" [disabled]="busy()">{{ 'customers.newInline' | translate }}</button>
-          </div>
-        }
+        <div class="counter-new-customer">
+          @if (saleDateOpen()) {
+            <div class="counter-chip editing">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M16 3v4M8 3v4M3 10h18" /></svg>
+              <input type="date" [max]="todayIso" [value]="saleDate() || todayIso" (change)="setSaleDate($any($event.target).value)" [disabled]="busy()" aria-label="Sale date" />
+              <button type="button" class="counter-chip-x" (click)="saleDateOpen.set(false)" aria-label="Cancel">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+              </button>
+            </div>
+          } @else {
+            <button type="button" class="counter-chip" [class.backdated]="saleDate()" (click)="saleDateOpen.set(true)" [disabled]="busy()" [title]="'counter.changeDate' | translate">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3" /><path d="M16 3v4M8 3v4M3 10h18" /></svg>
+              <span class="counter-chip-label">{{ 'counter.changeDate' | translate }}</span>
+              <span class="counter-chip-value">{{ saleDate() ? (saleDate() | date: 'dd MMM yyyy') : ('counter.today' | translate) }}</span>
+              @if (saleDate()) {
+                <span class="counter-chip-x" role="button" tabindex="0" (click)="$event.stopPropagation(); setSaleDate('')" (keydown.enter)="$event.stopPropagation(); setSaleDate('')" aria-label="Reset to today">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+                </span>
+              }
+            </button>
+          }
+          @if (!newCustomerOpen()) {
+            <button type="button" class="counter-chip" (click)="newCustomerOpen.set(true)" [disabled]="busy()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="4" /><path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" /></svg>
+              <span class="counter-chip-label">{{ 'counter.newCustomer' | translate }}</span>
+            </button>
+          }
+        </div>
         <label>Reference <small>(optional — auto)</small><input formControlName="referenceNumber" maxlength="120" placeholder="Auto (e.g. 201026-0001)" [readonly]="busy()" /></label>
       </form>
       @if (newCustomerOpen()) {

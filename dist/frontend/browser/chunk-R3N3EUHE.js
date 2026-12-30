@@ -467,6 +467,9 @@ var translations = {
     "customers.selectCustomer": "Select customer",
     "customers.walkIn": "My Customer",
     "customers.newInline": "+ New customer",
+    "counter.changeDate": "Change date",
+    "counter.today": "Today",
+    "counter.newCustomer": "New customer",
     "customers.createInline": "Create and select",
     "customers.paymentMethod": "Payment method",
     "customers.receivedAmount": "Received (optional)",
@@ -995,6 +998,9 @@ var translations = {
     "customers.selectCustomer": "Chagua mteja",
     "customers.walkIn": "Mteja Wangu",
     "customers.newInline": "+ Mteja mpya",
+    "counter.changeDate": "Badilisha tarehe",
+    "counter.today": "Leo",
+    "counter.newCustomer": "Mteja mpya",
     "customers.createInline": "Sajili na uchague",
     "customers.paymentMethod": "Njia ya malipo",
     "customers.receivedAmount": "Amelipa (si lazima)",
@@ -1151,4 +1157,4 @@ export {
   TranslationService,
   TranslatePipe
 };
-//# sourceMappingURL=chunk-22UEQOMD.js.map
+//# sourceMappingURL=chunk-R3N3EUHE.js.map
